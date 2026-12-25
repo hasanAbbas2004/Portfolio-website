@@ -1,0 +1,164 @@
+/* Brand: The Product Builder.
+   Ivory is the page, burgundy speaks, mustard points, stone separates, terracotta is a small accent.
+   Space Grotesk for headings and statements, DM Sans for everything else. */
+:root {
+  --mustard: #f4b936;
+  --burgundy: #40121f;
+  --ivory: #f8f6f0;
+  --stone: #d9d2c5;
+  --charcoal: #242321;
+  --terracotta: #c96b48;
+  --edge: max(clamp(1.25rem, 5vw, 5rem), (100vw - 80rem) / 2);
+  --display: "Space Grotesk", system-ui, sans-serif;
+  --radius: 6px;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--ivory); color: var(--charcoal); font: 400 1.125rem/1.65 "DM Sans", system-ui, sans-serif; }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 700; color: var(--burgundy); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+h2 { font-size: clamp(2.25rem, 4.5vw, 3.5rem); }
+h3 { font-size: 1.5rem; letter-spacing: -0.015em; }
+ul, ol { list-style: none; padding: 0; }
+img, svg { display: block; }
+
+a { color: var(--burgundy); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 4px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 2; padding: 0.5rem 1rem; background: var(--ivory); }
+
+/* 1. Intro */
+.topbar { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 2rem; padding: 1.5rem var(--edge); }
+.topbar a { text-decoration: none; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; }
+.topbar nav a { color: var(--charcoal); font-weight: 500; }
+.topbar nav a:hover { text-decoration: underline; text-decoration-color: var(--mustard); text-decoration-thickness: 3px; }
+.name { font: 700 1.35rem var(--display); letter-spacing: -0.02em; }
+
+/* The photo is a big oval, and the right edge of the screen cuts off about 30% of it. */
+header { position: relative; overflow: hidden; }
+.hero { --oval: min(54vw, 60rem); min-height: calc(var(--oval) * 1.05 - 3rem); padding: clamp(1.5rem, 3.5vw, 4rem) calc(var(--oval) * 0.7 + 2rem) 4rem var(--edge); }
+.hero h1 { margin-bottom: 2rem; font-size: clamp(4rem, 9.4vw, 10rem); line-height: 0.9; letter-spacing: -0.06em; }
+.hero p { max-width: 36rem; font-size: 1.25rem; }
+.hero p + p { margin-top: 1rem; }
+.hero .nerds { font-size: 1rem; }
+.oval { --oval: min(54vw, 60rem); position: absolute; top: 1.25rem; right: calc(var(--oval) * -0.3); width: var(--oval); aspect-ratio: 1 / 1.05; border: 12px solid var(--mustard); border-radius: 50%; overflow: hidden; }
+/* The photo only fills the left 80% of the oval. The rest is off screen, so this shows as much of the photo as possible. */
+.oval img { width: 80%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.buttons { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.25rem; }
+.button { padding: 0.85rem 1.5rem; border: 2px solid var(--burgundy); border-radius: var(--radius); background: var(--burgundy); color: var(--ivory); font-weight: 600; text-decoration: none; }
+.button.plain { background: none; color: var(--burgundy); }
+.button:hover { background: var(--mustard); border-color: var(--mustard); color: var(--burgundy); }
+
+section { padding: clamp(3.5rem, 7vw, 6rem) var(--edge); border-top: 1px solid var(--stone); }
+.head { display: grid; grid-template-columns: 1.45fr 1fr; align-items: end; gap: 0.75rem 3rem; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.head p { font: 500 1.2rem/1.4 var(--display); }
+
+/* 2. Case studies: the whole card is a link, and hover shows the decisions */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+.card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--stone); border-radius: var(--radius); background: #fff; color: inherit; text-decoration: none; }
+.card svg { width: 100%; height: auto; }
+.cover { position: relative; overflow: hidden; }
+.card-text { padding: 1.5rem; }
+.card-text p { margin-top: 0.6rem; }
+.peek { display: grid; align-content: center; gap: 0.75rem; padding: 1.25rem 1.5rem; background: var(--burgundy); color: var(--ivory); line-height: 1.45; }
+.peek b { color: var(--mustard); font-weight: 600; }
+
+/* 3. Experience: left to right, newest first */
+.timeline { display: grid; grid-template-columns: 1.5fr 1fr 1fr; }
+.timeline > li { position: relative; padding: 2.25rem 2.5rem 0 0; border-top: 3px solid var(--burgundy); }
+.timeline > li::before { content: ""; position: absolute; top: -11px; left: 0; width: 19px; height: 19px; border: 3px solid var(--burgundy); border-radius: 50%; background: var(--ivory); }
+.timeline > li:first-child::before { background: var(--mustard); }
+.dates { font-weight: 600; }
+.timeline h3 { margin-top: 0.5rem; }
+.place { margin-top: 0.3rem; }
+.timeline ul { margin-top: 1.25rem; }
+.timeline ul li { position: relative; padding-left: 1.2rem; font-size: 1.0625rem; line-height: 1.55; }
+.timeline ul li + li { margin-top: 0.65rem; }
+.timeline ul li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 7px; height: 7px; background: var(--terracotta); }
+
+/* 4. Projects: no links, the tile opens in place */
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--stone); border-radius: var(--radius); overflow: hidden; }
+.tiles li { display: flex; flex-direction: column; justify-content: end; min-height: 21rem; padding: 1.75rem; }
+.tiles li + li { border-left: 1px solid var(--stone); }
+.tiles li:focus-visible { outline-offset: -6px; }
+.tiles h3 { font-size: clamp(2rem, 3.4vw, 2.75rem); }
+.tiles li > p { min-height: 3.3em; margin-top: 0.5rem; font-weight: 500; }
+.more { display: grid; grid-template-rows: 1fr; }
+.more p { min-height: 0; overflow: hidden; }
+.more p::before { content: ""; display: block; height: 1rem; }
+
+/* 5. Skills */
+#skills h2 { margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+.skills ul { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+.skills li { padding: 0.35rem 0.85rem; border: 1px solid var(--stone); border-radius: 4px; background: #fff; }
+
+/* 6. Education and numbers */
+#education { display: grid; grid-template-columns: 1fr 1.45fr; gap: 3rem; }
+.degree h3 { margin: 1.75rem 0 0.5rem; }
+.numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; }
+.numbers div { padding-left: 1.25rem; border-left: 4px solid var(--mustard); }
+.numbers dd { margin: 0; font: 700 clamp(2.25rem, 4.6vw, 3.75rem)/1 var(--display); letter-spacing: -0.04em; color: var(--burgundy); }
+.numbers dt { margin-top: 0.4rem; }
+
+/* 7. Contact */
+footer { padding: clamp(4rem, 8vw, 7rem) var(--edge); background: var(--burgundy); color: var(--ivory); }
+footer h2 { max-width: 24ch; color: var(--ivory); }
+footer p { margin-top: 1.75rem; max-width: 42rem; }
+footer a { color: var(--ivory); }
+footer a:hover { color: var(--mustard); }
+.email { font: 700 clamp(1.4rem, 3.4vw, 2.4rem) var(--display); letter-spacing: -0.02em; color: var(--mustard); overflow-wrap: anywhere; }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; }
+
+/* Case study pages */
+.case-head { padding: 1.5rem var(--edge) clamp(2.5rem, 5vw, 4rem); border-bottom: 1px solid var(--stone); }
+.case-head h1 { max-width: 16ch; margin: clamp(2.5rem, 6vw, 5rem) 0 1.25rem; font-size: clamp(2.75rem, 7vw, 5.5rem); line-height: 1; letter-spacing: -0.045em; }
+.case-head p { max-width: 40rem; font-size: 1.35rem; }
+.case { padding: 0 var(--edge) clamp(4rem, 8vw, 7rem); }
+.case > * { max-width: 42rem; }
+.case h2 { margin: 3.5rem 0 1rem; font-size: clamp(1.9rem, 3.5vw, 2.5rem); }
+.case h3 { margin: 2.25rem 0 0.6rem; }
+.case p + p { margin-top: 0.9rem; }
+.cost { margin-top: 1rem; padding: 0.25rem 0 0.25rem 1.25rem; border-left: 4px solid var(--mustard); }
+
+/* Hover details. Touch screens can't hover, so there the details are always shown. */
+@media (hover: hover) and (min-width: 861px) {
+  .peek { position: absolute; inset: 0; opacity: 0; transform: translateY(1rem); transition: opacity 0.2s, transform 0.25s; }
+  .card { transition: border-color 0.2s; }
+  .card:hover, .card:focus-visible { border-color: var(--burgundy); }
+  .card:hover .peek, .card:focus-visible .peek { opacity: 1; transform: none; }
+  .card:hover h3, .card:focus-visible h3 { text-decoration: underline; text-decoration-color: var(--mustard); text-underline-offset: 0.2em; }
+
+  .more { grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.3s, opacity 0.3s; }
+  .tiles li { transition: background-color 0.3s; }
+  .tiles li:is(:hover, :focus-visible) { background: var(--mustard); }
+  .tiles li:is(:hover, :focus-visible) .more { grid-template-rows: 1fr; opacity: 1; }
+}
+
+/* Small laptops and tablets: drop the oval below the menu so they never touch. */
+@media (max-width: 1080px) {
+  .oval { top: 5rem; }
+}
+
+@media (max-width: 860px) {
+  .head, .cards, .skills, #education { grid-template-columns: 1fr; }
+  .hero { min-height: 0; padding: 1.5rem var(--edge) 2.5rem; }
+  .hero h1 { font-size: clamp(4rem, 21vw, 8rem); }
+  .oval { --oval: 112vw; position: relative; top: 0; right: auto; margin: 0 0 3rem 21.6vw; }
+  .timeline { grid-template-columns: 1fr; margin-left: 9px; }
+  .timeline > li { padding: 0 0 2.5rem 1.75rem; border-top: 0; border-left: 3px solid var(--burgundy); }
+  .timeline > li::before { top: 4px; left: -11px; }
+  .timeline > li:last-child { padding-bottom: 0; }
+  .tiles { grid-template-columns: 1fr; }
+  .tiles li, .tiles li > p { min-height: 0; }
+  .tiles li + li { border-left: 0; border-top: 1px solid var(--stone); }
+  .numbers { gap: 2rem 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

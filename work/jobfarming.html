@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jobfarming, a case study by Hasan Abbas</title>
+  <meta name="description" content="Writes CVs and cover letters for a specific job without making anything up about you.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="case-head">
+    <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
+    <h1>jobfarming</h1>
+    <p>Writes CVs and cover letters for a specific job without making anything up about you.</p>
+  </header>
+  <main class="case">
+    <h2>The problem</h2>
+    <p>A good application takes hours. You tailor the CV, write a letter, answer the form and prepare for the interview, so most people send the same CV everywhere. AI tools are faster, but they invent facts, and you’re the one who has to explain them in the interview.</p>
+
+    <h2>What I decided</h2>
+    <h3>Facts are locked</h3>
+    <p>You keep one career profile. The AI can reword what’s in it, but every line it writes has to point back to an entry there. A separate check, with no AI in it, blocks names, dates and numbers it can’t find in that entry.</p>
+    <p class="cost">What it cost: some good-sounding lines get refused. The check also has blind spots, such as a tool name written in lowercase, so you still read the result before you send it.</p>
+
+    <h3>Go, Maybe or Skip</h3>
+    <p>Before you spend time on a job, it tells you whether to apply and gives the reason in one sentence. I left out a numeric score.</p>
+    <p class="cost">What it cost: you can’t rank a long list of jobs by number.</p>
+
+    <h3>It never applies for you</h3>
+    <p>It writes the documents and stops there. You send them.</p>
+
+    <h3>One AI, the one you already have</h3>
+    <p>It runs inside Claude Code, so there’s no API key to set up and no extra provider to pay. I looked at using free models and rejected them because they made up facts.</p>
+    <p class="cost">What it cost: it only works for people who use Claude Code.</p>
+
+    <h2>Where it is now</h2>
+    <p>I built it for my own job search.</p>
+  </main>
+  <footer>
+    <h2>Want to talk about it?</h2>
+    <p><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+  </footer>
+</body>
+</html>

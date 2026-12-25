@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quilt, a case study by Hasan Abbas</title>
+  <meta name="description" content="Gives fund managers a short list of family offices to contact, and shows where the data came from.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="case-head">
+    <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
+    <h1>Quilt</h1>
+    <p>Gives fund managers a short list of family offices to contact, and shows where the data came from.</p>
+  </header>
+  <main class="case">
+    <h2>The problem</h2>
+    <p>A fund manager who wants to raise money from family offices has to work out which ones to contact first. My first version collected a lot of data about them and was strong technically, but it didn’t help anyone make that choice.</p>
+
+    <h2>What I decided</h2>
+    <h3>Stop improving the dataset</h3>
+    <p>I had four modules and could have made each one slightly better. I asked what the smallest useful result would be with what I’d already built, and made one product: a short list for one buyer.</p>
+    <p class="cost">What it cost: the buyer gets less data.</p>
+
+    <h3>Promise only what the evidence supports</h3>
+    <p>Public data can’t show that an investor is a good fit. Quilt scores fit and says that it’s no guarantee. I could have paid for a data vendor and charged more, and decided against it.</p>
+    <p class="cost">What it cost: a more modest pitch.</p>
+
+    <h3>Accept good records, and mark the gaps</h3>
+    <p>If I’d kept only perfect records, the list would have been too short to use. I set a few rules a firm can’t break and accepted firms that were strong in most other areas. Values I couldn’t verify go in a separate file.</p>
+
+    <h3>Leave things out</h3>
+    <p>The buyer gets a link to a fresh list. There are no accounts, no live feed and no CRM upload.</p>
+
+    <h2>What I’d do differently</h2>
+    <p>I processed firms in batches. I’d now pass each record through on its own from start to finish.</p>
+
+    <h2>Where it is now</h2>
+    <p>It works from start to finish. A test run on 22 firms took about 84 minutes and cost around $2.60.</p>
+  </main>
+  <footer>
+    <h2>Want to talk about it?</h2>
+    <p><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+  </footer>
+</body>
+</html>

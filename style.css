@@ -60,6 +60,10 @@ section { padding: clamp(3.5rem, 7vw, 6rem) var(--edge); border-top: 1px solid v
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
 .card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--stone); border-radius: var(--radius); background: #fff; color: inherit; text-decoration: none; }
 .card svg { width: 100%; height: auto; }
+@media (min-width: 861px) {
+  .wide { grid-column: 1 / -1; flex-direction: row; align-items: center; }
+  .wide .cover { flex: 0 0 calc((100% - 3.5rem) / 3); }
+}
 .cover { position: relative; overflow: hidden; }
 .card-text { padding: 1.5rem; }
 .card-text p { margin-top: 0.6rem; }
@@ -80,7 +84,7 @@ section { padding: clamp(3.5rem, 7vw, 6rem) var(--edge); border-top: 1px solid v
 .timeline ul li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 7px; height: 7px; background: var(--terracotta); }
 
 /* 4. Projects: no links, the tile opens in place */
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--stone); border-radius: var(--radius); overflow: hidden; }
+.tiles { display: grid; grid-template-columns: repeat(2, 1fr); border: 1px solid var(--stone); border-radius: var(--radius); overflow: hidden; }
 .tiles li { display: flex; flex-direction: column; justify-content: end; min-height: 21rem; padding: 1.75rem; }
 .tiles li + li { border-left: 1px solid var(--stone); }
 .tiles li:focus-visible { outline-offset: -6px; }
@@ -113,16 +117,43 @@ footer a:hover { color: var(--mustard); }
 .email { font: 700 clamp(1.4rem, 3.4vw, 2.4rem) var(--display); letter-spacing: -0.02em; color: var(--mustard); overflow-wrap: anywhere; }
 .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; }
 
-/* Case study pages */
-.case-head { padding: 1.5rem var(--edge) clamp(2.5rem, 5vw, 4rem); border-bottom: 1px solid var(--stone); }
-.case-head h1 { max-width: 16ch; margin: clamp(2.5rem, 6vw, 5rem) 0 1.25rem; font-size: clamp(2.75rem, 7vw, 5.5rem); line-height: 1; letter-spacing: -0.045em; }
-.case-head p { max-width: 40rem; font-size: 1.35rem; }
-.case { padding: 0 var(--edge) clamp(4rem, 8vw, 7rem); }
-.case > * { max-width: 42rem; }
-.case h2 { margin: 3.5rem 0 1rem; font-size: clamp(1.9rem, 3.5vw, 2.5rem); }
-.case h3 { margin: 2.25rem 0 0.6rem; }
-.case p + p { margin-top: 0.9rem; }
-.cost { margin-top: 1rem; padding: 0.25rem 0 0.25rem 1.25rem; border-left: 4px solid var(--mustard); }
+/* Case study pages: heading on the left, content across the rest of the page */
+.case-head { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 1.5rem clamp(2rem, 5vw, 5rem); padding: 1.5rem var(--edge) clamp(2.5rem, 5vw, 4rem); }
+.case-head nav { grid-column: 1 / -1; }
+.case-head h1 { margin-bottom: 1.25rem; font-size: clamp(2.75rem, 6vw, 5.5rem); line-height: 1; letter-spacing: -0.045em; }
+.case-head p { max-width: 36rem; font-size: 1.35rem; }
+figure img { width: 100%; height: auto; border: 1px solid var(--stone); border-radius: var(--radius); }
+.case-head figure img { max-height: 34rem; object-fit: cover; object-position: top; }
+figcaption { margin-top: 0.6rem; font-size: 1rem; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 2rem 3rem; padding: 2.5rem var(--edge); background: var(--mustard); }
+.facts dd { margin: 0; font: 700 clamp(2rem, 3.6vw, 3rem)/1 var(--display); letter-spacing: -0.04em; color: var(--burgundy); }
+.facts dt { margin-top: 0.5rem; line-height: 1.4; }
+
+.part { display: grid; grid-template-columns: 1fr 2.4fr; gap: 1.5rem clamp(2rem, 5vw, 5rem); padding-block: clamp(2.75rem, 5vw, 4.5rem); }
+.facts + .part { border-top: 0; }
+.part h2 { font-size: clamp(1.75rem, 2.6vw, 2.35rem); }
+.body > p { max-width: 44rem; font-size: 1.2rem; }
+.body > p + p { margin-top: 0.9rem; }
+.decisions { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem 3rem; }
+.decisions > div { padding-top: 1rem; border-top: 3px solid var(--mustard); }
+.decisions h3 { margin-bottom: 0.5rem; font-size: 1.35rem; }
+
+.versions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-bottom: 1.75rem; }
+.versions > div { padding: 1.5rem; border: 1px solid var(--stone); border-radius: var(--radius); background: #fff; }
+.versions > .now { border-color: var(--mustard); background: var(--mustard); }
+.versions h3 { margin-bottom: 0.5rem; }
+
+.steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.25rem; counter-reset: step; }
+.steps li { padding: 1.25rem 1.4rem; border: 1px solid var(--stone); border-radius: var(--radius); background: #fff; line-height: 1.5; counter-increment: step; }
+@media (min-width: 861px) { .steps li:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } }
+.steps li::before { content: counter(step); display: block; margin-bottom: 0.4rem; font: 700 1.75rem/1 var(--display); color: var(--terracotta); }
+.steps b { display: block; font: 700 1.25rem var(--display); color: var(--burgundy); }
+
+.bars { padding: 2.5rem; border-radius: var(--radius); background: var(--mustard); }
+.bars p { font-weight: 600; color: var(--burgundy); }
+.bars span { display: block; height: 3rem; margin: 0.6rem 0 2rem; background: var(--burgundy); }
+.bars .after { width: 14%; margin-bottom: 0; background: var(--ivory); }
 
 /* Hover details. Touch screens can't hover, so there the details are always shown. */
 @media (hover: hover) and (min-width: 861px) {
@@ -144,7 +175,7 @@ footer a:hover { color: var(--mustard); }
 }
 
 @media (max-width: 860px) {
-  .head, .cards, .skills, #education { grid-template-columns: 1fr; }
+  .head, .cards, .skills, #education, .case-head, .part, .decisions, .versions { grid-template-columns: 1fr; }
   .hero { min-height: 0; padding: 1.5rem var(--edge) 2.5rem; }
   .hero h1 { font-size: clamp(4rem, 21vw, 8rem); }
   .oval { --oval: 112vw; position: relative; top: 0; right: auto; margin: 0 0 3rem 21.6vw; }

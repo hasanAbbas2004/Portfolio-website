@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hasan Abbas, Product Manager</title>
   <meta name="description" content="Hasan Abbas is a product manager with an engineering background. He asks who needs it before anyone builds it.">
+  <meta property="og:title" content="Hasan Abbas, Product Manager">
+  <meta property="og:description" content="I ask who needs it before anyone builds it.">
+  <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,9 +45,28 @@
     <section id="work">
       <div class="head">
         <h2>Case studies</h2>
-        <p>What was broken, what I decided, and what I left out.</p>
+        <p>Who needed it, what I decided, and why.</p>
       </div>
       <div class="cards">
+        <a class="card" href="work/cortexa.html">
+          <div class="cover">
+            <svg viewBox="0 0 400 230" aria-hidden="true">
+              <rect width="400" height="230" fill="#c96b48"/>
+              <g fill="none" stroke="#f8f6f0" stroke-width="3"><path d="M132 56C190 56 190 115 246 115M132 115H246M132 174C190 174 190 115 246 115"/></g>
+              <g fill="#f8f6f0"><rect x="32" y="36" width="104" height="40" rx="4"/><rect x="32" y="95" width="104" height="40" rx="4"/><rect x="32" y="154" width="104" height="40" rx="4"/></g>
+              <g font-family="DM Sans, sans-serif" font-size="16" font-weight="600" fill="#40121f" text-anchor="middle"><text x="84" y="62">Sales</text><text x="84" y="121">Marketing</text><text x="84" y="180">Advice</text></g>
+              <circle cx="300" cy="115" r="54" fill="#40121f"/><path d="m278 116 15 15 30-32" fill="none" stroke="#f4b936" stroke-width="8"/>
+            </svg>
+            <div class="peek">
+              <p><b>What I owned:</b> sales and marketing, two of its three products.</p>
+              <p><b>The decision I like most:</b> letting the AI say “not sure, call them.”</p>
+            </div>
+          </div>
+          <div class="card-text">
+            <h3>Cortexa</h3>
+            <p>Sales, marketing and business advice in one place, for owners who don’t have a team for each.</p>
+          </div>
+        </a>
         <a class="card" href="work/jobfarming.html">
           <div class="cover">
             <svg viewBox="0 0 400 230" aria-hidden="true">
@@ -62,10 +84,9 @@
           </div>
           <div class="card-text">
             <h3>jobfarming</h3>
-            <p>AI tools write a CV in seconds, then make things up about you. This one has to back up every line.</p>
+            <p>Turns one career profile into a CV, a letter and interview prep for each job. Every line has to be true.</p>
           </div>
         </a>
-
         <a class="card" href="work/quilt.html">
           <div class="cover">
             <svg viewBox="0 0 400 230" aria-hidden="true">
@@ -77,17 +98,16 @@
               <g fill="#c96b48"><circle cx="260" cy="69" r="6"/><circle cx="260" cy="115" r="6"/><circle cx="260" cy="161" r="6"/></g>
             </svg>
             <div class="peek">
-              <p><b>I said yes to</b> one short list a buyer can act on.</p>
+              <p><b>I said yes to</b> one short list a fund manager can act on.</p>
               <p><b>I said no to</b> making four modules slightly better.</p>
             </div>
           </div>
           <div class="card-text">
             <h3>Quilt</h3>
-            <p>My first version had plenty of data and helped nobody decide. So I changed what it was for.</p>
+            <p>Gives fund managers a short list of family offices to contact, with a source for every claim.</p>
           </div>
         </a>
-
-        <a class="card" href="work/uk-research-agent.html">
+        <a class="card wide" href="work/uk-research-agent.html">
           <div class="cover">
             <svg viewBox="0 0 400 230" aria-hidden="true">
               <rect width="400" height="230" fill="#f4b936"/>
@@ -155,11 +175,6 @@
       </div>
       <ul class="tiles">
         <li tabindex="0">
-          <h3>Cortexa</h3>
-          <p>Business intelligence for new and growing businesses</p>
-          <div class="more"><p>It puts sales, marketing and business data in one place. I contributed to v1 as a developer. We used Python, FastAPI, Telnyx and Twilio.</p></div>
-        </li>
-        <li tabindex="0">
           <h3>RAVEN</h3>
           <p>AI agents that investigate a Python repository</p>
           <div class="more"><p>One agent plans, one gathers evidence, one runs the code in Docker and one checks every finding. If there’s no evidence, RAVEN says so.</p></div>
@@ -167,7 +182,7 @@
         <li tabindex="0">
           <h3>Trail</h3>
           <p>An AI career counsellor for students</p>
-          <div class="more"><p>It talks a student through their skills and goals, and looks up what each career asks for today. Built, not publicly launched.</p></div>
+          <div class="more"><p>It talks a student through their skills and goals, and looks up what each career asks for today.</p></div>
         </li>
       </ul>
     </section>

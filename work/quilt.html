@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quilt, a case study by Hasan Abbas</title>
-  <meta name="description" content="Gives fund managers a short list of family offices to contact, and shows where the data came from.">
+  <meta name="description" content="Quilt gives fund managers a short list of family offices to contact, with a source for every claim.">
+  <meta property="og:title" content="Quilt, a case study by Hasan Abbas">
+  <meta property="og:description" content="Quilt gives fund managers a short list of family offices to contact, with a source for every claim.">
+  <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,37 +17,71 @@
 <body>
   <header class="case-head">
     <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
-    <h1>Quilt</h1>
-    <p>Gives fund managers a short list of family offices to contact, and shows where the data came from.</p>
+    <div class="intro">
+      <h1>Quilt</h1>
+      <p>Quilt gives fund managers a short list of family offices to contact, with a source for every claim.</p>
+    </div>
+    <figure><img src="../images/quilt-form.jpg" width="1350" height="1350" alt="Quilt’s form: where to look, what kind of fund, how many firms, and a slider for what matters most"><figcaption>You set what you’re raising for. Quilt does the looking.</figcaption></figure>
   </header>
   <main class="case">
-    <h2>The problem</h2>
-    <p>A fund manager who wants to raise money from family offices has to work out which ones to contact first. My first version collected a lot of data about them and was strong technically, but it didn’t help anyone make that choice.</p>
-
-    <h2>What I decided</h2>
-    <h3>Stop improving the dataset</h3>
-    <p>I had four modules and could have made each one slightly better. I asked what the smallest useful result would be with what I’d already built, and made one product: a short list for one buyer.</p>
-    <p class="cost">What it cost: the buyer gets less data.</p>
-
-    <h3>Promise only what the evidence supports</h3>
-    <p>Public data can’t show that an investor is a good fit. Quilt scores fit and says that it’s no guarantee. I could have paid for a data vendor and charged more, and decided against it.</p>
-    <p class="cost">What it cost: a more modest pitch.</p>
-
-    <h3>Accept good records, and mark the gaps</h3>
-    <p>If I’d kept only perfect records, the list would have been too short to use. I set a few rules a firm can’t break and accepted firms that were strong in most other areas. Values I couldn’t verify go in a separate file.</p>
-
-    <h3>Leave things out</h3>
-    <p>The buyer gets a link to a fresh list. There are no accounts, no live feed and no CRM upload.</p>
-
-    <h2>What I’d do differently</h2>
-    <p>I processed firms in batches. I’d now pass each record through on its own from start to finish.</p>
-
-    <h2>Where it is now</h2>
-    <p>It works from start to finish. A test run on 22 firms took about 84 minutes and cost around $2.60.</p>
+    <dl class="facts">
+      <div><dd>22</dd><dt>firms checked in one run</dt></div>
+      <div><dd>8</dd><dt>ready to contact, 11 more worth a look</dt></div>
+      <div><dd>84 min</dd><dt>from pressing the button to the list</dt></div>
+      <div><dd>$2.61</dd><dt>what that run cost</dt></div>
+    </dl>
+    <section class="part">
+      <h2>What Quilt is</h2>
+      <div class="body">
+        <p>A family office is a private company that looks after a rich family’s money. Many of them invest in funds, but they keep quiet about it, so they’re hard to find.</p>
+        <p>If you’re raising a fund, you tell Quilt what it is and where you want to look. It searches public records in the US and the UK, checks each firm, and gives you a list with a contact route, a source for every claim and a next step.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>How it grew</h2>
+      <div class="body">
+        <div class="versions">
+          <div><h3>Version one</h3><p>50 checked family offices you could ask questions about in plain English.</p></div>
+          <div><h3>Version two</h3><p>One agent found firms, one kept them up to date and one answered questions. They went through about 3,200 firms.</p></div>
+          <div class="now"><h3>Quilt</h3><p>One button and one short list, made for the raise you’re working on.</p></div>
+        </div>
+        <p>A team that works in the family office world tested version two. They rated the engineering and wanted a clearer product around it. So I stopped adding features and asked what one fund manager needs first: who do I contact?</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>Who it’s for</h2>
+      <div class="body">
+        <p>Someone raising a small fund, often their first, with almost no team. The big investor databases cost roughly $15,000 to $50,000 a year. The cheap contact lists cost a few hundred dollars or less, and they go stale. Quilt sits between the two.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What I decided</h2>
+      <div class="body">
+        <div class="decisions">
+          <div><h3>Pick one product</h3><p>I had four modules and could have made each one slightly better. I took the part that finds firms and made that the product.</p></div>
+          <div><h3>Promise what the evidence supports</h3><p>Quilt promises firms that are real, active and reachable. It scores how well a firm fits your fund only where it finds proof, so you know which claims to trust.</p></div>
+          <div><h3>Good beats perfect</h3><p>A few rules can’t be broken: a real firm, a clean sanctions check, someone to contact. Everything else adds to a score, so a strong firm with one gap still reaches you.</p></div>
+          <div><h3>Verified or blank</h3><p>A guessed email never goes on the list. If a contact doesn’t pass its check, the cell stays empty and says so.</p></div>
+          <div><h3>Family offices only</h3><p>Wealth managers and banks can look right on paper. They’re held back, because the buyer asked for family offices.</p></div>
+          <div><h3>Give the buyer a say</h3><p>A slider sets what matters more, easy contact or a close fit, and the ranking follows it.</p></div>
+          <div><h3>Keep five settings</h3><p>The form began with every setting we had. I kept the five that change the result.</p></div>
+          <div><h3>Never the same firm twice</h3><p>A returning buyer gets new firms each time. It works from a simple ID, so there’s no account to create.</p></div>
+          <div><h3>Show where it came from</h3><p>Every value keeps its source, link and date, so a buyer can check any line before picking up the phone.</p></div>
+          <div><h3>Spend where it pays</h3><p>Free public records rule firms out first, and the paid research goes to the likeliest ones. That keeps a run under $3.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What the buyer gets</h2>
+      <div class="body">
+<figure><img src="../images/quilt-results.jpg" width="1350" height="683" alt="Quilt’s results page: 8 on the shortlist, 11 leads and 22 firms screened"><figcaption>The results page, showing the numbers from the run above.</figcaption></figure>
+      </div>
+    </section>
   </main>
   <footer>
     <h2>Want to talk about it?</h2>
-    <p><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    <p><a class="email" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    <p class="links"><a href="uk-research-agent.html">Next: the UK research agent</a> <a href="../index.html#work">All case studies</a></p>
   </footer>
 </body>
 </html>

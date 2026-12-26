@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>jobfarming, a case study by Hasan Abbas</title>
-  <meta name="description" content="Writes CVs and cover letters for a specific job without making anything up about you.">
+  <meta name="description" content="jobfarming turns one career profile into a CV, a cover letter and interview prep for each job, and every line has to be true.">
+  <meta property="og:title" content="jobfarming, a case study by Hasan Abbas">
+  <meta property="og:description" content="jobfarming turns one career profile into a CV, a cover letter and interview prep for each job, and every line has to be true.">
+  <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,35 +17,66 @@
 <body>
   <header class="case-head">
     <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
-    <h1>jobfarming</h1>
-    <p>Writes CVs and cover letters for a specific job without making anything up about you.</p>
+    <div class="intro">
+      <h1>jobfarming</h1>
+      <p>jobfarming turns one career profile into a CV, a cover letter and interview prep for each job, and every line has to be true.</p>
+    </div>
+    <figure><img src="../images/jobfarming-fit.jpg" width="1200" height="1245" alt="A jobfarming fit report: a Go verdict, then each requirement marked as evidence or gap"><figcaption>A fit report for a made-up engineer: Go, and why.</figcaption></figure>
   </header>
   <main class="case">
-    <h2>The problem</h2>
-    <p>A good application takes hours. You tailor the CV, write a letter, answer the form and prepare for the interview, so most people send the same CV everywhere. AI tools are faster, but they invent facts, and you’re the one who has to explain them in the interview.</p>
-
-    <h2>What I decided</h2>
-    <h3>Facts are locked</h3>
-    <p>You keep one career profile. The AI can reword what’s in it, but every line it writes has to point back to an entry there. A separate check, with no AI in it, blocks names, dates and numbers it can’t find in that entry.</p>
-    <p class="cost">What it cost: some good-sounding lines get refused. The check also has blind spots, such as a tool name written in lowercase, so you still read the result before you send it.</p>
-
-    <h3>Go, Maybe or Skip</h3>
-    <p>Before you spend time on a job, it tells you whether to apply and gives the reason in one sentence. I left out a numeric score.</p>
-    <p class="cost">What it cost: you can’t rank a long list of jobs by number.</p>
-
-    <h3>It never applies for you</h3>
-    <p>It writes the documents and stops there. You send them.</p>
-
-    <h3>One AI, the one you already have</h3>
-    <p>It runs inside Claude Code, so there’s no API key to set up and no extra provider to pay. I looked at using free models and rejected them because they made up facts.</p>
-    <p class="cost">What it cost: it only works for people who use Claude Code.</p>
-
-    <h2>Where it is now</h2>
-    <p>I built it for my own job search.</p>
+    <dl class="facts">
+      <div><dd>3</dd><dt>answers for any job: Go, Maybe or Skip</dt></div>
+      <div><dd>10</dd><dt>job systems it reads directly</dt></div>
+      <div><dd>118</dd><dt>company boards scanned in about 10 minutes, down from 40</dt></div>
+      <div><dd>$0</dd><dt>in extra AI bills, because it runs in Claude Code</dt></div>
+    </dl>
+    <section class="part">
+      <h2>The problem</h2>
+      <div class="body">
+        <p>A good application takes hours. You tailor the CV, write a letter, answer the form and prepare for the interview, so most people send the same CV everywhere. AI tools are faster, but they invent facts, and you’re the one who has to explain them in the interview.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What it does</h2>
+      <div class="body">
+        <ol class="steps">
+          <li><b>Profile</b> You import your CV once and add wins as they happen.</li>
+          <li><b>Find</b> It scans company job boards and drops the ones that don’t suit you.</li>
+          <li><b>Decide</b> It compares the job with your profile and says Go, Maybe or Skip.</li>
+          <li><b>Apply</b> It writes the CV, the letter and the form answers.</li>
+          <li><b>Prepare</b> It builds a prep sheet and runs a mock interview.</li>
+          <li><b>Follow up</b> It tracks every application and tells you who to chase.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What I decided</h2>
+      <div class="body">
+        <div class="decisions">
+          <div><h3>Facts are locked</h3><p>The AI can reword your profile, but every line has to point back to an entry in it. A separate check, with no AI in it, blocks names, dates and numbers it can’t find there.</p></div>
+          <div><h3>Ask, don’t guess</h3><p>If a line needs a fact you haven’t given, it asks you for it. Your profile gets better every time.</p></div>
+          <div><h3>A verdict instead of a score</h3><p>“74% match” doesn’t tell you what to do tonight. Go, Maybe or Skip does, with the reason in one sentence.</p></div>
+          <div><h3>When in doubt, keep the job</h3><p>Wrongly skipping a good job costs more than reading a bad one. Only a real deal-breaker forces a Skip, like a company you’ve blocked.</p></div>
+          <div><h3>I took the app out</h3><p>I had built a web app for it. Then I asked who needs it, since everyone using jobfarming is already in Claude Code. So I removed it, and now you type one command.</p></div>
+          <div><h3>You press send</h3><p>It prepares everything and stops there. Your name is on the application, so you get the last look.</p></div>
+          <div><h3>Any profession</h3><p>I test it on a made-up engineer, a salesperson and a product manager, so it doesn’t only work for people like me.</p></div>
+          <div><h3>Prep comes from the gaps</h3><p>Whatever the job asks for and your profile lacks becomes your study list for the interview.</p></div>
+          <div><h3>Your data stays with you</h3><p>Your career is personal, so the profile lives on your own computer. You can open it, edit it and take it anywhere.</p></div>
+          <div><h3>Make the scan worth waiting for</h3><p>A full scan took 40 minutes, which is too long to sit through. I got it down to about 10.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What comes out</h2>
+      <div class="body">
+<figure><img src="../images/jobfarming-cv.jpg" width="1290" height="705" alt="A one-page CV made by jobfarming for a made-up engineer"><figcaption>A CV for the same made-up engineer. Every line traces back to the profile.</figcaption></figure>
+      </div>
+    </section>
   </main>
   <footer>
     <h2>Want to talk about it?</h2>
-    <p><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    <p><a class="email" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    <p class="links"><a href="quilt.html">Next: Quilt</a> <a href="../index.html#work">All case studies</a></p>
   </footer>
 </body>
 </html>

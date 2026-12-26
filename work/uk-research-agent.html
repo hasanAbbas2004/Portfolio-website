@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research agent for a UK company, a case study by Hasan Abbas</title>
-  <meta name="description" content="Their competitor research took about a week. Now it takes 4 to 8 hours.">
+  <meta name="description" content="A UK company’s competitor research took about a week. Now it takes 4 to 8 hours.">
+  <meta property="og:title" content="Research agent for a UK company, a case study by Hasan Abbas">
+  <meta property="og:description" content="A UK company’s competitor research took about a week. Now it takes 4 to 8 hours.">
+  <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,23 +17,60 @@
 <body>
   <header class="case-head">
     <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
-    <h1>Research agent for a UK company</h1>
-    <p>Their competitor research took about a week. Now it takes 4 to 8 hours.</p>
+    <div class="intro">
+      <h1>Research agent for a UK company</h1>
+      <p>A UK company’s competitor research took about a week. Now it takes 4 to 8 hours.</p>
+    </div>
+    <div class="bars" role="img" aria-label="Before: about a week. After: 4 to 8 hours.">
+      <p>Before: about a week</p><span></span>
+      <p>After: 4 to 8 hours</p><span class="after"></span>
+    </div>
   </header>
   <main class="case">
-    <h2>The problem</h2>
-    <p>A UK company did its competitor research by hand. It was seven steps, and one round took about a week.</p>
-
-    <h2>What I did</h2>
-    <p>I was the product manager at Saynt AI. I scoped an AI agent to take over those seven steps, and delivered it with the team.</p>
-
-    <h2>What happened</h2>
-    <p>The same research now takes 4 to 8 hours.</p>
-    <p>I’m still writing up the decisions behind this one. If you’d like the full story now, ask me.</p>
+    <dl class="facts">
+      <div><dd>7</dd><dt>manual steps the agent took over</dt></div>
+      <div><dd>1 week</dd><dt>for one round of research before</dt></div>
+      <div><dd>4–8 hours</dd><dt>for the same research now</dt></div>
+    </dl>
+    <section class="part">
+      <h2>What they needed</h2>
+      <div class="body">
+        <p>Before every new client, their team researched the market by hand. They picked the competitors, pulled the numbers, wrote the analysis, planned the strategy and drafted the proposal. It was good work, and it took about a week each time.</p>
+        <p>I was the product manager at Saynt AI. I scoped the agent and delivered it with the team.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>How it works</h2>
+      <div class="body">
+        <ol class="steps">
+          <li><b>Brief</b> A chat collects what the client does and who they sell to.</li>
+          <li><b>Competitors</b> It finds the real ones and says why each was picked.</li>
+          <li><b>Data</b> It gathers search, traffic and market numbers.</li>
+          <li><b>Analysis</b> It compares strengths, gaps and openings.</li>
+          <li><b>Report</b> It turns that into plain language for the client.</li>
+          <li><b>Strategy</b> It builds a plan in three stages.</li>
+          <li><b>Proposal</b> It drafts the scope of work with time and cost.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What we decided</h2>
+      <div class="body">
+        <div class="decisions">
+          <div><h3>Keep their method</h3><p>Their seven steps already worked and their team trusted them. We automated those steps instead of inventing a new process.</p></div>
+          <div><h3>Make every step checkable</h3><p>Each step hands over its own result. When something looks off, the team knows exactly where to look.</p></div>
+          <div><h3>People stay in charge</h3><p>The work can pause for review after the big steps, so their experts approve what a client will see.</p></div>
+          <div><h3>Choose competitors by rules</h3><p>What a company sells and who it sells to count the most. Every pick comes with a reason, so the team can explain it to a client.</p></div>
+          <div><h3>Core first</h3><p>I kept version one to the path from brief to proposal, because that’s where the week was going. Dashboards, mobile apps and other languages were planned for later.</p></div>
+          <div><h3>Documents they can edit</h3><p>Reports and proposals come out as files their team can change and send.</p></div>
+        </div>
+      </div>
+    </section>
   </main>
   <footer>
     <h2>Want to talk about it?</h2>
-    <p><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    <p><a class="email" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    <p class="links"><a href="cortexa.html">Next: Cortexa</a> <a href="../index.html#work">All case studies</a></p>
   </footer>
 </body>
 </html>

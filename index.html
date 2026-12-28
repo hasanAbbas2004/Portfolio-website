@@ -3,229 +3,532 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hasan Abbas, Product Manager</title>
+  <title>Hasan Abbas — Product Manager</title>
   <meta name="description" content="Hasan Abbas is a product manager with an engineering background. He asks who needs it before anyone builds it.">
-  <meta property="og:title" content="Hasan Abbas, Product Manager">
-  <meta property="og:description" content="I ask who needs it before anyone builds it.">
+  <meta property="og:title" content="Hasan Abbas — Product Manager">
+  <meta property="og:description" content="Let’s not build it. I ask who needs it before anyone builds it.">
   <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2309090b'/><path d='M10 8v16M22 8v16M10 16h12' stroke='%23f4f3ef' stroke-width='3.2' stroke-linecap='round'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <a class="skip" href="#work">Skip to case studies</a>
+<body class="is-loading">
+  <a class="skip-link" href="#work">Skip to case studies</a>
 
-  <header>
-    <div class="topbar">
-      <a class="name" href="#top">Hasan Abbas</a>
-      <nav aria-label="Main">
-        <a href="#work">Case studies</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-
-    <div class="hero" id="top">
-      <h1>Let’s not build it.</h1>
-      <p>I’m Hasan, a product manager, and I save people money. I ask the annoying questions first: who needs this, and what do they do today without it? Because people burn money building things nobody will ever use. (I’ve seen it.)</p>
-      <p class="nerds">I have a background in engineering, so I can sit with the tech nerds too.</p>
-      <div class="buttons">
-        <a class="button" href="Hasan-Abbas-CV.pdf" download>Download my CV</a>
-        <a class="button plain" href="#work">See what I did build</a>
+  <!-- 0. Organic Wavy Ring Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-stage">
+      <svg class="preloader-ring" viewBox="0 0 320 320" width="320" height="320">
+        <defs>
+          <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="2.5" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+        <path id="preloader-path" class="preloader-path" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1.5" stroke-linecap="round" filter="url(#ringGlow)"/>
+        <circle id="preloader-orb" class="preloader-orb" cx="160" cy="40" r="3.4" fill="#ffffff" filter="url(#ringGlow)"/>
+      </svg>
+      <div class="preloader-wordmark">
+        <span>H</span><span>A</span><span>S</span><span>A</span><span>N</span>
       </div>
     </div>
-    <div class="oval"><img src="photo.jpg" width="960" height="1280" alt="Hasan Abbas outdoors in sunglasses, with green hills behind"></div>
+  </div>
+
+  <!-- Adaptive Floating Top Navigation -->
+  <header class="site-nav" id="siteNav" data-theme="light">
+    <a class="nav-brand" href="#home" aria-label="Hasan Abbas home">
+      HASAN<span class="nav-dot" aria-hidden="true"></span>
+    </a>
+
+    <nav class="nav-pill" aria-label="Primary">
+      <a href="#home" data-section="home" class="is-active">Home</a>
+      <a href="#about" data-section="about">About</a>
+      <a href="#experience" data-section="experience">Experience</a>
+      <a href="#skills" data-section="skills">Skills</a>
+      <a href="#projects" data-section="projects">Projects</a>
+      <a href="#work" data-section="work">Case Studies</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="icon-btn" href="https://linkedin.com/in/hasan-abbas-90a88b265" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a class="icon-btn" href="https://github.com/hasanAbbas2004" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+      </a>
+      <a class="icon-btn" href="mailto:ha170104pk@gmail.com" aria-label="Email Hasan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </a>
+      <a class="nav-cv" href="Hasan-Abbas-CV.pdf" download>CV ↓</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span>
+      </button>
+    </div>
   </header>
 
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="#home"><span>01</span>Home</a>
+      <a href="#about"><span>02</span>About</a>
+      <a href="#experience"><span>03</span>Experience</a>
+      <a href="#skills"><span>04</span>Skills</a>
+      <a href="#projects"><span>05</span>Projects</a>
+      <a href="#work"><span>06</span>Case Studies</a>
+      <a href="#contact"><span>07</span>Contact</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a class="pill-btn pill-light" href="Hasan-Abbas-CV.pdf" download>Download my CV</a>
+      <a class="pill-btn pill-ghost" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a>
+    </div>
+  </div>
+
   <main>
-    <section id="work">
-      <div class="head">
-        <h2>Case studies</h2>
-        <p>Who needed it, what I decided, and why.</p>
-      </div>
-      <div class="cards">
-        <a class="card" href="work/cortexa.html">
-          <div class="cover">
-            <svg viewBox="0 0 400 230" aria-hidden="true">
-              <rect width="400" height="230" fill="#c96b48"/>
-              <g fill="none" stroke="#f8f6f0" stroke-width="3"><path d="M132 56C190 56 190 115 246 115M132 115H246M132 174C190 174 190 115 246 115"/></g>
-              <g fill="#f8f6f0"><rect x="32" y="36" width="104" height="40" rx="4"/><rect x="32" y="95" width="104" height="40" rx="4"/><rect x="32" y="154" width="104" height="40" rx="4"/></g>
-              <g font-family="DM Sans, sans-serif" font-size="16" font-weight="600" fill="#40121f" text-anchor="middle"><text x="84" y="62">Sales</text><text x="84" y="121">Marketing</text><text x="84" y="180">Advice</text></g>
-              <circle cx="300" cy="115" r="54" fill="#40121f"/><path d="m278 116 15 15 30-32" fill="none" stroke="#f4b936" stroke-width="8"/>
-            </svg>
-            <div class="peek">
-              <p><b>What I owned:</b> sales and marketing, two of its three products.</p>
-              <p><b>The decision I like most:</b> letting the AI say “not sure, call them.”</p>
+    <!-- 1. Editorial Monochrome Hero -->
+    <section class="hero-section" id="home" data-nav-theme="light">
+      <div class="hero-stage">
+        <div class="hero-type" id="heroType">
+          <h1>
+            <span class="hero-line hero-line-top">LET’S NOT</span>
+            <span class="hero-line hero-line-bottom">BUILD IT.</span>
+          </h1>
+        </div>
+
+        <figure class="hero-portrait" id="heroPortrait">
+          <img src="images/hasan-hero.png" width="960" height="907" alt="Monochrome studio portrait of Hasan Abbas, Product Manager" fetchpriority="high">
+        </figure>
+
+        <div class="hero-meta hero-meta-left">
+          <p class="mono-kicker">PRODUCT MANAGER · EST. 2024</p>
+          <div class="hero-left-actions">
+            <a class="scroll-orb" href="#about" aria-label="Scroll to About">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10"/><path d="M17 7v10H7"/></svg>
+            </a>
+            <div class="hero-micro-links">
+              <a href="Hasan-Abbas-CV.pdf" download>Download my CV</a>
+              <a href="#work">See what I did build →</a>
             </div>
           </div>
-          <div class="card-text">
-            <h3>Cortexa</h3>
-            <p>Sales, marketing and business advice in one place, for owners who don’t have a team for each.</p>
-          </div>
-        </a>
-        <a class="card" href="work/jobfarming.html">
-          <div class="cover">
-            <svg viewBox="0 0 400 230" aria-hidden="true">
-              <rect width="400" height="230" fill="#40121f"/>
-              <g fill="#f8f6f0"><rect x="36" y="34" width="124" height="162" rx="4"/><rect x="240" y="34" width="124" height="162" rx="4"/></g>
-              <g fill="#d9d2c5"><rect x="52" y="82" width="92" height="8"/><rect x="52" y="140" width="92" height="8"/><rect x="256" y="82" width="92" height="8"/><rect x="256" y="140" width="92" height="8"/></g>
-              <g fill="#40121f"><rect x="52" y="52" width="52" height="12"/><rect x="256" y="52" width="66" height="12"/></g>
-              <g fill="#f4b936"><rect x="52" y="110" width="92" height="10"/><rect x="256" y="168" width="92" height="10"/></g>
-              <path d="M144 115C200 115 200 173 256 173" fill="none" stroke="#f4b936" stroke-width="3"/>
-            </svg>
-            <div class="peek">
-              <p><b>I said yes to</b> tracing every line back to a real fact.</p>
-              <p><b>I said no to</b> numeric scores, and to sending applications for you.</p>
-            </div>
-          </div>
-          <div class="card-text">
-            <h3>jobfarming</h3>
-            <p>Turns one career profile into a CV, a letter and interview prep for each job. Every line has to be true.</p>
-          </div>
-        </a>
-        <a class="card" href="work/quilt.html">
-          <div class="cover">
-            <svg viewBox="0 0 400 230" aria-hidden="true">
-              <rect width="400" height="230" fill="#d9d2c5"/>
-              <g fill="#a89f8f"><rect x="40" y="36" width="34" height="12"/><rect x="84" y="36" width="34" height="12"/><rect x="128" y="36" width="34" height="12"/><rect x="40" y="60" width="34" height="12"/><rect x="84" y="60" width="34" height="12"/><rect x="128" y="60" width="34" height="12"/><rect x="40" y="84" width="34" height="12"/><rect x="84" y="84" width="34" height="12"/><rect x="128" y="84" width="34" height="12"/><rect x="40" y="108" width="34" height="12"/><rect x="84" y="108" width="34" height="12"/><rect x="128" y="108" width="34" height="12"/><rect x="40" y="132" width="34" height="12"/><rect x="84" y="132" width="34" height="12"/><rect x="128" y="132" width="34" height="12"/><rect x="40" y="156" width="34" height="12"/><rect x="84" y="156" width="34" height="12"/><rect x="128" y="156" width="34" height="12"/><rect x="40" y="180" width="34" height="12"/><rect x="84" y="180" width="34" height="12"/><rect x="128" y="180" width="34" height="12"/></g>
-              <path d="M186 115h34m-11-11 11 11-11 11" fill="none" stroke="#40121f" stroke-width="4"/>
-              <g fill="#f8f6f0"><rect x="242" y="52" width="122" height="34" rx="4"/><rect x="242" y="98" width="122" height="34" rx="4"/><rect x="242" y="144" width="122" height="34" rx="4"/></g>
-              <g fill="#40121f"><rect x="276" y="65" width="70" height="8"/><rect x="276" y="111" width="56" height="8"/><rect x="276" y="157" width="64" height="8"/></g>
-              <g fill="#c96b48"><circle cx="260" cy="69" r="6"/><circle cx="260" cy="115" r="6"/><circle cx="260" cy="161" r="6"/></g>
-            </svg>
-            <div class="peek">
-              <p><b>I said yes to</b> one short list a fund manager can act on.</p>
-              <p><b>I said no to</b> making four modules slightly better.</p>
-            </div>
-          </div>
-          <div class="card-text">
-            <h3>Quilt</h3>
-            <p>Gives fund managers a short list of family offices to contact, with a source for every claim.</p>
-          </div>
-        </a>
-        <a class="card wide" href="work/uk-research-agent.html">
-          <div class="cover">
-            <svg viewBox="0 0 400 230" aria-hidden="true">
-              <rect width="400" height="230" fill="#f4b936"/>
-              <g font-family="DM Sans, sans-serif" font-size="18" font-weight="600" fill="#40121f"><text x="36" y="66">Before: about a week</text><text x="36" y="148">After: 4 to 8 hours</text></g>
-              <g fill="#40121f"><rect x="36" y="80" width="42" height="26"/><rect x="84" y="80" width="42" height="26"/><rect x="132" y="80" width="42" height="26"/><rect x="180" y="80" width="42" height="26"/><rect x="228" y="80" width="42" height="26"/><rect x="276" y="80" width="42" height="26"/><rect x="324" y="80" width="42" height="26"/></g>
-              <rect x="36" y="162" width="42" height="26" fill="#f8f6f0"/>
-            </svg>
-            <div class="peek">
-              <p><b>The job:</b> seven steps of competitor research, all done by hand.</p>
-              <p><b>My part:</b> I scoped the AI agent and delivered it.</p>
-            </div>
-          </div>
-          <div class="card-text">
-            <h3>Research agent for a UK company</h3>
-            <p>Their competitor research took about a week. Now it takes 4 to 8 hours.</p>
-          </div>
-        </a>
+        </div>
+
+        <div class="hero-meta hero-meta-right">
+          <p class="hero-manifesto">I save people money by asking who needs it before anyone builds it.</p>
+          <ul class="hero-disciplines" aria-label="Core Focus">
+            <li>Product Strategy</li>
+            <li>AI Systems</li>
+            <li>MVP Scoping</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section id="experience">
-      <div class="head">
-        <h2>Experience</h2>
-        <p>I built things first. Then I got more interested in whether we should.</p>
+    <!-- 2. Dark Atmospheric ABOUT ME Scroll-Expand Portal -->
+    <section class="about-track" id="about" data-nav-theme="dark">
+      <div class="about-sticky">
+        <div class="about-backdrop" id="aboutBackdrop" aria-hidden="true">
+          <img src="images/about-backdrop.jpg" width="1920" height="1080" alt="" decoding="async">
+          <div class="about-backdrop-veil"></div>
+        </div>
+
+        <div class="about-portal" id="aboutPortal">
+          <div class="about-portal-media" id="aboutSpotlight">
+            <img src="images/about-spotlight.jpg" width="1920" height="1080" alt="Minimalist diagonal light beam over a contemplative silhouette" decoding="async">
+            <div class="about-portal-vignette"></div>
+          </div>
+
+          <div class="about-hud" id="aboutHud">
+            <div class="about-hud-top">
+              <p class="about-headline">I ASK THE ANNOYING QUESTIONS FIRST — BEFORE ANYONE BURNS MONEY.</p>
+              <p class="about-location">ISLAMABAD, PK <span>·</span> US EASTERN OVERLAP</p>
+            </div>
+
+            <div class="about-hud-bottom">
+              <div class="about-copy">
+                <p class="about-kicker">
+                  <span>PHILOSOPHY &amp; BACKGROUND</span>
+                  <span class="about-kicker-tags">PRODUCT · AI ENGINEERING · MVP SCOPING</span>
+                </p>
+                <p class="about-statement">
+                  I’m Hasan, a product manager, and I save people money. I ask who needs this, and what they do today without it — because people burn money building things nobody will ever use. (I’ve seen it.) I have a background in engineering, so I can sit with the tech nerds too.
+                </p>
+              </div>
+              <div class="about-cta-group">
+                <a class="pill-btn pill-light" href="Hasan-Abbas-CV.pdf" download>Download my CV</a>
+                <a class="pill-btn pill-ghost" href="#work">See what I built</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-split-title" aria-hidden="true">
+          <span class="split-word split-left" id="splitAbout">ABOUT</span>
+          <span class="split-word split-right" id="splitMe">ME</span>
+        </div>
       </div>
-      <ol class="timeline">
-        <li>
-          <p class="dates">April 2025 to September 2026</p>
-          <h3>Product Manager</h3>
-          <p class="place">Saynt AI, Karachi</p>
-          <ul>
-            <li>Interviewed users, scoped MVPs, and wrote the PRDs, roadmaps and user stories.</li>
-            <li>Cut scope to hold delivery dates and pushed back on requests that weren’t essential.</li>
-            <li>Planned sprints with engineering teams of 6 to 8 and handled client communication.</li>
-            <li>Delivered a voice AI receptionist for a dental clinic and an operations web app for a law firm.</li>
-            <li>Came in 2 weeks early and 15% under the client’s development budget.</li>
-            <li>Owned UAT and sign-off, success metrics and launch plans.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="dates">December 2025 to May 2026</p>
-          <h3>System Automation Engineer</h3>
-          <p class="place">Appetiser Apps, Melbourne (remote)</p>
-          <ul>
-            <li>Built AI automation workflows for CRM, customer support and internal reporting.</li>
-            <li>Cut repetitive manual work with Zapier, HubSpot and Coda.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="dates">March 2024 to April 2025</p>
-          <h3>AI Engineer</h3>
-          <p class="place">Saynt AI, Karachi</p>
-          <ul>
-            <li>Built multi-agent systems with LangGraph, LangChain and CrewAI.</li>
-            <li>Made AI apps in production more accurate with Corrective RAG and self-reflection.</li>
-          </ul>
-        </li>
-      </ol>
     </section>
 
-    <section id="projects">
-      <div class="head">
-        <h2>Projects</h2>
+    <!-- 3. Dark Horizontal Scroll-Pinned Experience & Impact Section -->
+    <section class="exp-track" id="experience" data-nav-theme="dark">
+      <div class="exp-sticky">
+        <div class="exp-topbar">
+          <span class="exp-status-label" id="expStatusLabel">ORIGIN &amp; FOUNDATIONS</span>
+          <div class="exp-progress-wrap" aria-hidden="true">
+            <div class="exp-progress-fill" id="expProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="exp-watermark" id="expWatermark" aria-hidden="true">
+          <div class="exp-wm-row">PRODUCT MANAGER &nbsp;&nbsp; SYSTEM AUTOMATION &nbsp;&nbsp; AI ENGINEER &nbsp;&nbsp; GIKI COMPUTER SCIENCE</div>
+          <div class="exp-wm-row">2024 — 2026 &nbsp;&nbsp; SAYNT AI &nbsp;&nbsp; APPETISER APPS &nbsp;&nbsp; DEAN’S HONOUR LIST</div>
+        </div>
+
+        <div class="exp-viewport">
+          <div class="exp-rail" id="expRail">
+            <article class="exp-slide exp-slide-intro" data-label="ORIGIN &amp; FOUNDATIONS">
+              <div class="exp-slide-inner">
+                <span class="exp-chip">FOUNDATION &amp; JOURNEY</span>
+                <h2 class="exp-display">WHERE<br>I’VE BEEN</h2>
+                <p class="exp-lead">I built things first. Then I got more interested in whether we should.</p>
+                <p class="exp-scroll-cue">Scroll to trace the path →</p>
+              </div>
+            </article>
+
+            <article class="exp-slide" data-label="PRODUCT MANAGEMENT · SAYNT AI">
+              <div class="exp-slide-inner">
+                <div class="exp-meta-line">
+                  <span>APRIL 2025 — SEPTEMBER 2026</span>
+                  <span>SAYNT AI · KARACHI</span>
+                </div>
+                <h3 class="exp-role">PRODUCT<br>MANAGER</h3>
+                <p class="exp-desc">
+                  Interviewed users, scoped MVPs, wrote PRDs, roadmaps &amp; user stories, led sprints with engineering teams of 6 to 8, and cut non-essential scope to hold delivery dates.
+                </p>
+                <div class="exp-milestones">
+                  <div>
+                    <span class="ms-label">BUDGET &amp; SPEED</span>
+                    <p>Came in 2 weeks early and 15% under the client’s development budget.</p>
+                  </div>
+                  <div>
+                    <span class="ms-label">SHIPPED SYSTEMS</span>
+                    <p>Delivered a voice AI receptionist for a dental clinic and an ops web app for a law firm.</p>
+                  </div>
+                  <div>
+                    <span class="ms-label">OWNERSHIP</span>
+                    <p>Owned UAT, sign-off, success metrics, launch plans &amp; client communication.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-slide" data-label="SYSTEM AUTOMATION · APPETISER APPS">
+              <div class="exp-slide-inner">
+                <div class="exp-meta-line">
+                  <span>DECEMBER 2025 — MAY 2026</span>
+                  <span>APPETISER APPS · MELBOURNE (REMOTE)</span>
+                </div>
+                <h3 class="exp-role">SYSTEM<br>AUTOMATION</h3>
+                <p class="exp-desc">
+                  Built AI automation workflows for CRM, customer support, and internal reporting — removing repetitive operational bottlenecks across teams.
+                </p>
+                <div class="exp-milestones">
+                  <div>
+                    <span class="ms-label">WORKFLOWS</span>
+                    <p>Automated CRM pipelines, support routing, and recurring internal reporting.</p>
+                  </div>
+                  <div>
+                    <span class="ms-label">TOOLING STACK</span>
+                    <p>Eliminated manual handoffs using Zapier, HubSpot, and Coda.</p>
+                  </div>
+                  <div>
+                    <span class="ms-label">REMOTE DELIVERY</span>
+                    <p>Executed cleanly across Australian and international operating hours.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-slide" data-label="AI ENGINEERING · SAYNT AI">
+              <div class="exp-slide-inner">
+                <div class="exp-meta-line">
+                  <span>MARCH 2024 — APRIL 2025</span>
+                  <span>SAYNT AI · KARACHI</span>
+                </div>
+                <h3 class="exp-role">AI<br>ENGINEER</h3>
+                <p class="exp-desc">
+                  Built production multi-agent systems and retrieval pipelines before moving into product leadership — still opens Claude Code to test and ship directly.
+                </p>
+                <div class="exp-milestones">
+                  <div>
+                    <span class="ms-label">MULTI-AGENT</span>
+                    <p>Engineered agent orchestration with LangGraph, LangChain, and CrewAI.</p>
+                  </div>
+                  <div>
+                    <span class="ms-label">ACCURACY</span>
+                    <p>Improved production LLM reliability via Corrective RAG &amp; self-reflection.</p>
+                  </div>
+                  <div>
+                    <span class="ms-label">VELOCITY</span>
+                    <p>Shipped AI prototypes to production in 2–3 weeks; built core features for Trail &amp; Cortexa.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-slide" data-label="EDUCATION &amp; TRACK RECORD">
+              <div class="exp-slide-inner">
+                <div class="exp-meta-line">
+                  <span>2022 — 2026</span>
+                  <span>GIKI · BSc COMPUTER SCIENCE</span>
+                </div>
+                <h3 class="exp-role">GIKI &amp;<br>NUMBERS</h3>
+                <p class="exp-desc">
+                  BSc Computer Science at Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI). Made the Dean’s Honour List three times.
+                </p>
+                <div class="exp-milestones exp-milestones-4">
+                  <div>
+                    <span class="ms-big">5</span>
+                    <p>Client projects across the UK, US, Spain, Italy, and Africa.</p>
+                  </div>
+                  <div>
+                    <span class="ms-big">2 of 5</span>
+                    <p>Clients came back and asked for a Phase 2.</p>
+                  </div>
+                  <div>
+                    <span class="ms-big">15%</span>
+                    <p>Under a client’s development budget, and 2 weeks early.</p>
+                  </div>
+                  <div>
+                    <span class="ms-big">2–3 wks</span>
+                    <p>To get an AI prototype into production at Saynt AI.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="exp-tabs" id="expTabs" role="tablist" aria-label="Experience timeline chapters">
+          <button type="button" class="exp-tab is-active" data-index="0" role="tab" aria-selected="true">Origin</button>
+          <button type="button" class="exp-tab" data-index="1" role="tab" aria-selected="false">Product PM</button>
+          <button type="button" class="exp-tab" data-index="2" role="tab" aria-selected="false">Automation</button>
+          <button type="button" class="exp-tab" data-index="3" role="tab" aria-selected="false">AI Engineer</button>
+          <button type="button" class="exp-tab" data-index="4" role="tab" aria-selected="false">GIKI &amp; Impact</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Light Gallery — Scroll-Locked 3D Curved Obsidian Skills Showcase -->
+    <section class="skills-ribbon-track" id="skills" data-nav-theme="light">
+      <div class="skills-ribbon-sticky">
+        <div class="section-header-bar">
+          <div>
+            <h2 class="section-label">SKILLS</h2>
+            <p class="section-sub">Management rigor, operational tools, and hands-on AI engineering.</p>
+          </div>
+          <div class="carousel-controls">
+            <div class="skill-progress-wrap" aria-hidden="true">
+              <div class="skill-progress-fill" id="skillProgressFill"></div>
+            </div>
+            <span class="drag-hint">SCROLL OR CLICK</span>
+            <button class="ctrl-circle" id="skillPrev" type="button" aria-label="Previous skill pillar">←</button>
+            <button class="ctrl-circle" id="skillNext" type="button" aria-label="Next skill pillar">→</button>
+          </div>
+        </div>
+
+        <div class="ribbon-stage" id="ribbonStage">
+          <canvas class="ribbon-canvas" id="ribbonCanvas" aria-label="Interactive 3D curved showcase of Management, Tools, and Engineering skills"></canvas>
+          <div class="ribbon-fallback" id="ribbonFallback" hidden></div>
+        </div>
+
+        <div class="case-caption" id="skillCaption">
+          <div class="case-caption-top">
+            <h3 id="skillTitle">Management</h3>
+            <p id="skillSubtitle">Talking to users first, scoping tight MVPs, writing crisp PRDs, and cutting scope to hold delivery dates.</p>
+            <span class="case-counter" id="skillCounter">01 / 03</span>
+          </div>
+          <div class="case-quick-dots" id="skillDots" role="tablist" aria-label="Select skill pillar">
+            <button type="button" class="case-dot is-active" data-skill="0" role="tab" aria-selected="true">01 · Management</button>
+            <button type="button" class="case-dot" data-skill="1" role="tab" aria-selected="false">02 · Tools</button>
+            <button type="button" class="case-dot" data-skill="2" role="tab" aria-selected="false">03 · Engineering</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sr-only">
+        <h3>Management</h3>
+        <ul><li>User interviews</li><li>MVP scoping</li><li>PRDs</li><li>User stories</li><li>Acceptance criteria</li><li>Roadmaps</li><li>Success metrics</li><li>Sprint planning</li><li>UAT</li></ul>
+        <h3>Tools</h3>
+        <ul><li>Jira</li><li>ClickUp</li><li>Confluence</li><li>Slack</li><li>Claude Code</li><li>Cursor</li><li>Zapier</li><li>HubSpot</li><li>Coda</li></ul>
+        <h3>Engineering</h3>
+        <ul><li>Multi-agent systems</li><li>RAG</li><li>Prompt engineering</li><li>LangGraph</li><li>LangChain</li><li>Python</li><li>FastAPI</li><li>Django</li><li>SQL</li></ul>
+      </div>
+    </section>
+
+    <!-- 5. Light Gallery — Editorial Accordion strictly for PROJECTS (RAVEN & Trail) -->
+    <section class="skills-section" id="projects" data-nav-theme="light">
+      <div class="skills-intro">
+        <h2>PROJECTS</h2>
         <p>For any tech guy looking: I got my hands dirty in these projects too.</p>
       </div>
-      <ul class="tiles">
-        <li tabindex="0">
-          <h3>RAVEN</h3>
-          <p>AI agents that investigate a Python repository</p>
-          <div class="more"><p>One agent plans, one gathers evidence, one runs the code in Docker and one checks every finding. If there’s no evidence, RAVEN says so.</p></div>
-        </li>
-        <li tabindex="0">
-          <h3>Trail</h3>
-          <p>An AI career counsellor for students</p>
-          <div class="more"><p>It talks a student through their skills and goals, and looks up what each career asks for today.</p></div>
-        </li>
-      </ul>
-    </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skills">
-        <div>
-          <h3>Management</h3>
-          <ul><li>User interviews</li><li>MVP scoping</li><li>PRDs</li><li>User stories</li><li>Acceptance criteria</li><li>Roadmaps</li><li>Success metrics</li><li>Sprint planning</li><li>UAT</li></ul>
-        </div>
-        <div>
-          <h3>Tools</h3>
-          <ul><li>Jira</li><li>ClickUp</li><li>Confluence</li><li>Slack</li><li>Claude Code</li><li>Cursor</li><li>Zapier</li><li>HubSpot</li><li>Coda</li></ul>
-        </div>
-        <div>
-          <h3>Engineering</h3>
-          <ul><li>Multi-agent systems</li><li>RAG</li><li>Prompt engineering</li><li>LangGraph</li><li>LangChain</li><li>Python</li><li>FastAPI</li><li>Django</li><li>SQL</li></ul>
-        </div>
+      <div class="accordion-list" id="projectsAccordion">
+        <!-- Project 01: RAVEN -->
+        <article class="acc-item is-open">
+          <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="proj-panel-1">
+            <span class="acc-num">01</span>
+            <span class="acc-title">RAVEN</span>
+            <span class="acc-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="acc-body" id="proj-panel-1">
+            <div class="acc-body-inner">
+              <p class="acc-kicker-sub">AI AGENTS THAT INVESTIGATE A PYTHON REPOSITORY</p>
+              <p class="acc-desc">
+                One agent plans, one gathers evidence, one runs the code in Docker and one checks every finding. If there’s no evidence, RAVEN says so.
+              </p>
+              <div class="acc-footer">
+                <div class="acc-tags">
+                  <span class="acc-tags-label">ARCHITECTURE:</span>
+                  <span>Planner Agent · Evidence Gatherer · Isolated Docker Sandbox · Strict Verifier</span>
+                </div>
+                <span class="acc-badge">HANDS-ON BUILD</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02: Trail -->
+        <article class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="proj-panel-2">
+            <span class="acc-num">02</span>
+            <span class="acc-title">TRAIL</span>
+            <span class="acc-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="acc-body" id="proj-panel-2">
+            <div class="acc-body-inner">
+              <p class="acc-kicker-sub">AN AI CAREER COUNSELLOR FOR STUDENTS</p>
+              <p class="acc-desc">
+                It talks a student through their skills and goals, and looks up what each career asks for today — turning uncertainty into a realistic roadmap grounded in live market requirements.
+              </p>
+              <div class="acc-footer">
+                <div class="acc-tags">
+                  <span class="acc-tags-label">CAPABILITIES:</span>
+                  <span>Guided Skill Discovery · Live Role Requirements Lookup · Career Path Mapping</span>
+                </div>
+                <span class="acc-badge">HANDS-ON BUILD</span>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="education">
-      <div class="degree">
-        <h2>Education</h2>
-        <h3>BSc Computer Science</h3>
-        <p>Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI), 2022 to 2026. I made the Dean’s Honour List three times.</p>
+    <!-- 6. Light Gallery — 4-Item 3D Orbital Ring -> Vertical Tilted 3D Drum ("CASE STUDIES") -->
+    <section class="drum-track" id="work" data-nav-theme="light">
+      <div class="drum-sticky">
+        <div class="drum-header">
+          <div>
+            <h2 class="section-label">CASE STUDIES</h2>
+            <p class="section-sub">Who needed it, what I decided, and why.</p>
+          </div>
+          <div class="drum-mobile-controls">
+            <button class="ctrl-circle" id="drumPrev" type="button" aria-label="Previous case study">←</button>
+            <button class="ctrl-circle" id="drumNext" type="button" aria-label="Next case study">→</button>
+          </div>
+        </div>
+
+        <div class="drum-stage" id="drumStage">
+          <!-- Left Active Case Study Info -->
+          <div class="drum-left" id="drumLeft">
+            <span class="drum-tag" id="drumTag">01 / 04 · PRODUCT OWNERSHIP</span>
+            <h3 class="drum-active-title" id="drumTitle">Cortexa</h3>
+            <p class="drum-active-desc" id="drumDesc">
+              Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Owned two of its three products.
+            </p>
+            <p class="drum-decision" id="drumDecision">
+              <b>The call I like most:</b> letting the AI say “not sure, call them.”
+            </p>
+            <a class="case-open-btn drum-open-cta" id="drumLink" href="work/cortexa.html">Read case study →</a>
+          </div>
+
+          <!-- Center 3D Orbital Ring -> Vertical Drum Viewport (Strictly 4 Case Studies) -->
+          <div class="drum-center" id="drumCenter">
+            <div class="drum-emblem" id="drumEmblem" aria-hidden="true">
+              <span>CASES ’26</span>
+              <small>4 PRODUCT CASE STUDIES</small>
+            </div>
+            <div class="drum-world" id="drumWorld">
+              <article class="drum-card" data-idx="0">
+                <img src="images/cortexa-home.jpg" width="1920" height="975" alt="Cortexa Business Intelligence OS home page" decoding="async">
+                <span class="drum-card-badge">01 · Cortexa</span>
+              </article>
+              <article class="drum-card" data-idx="1">
+                <img src="images/jobfarming-fit.jpg" width="1200" height="1245" alt="jobfarming Go fit verdict and evidence report" decoding="async">
+                <span class="drum-card-badge">02 · jobfarming</span>
+              </article>
+              <article class="drum-card" data-idx="2">
+                <img src="images/quilt-form.jpg" width="1350" height="1350" alt="Quilt mandate form to build a family-office shortlist" decoding="async">
+                <span class="drum-card-badge">03 · Quilt</span>
+              </article>
+              <article class="drum-card" data-idx="3">
+                <img src="images/uk-research-card.png" width="1600" height="1000" alt="UK Research Agent 7-step automated pipeline benchmark" decoding="async">
+                <span class="drum-card-badge">04 · UK Research Agent</span>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Interactive Vertical Index (Strictly 4 Case Studies) -->
+          <div class="drum-right" id="drumRight" role="tablist" aria-label="Case studies index">
+            <button type="button" class="drum-idx-btn is-active" data-idx="0">Cortexa</button>
+            <button type="button" class="drum-idx-btn" data-idx="1">jobfarming</button>
+            <button type="button" class="drum-idx-btn" data-idx="2">Quilt</button>
+            <button type="button" class="drum-idx-btn" data-idx="3">UK Research Agent</button>
+          </div>
+        </div>
+
+        <div class="drum-footer-cue">
+          <span class="drum-cue-pill" id="drumCuePill">↓ SCROLL TO UNFOLD · CLICK CARD TO OPEN</span>
+        </div>
       </div>
-      <dl class="numbers">
-        <div><dd>5</dd><dt>client projects, for people in the UK, the US, Spain, Italy and Africa</dt></div>
-        <div><dd>2 of 5</dd><dt>clients came back and asked for a Phase 2</dt></div>
-        <div><dd>15%</dd><dt>under a client’s development budget, and 2 weeks early</dt></div>
-        <div><dd>2–3 weeks</dd><dt>to get an AI prototype into production at Saynt AI</dt></div>
-      </dl>
     </section>
   </main>
 
-  <footer id="contact">
-    <h2>Got an idea you’re sure about? Let me argue with it.</h2>
-    <p>Give me 10 minutes. You’ll leave with a better version of it, or a good reason to drop it. I’m polite about it, mostly.</p>
-    <p><a class="email" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
-    <p class="links"><a href="https://linkedin.com/in/hasan-abbas-90a88b265">LinkedIn</a> <a href="https://github.com/hasanAbbas2004">GitHub</a> <a href="Hasan-Abbas-CV.pdf" download>Download my CV</a></p>
-    <p>I’m based in Pakistan, comfortable with 7 to 8 hours of overlap with US Eastern time, and can start with two weeks’ notice.</p>
+  <!-- 7. Dark Minimalist Closing Footer -->
+  <footer class="site-footer" id="contact" data-nav-theme="dark">
+    <div class="footer-inner">
+      <p class="footer-eyebrow">GOT AN IDEA YOU’RE SURE ABOUT?</p>
+      <h2 class="footer-display">LET’S TALK</h2>
+      <p class="footer-copy">
+        Let me argue with it. Give me 10 minutes — you’ll leave with a better version of it, or a good reason to drop it. I’m polite about it, mostly.
+      </p>
+
+      <div class="footer-pills">
+        <a class="pill-btn pill-ghost" href="https://linkedin.com/in/hasan-abbas-90a88b265" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="pill-btn pill-ghost" href="https://github.com/hasanAbbas2004" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="pill-btn pill-ghost" href="Hasan-Abbas-CV.pdf" download>Download CV</a>
+        <button class="pill-btn pill-ghost" id="copyEmailBtn" type="button" data-email="ha170104pk@gmail.com">Copy Email</button>
+        <a class="pill-btn pill-light" href="mailto:ha170104pk@gmail.com">Contact Me</a>
+      </div>
+
+      <p class="footer-email">
+        <a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a>
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 HASAN ABBAS · ALL RIGHTS RESERVED</span>
+      <span>BASED IN PAKISTAN · 7–8H US EASTERN OVERLAP · 2 WEEKS NOTICE</span>
+    </div>
   </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

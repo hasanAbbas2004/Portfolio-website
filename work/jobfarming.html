@@ -3,148 +3,284 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>jobfarming, a case study by Hasan Abbas</title>
+  <title>jobfarming — Case Study by Hasan Abbas</title>
   <meta name="description" content="jobfarming turns one career profile into a CV, a cover letter and interview prep for each job, and every line has to be true.">
-  <meta property="og:title" content="jobfarming, a case study by Hasan Abbas">
+  <meta property="og:title" content="jobfarming — Case Study by Hasan Abbas">
   <meta property="og:description" content="jobfarming turns one career profile into a CV, a cover letter and interview prep for each job, and every line has to be true.">
   <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2309090b'/><path d='M10 8v16M22 8v16M10 16h12' stroke='%23f4f3ef' stroke-width='3.2' stroke-linecap='round'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body>
-  <header class="case-head">
-    <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
-    <div class="intro">
-      <h1>jobfarming</h1>
-      <p>jobfarming turns one career profile into a CV, a cover letter and interview prep for each job, and every line has to be true.</p>
+<body class="case-page">
+  <div class="cs-progress-bar" id="csProgressBar" aria-hidden="true"></div>
+
+  <header class="site-nav" id="siteNav" data-theme="dark">
+    <a class="nav-brand" href="../index.html#work">← PORTFOLIO</a>
+
+    <nav class="nav-pill" aria-label="Case study sections">
+      <a href="#overview" data-section="overview" class="is-active">Overview</a>
+      <a href="#story" data-section="story">Problem</a>
+      <a href="#process" data-section="process">Workflow</a>
+      <a href="#decisions" data-section="decisions">Decisions</a>
+      <a href="#artifact" data-section="artifact">Output</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="nav-cv" href="quilt.html">Next: Quilt →</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span>
+      </button>
     </div>
-    <figure><img src="../images/jobfarming-fit.jpg" width="1200" height="1245" alt="A jobfarming fit report: a Go verdict, then each requirement marked as evidence or gap"><figcaption>A fit report for a made-up engineer: Go, and why.</figcaption></figure>
   </header>
-  <main class="case">
-    <dl class="facts">
-      <div><dd>200–300</dd><dt>applications, what candidates told me they’d sent</dt></div>
-      <div><dd>10</dd><dt>job systems it reads directly</dt></div>
-      <div><dd>118</dd><dt>company boards scanned in about 10 minutes, down from 40</dt></div>
-      <div><dd>$0</dd><dt>in extra AI bills, because it runs in Claude Code</dt></div>
-    </dl>
-    <section class="part">
-      <h2>The problem</h2>
-      <div class="body">
-        <div class="decisions">
-          <div><h3>Finding the right jobs</h3><p>No single job board has them all. The one you’d love might only be on the company’s own careers page.</p></div>
-          <div><h3>Saying what you want, again</h3><p>Your role, your location, your salary. You tell every site, and you still scroll past jobs you’d never take.</p></div>
-          <div><h3>A new CV for every job</h3><p>Each job asks for something different, so you should tailor it each time. Most people get tired and send the same one everywhere.</p></div>
-          <div><h3>And a cover letter too</h3><p>You’ve just finished the CV, and now you have to explain why you want to work there.</p></div>
-          <div><h3>Remembering everything about you</h3><p>The project from two years ago, the number that proved it worked. You need it tonight and you can’t remember it.</p></div>
-          <div><h3>Remembering what you wrote</h3><p>A company calls three weeks later. Which CV did you send them, and what did you say in the form?</p></div>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="Mobile Case Study Navigation">
+      <a href="#overview"><span>01</span>Overview</a>
+      <a href="#story"><span>02</span>The Problem</a>
+      <a href="#process"><span>03</span>What It Does</a>
+      <a href="#decisions"><span>04</span>Product Decisions</a>
+      <a href="#artifact"><span>05</span>What Comes Out</a>
+      <a href="quilt.html"><span>→</span>Next: Quilt</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a class="pill-btn pill-light" href="../index.html#work">← Back to Portfolio</a>
+      <a class="pill-btn pill-ghost" href="../Hasan-Abbas-CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ACT I: Dark Obsidian Cinema Hero -->
+    <section class="cs-hero" id="overview" data-nav-theme="dark">
+      <span class="cs-hero-watermark" aria-hidden="true">02</span>
+
+      <div class="cs-hero-head">
+        <div class="cs-hero-meta">
+          <span class="cs-pill-tag">CASE STUDY 02 / 04</span>
+          <span class="cs-pill-tag">EVIDENCE-LOCKED AI · CLAUDE CODE</span>
         </div>
-        <p class="after">And you have to track all of it like your life depends on it.</p>
-      </div>
-    </section>
-    <section class="cost">
-      <div>
-        <h2>What it costs you</h2>
-        <p class="say">I interviewed candidates, and they told me they’d applied to around 200 to 300 jobs.</p>
-        <p>You can use online tools, but they’re going to cost you. Imagine paying for that without a job.</p>
-        <p>jobfarming only needs Claude Code. You’ll want that anyway, to build your portfolio and get better at your work. So why not use it to find a good job too?</p>
-      </div>
-      <div class="bill">
-        <h3>One job search</h3>
-        <dl>
-          <div><dt>Applications</dt><dd>200 to 300</dd></div>
-          <div><dt>Time on each one, let’s say</dt><dd>30 minutes</dd></div>
-          <div><dt>Remembering what you wrote</dt><dd>every time</dd></div>
-          <div><dt>Online tools</dt><dd>extra</dd></div>
-          <div><dt>Paycheck while you look</dt><dd>none</dd></div>
-          <div class="total"><dt>Your time</dt><dd>100 to 150 hours</dd></div>
-        </dl>
-      </div>
-    </section>
-    <section class="offer">
-      <div class="head">
-        <h2>What it does</h2>
-        <p>Six services. You can use one, or all of them.</p>
-      </div>
-      <ul class="services">
-        <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3"/><circle cx="24" cy="18" r="5"/><path d="M16 32c0-9 16-9 16 0"/></svg><h3>Career profile</h3><p>Import your CV once and add wins as they happen. Everything else is built from it.</p><p class="get"><b>You get</b> One place for every detail about you</p></li>
-        <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 11 11"/></svg><h3>Job search</h3><p>It scans company job boards and remote job sites, and drops the ones that don’t suit you.</p><p class="get"><b>You get</b> A list of jobs that match your preferences</p></li>
-        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V26M24 26 10 12M24 26l14-14M10 21v-9h9M38 21v-9h-9"/></svg><h3>Fit check</h3><p>It compares the job with your profile, requirement by requirement.</p><p class="get"><b>You get</b> Go, Maybe or Skip, and why</p></li>
-        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12zM29 5v8h8M18 22h13M18 29h13M18 36h8"/></svg><h3>Applications</h3><p>It writes everything the application asks for, for that one job.</p><p class="get"><b>You get</b> An ATS-friendly CV, a cover letter and form answers</p></li>
-        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 8h26v18H17l-7 7v-7H5zM36 17h7v18h-5v7l-7-7H20v-4"/></svg><h3>Interview prep</h3><p>It turns the job and your gaps into a prep sheet, then interviews you.</p><p class="get"><b>You get</b> A study list and a mock interview with notes</p></li>
-        <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="32" rx="3"/><path d="M7 19h34M16 5v9M32 5v9m-15 17 5 5 10-10"/></svg><h3>Tracking</h3><p>It remembers every application, what you sent and when you last heard back.</p><p class="get"><b>You get</b> A list of who to follow up with, and when</p></li>
-      </ul>
-    </section>
-    <section class="journey">
-      <h2>The journey</h2>
-      <ol>
-        <li><h3>Just for me</h3><p>A solo project, to run my own job search from Claude Code.</p></li>
-        <li><h3>Then an app</h3><p>I built a web app around it, asked who needed it, and took it out.</p></li>
-        <li><h3>Then a plugin</h3><p>One install, and it works from any Claude Code session.</p></li>
-        <li><h3>Now it’s yours</h3><p>It’s public. Add the job boards you care about and find jobs you’d actually apply to.</p></li>
-      </ol>
-    </section>
-    <section class="calls">
-      <div class="board">
-        <div class="top">
-          <h2>What I decided</h2>
-          <p>Crossed out is what I said no to.<span class="hint"> Hover for the reason.</span></p>
+        <h1 class="cs-hero-title">JOBFARMING</h1>
+        <div class="cs-hero-row">
+          <p class="cs-hero-lead">
+            Turns one career profile into a CV, a cover letter, and interview prep for each job — and every single line has to be true.
+          </p>
+          <div class="cs-hero-actions">
+            <a class="pill-btn pill-light" href="#decisions">Key decisions ↓</a>
+            <a class="pill-btn pill-ghost" href="#artifact">See generated CV</a>
+          </div>
         </div>
-        <ul>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Let the AI fill in the blanks</s></p><h3>Ask you for the missing fact</h3><div class="more"><p>If you haven’t given it a number, it asks. Your profile gets better every time.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>A 74% match</s></p><h3>Go, Maybe or Skip</h3><div class="more"><p>A percentage doesn’t tell you what to do tonight. This does, with the reason in one sentence.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>One job board</s></p><h3>Every board you care about</h3><div class="more"><p>It reads companies’ own boards and remote job sites together. A job on both shows up once.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Apply for you</s></p><h3>You press send</h3><div class="more"><p>Your name is on the application, so you get the last look.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Skip anything imperfect</s></p><h3>When in doubt, keep the job</h3><div class="more"><p>Missing a good job costs you more than reading a bad one. Only a real deal-breaker forces a Skip.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>A web app</s></p><h3>One command</h3><div class="more"><p>Everyone using jobfarming is already in Claude Code, so it lives there too.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Send it and forget it</s></p><h3>Keep a copy of what you sent</h3><div class="more"><p>When they call three weeks later, you know which CV they’re looking at.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Generic interview tips</s></p><h3>Study your own gaps</h3><div class="more"><p>Whatever the job asks for and your profile lacks becomes your study list.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Built for engineers like me</s></p><h3>Any profession</h3><div class="more"><p>I test it on a made-up engineer, a salesperson and a product manager.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>Your career on my server</s></p><h3>Your career on your computer</h3><div class="more"><p>You can open it, edit it and take it anywhere.</p></div></li>
-          <li tabindex="0"><p class="no"><span class="sr">Instead of: </span><s>A 40-minute scan</s></p><h3>About 10 minutes</h3><div class="more"><p>Nobody sits through 40 minutes, so I got it down.</p></div></li>
-        </ul>
       </div>
-      <div class="lock">
+
+      <figure class="cs-hero-stage" id="csHeroStage" data-lightbox>
+        <div class="cs-stage-chrome">
+          <span class="cs-chrome-dots"><i></i><i></i><i></i></span>
+          <span>JOBFARMING · GO VERDICT &amp; EVIDENCE REPORT</span>
+          <span class="cs-zoom-cue">EXPAND ⤢</span>
+        </div>
+        <div class="cs-hero-media-wrap">
+          <img src="../images/jobfarming-fit.jpg" width="1200" height="1245" alt="A jobfarming fit report: a Go verdict, then each requirement marked as evidence or gap">
+        </div>
+        <figcaption class="cs-stage-caption">A fit report for a made-up engineer: a clear Go verdict, with every requirement backed by evidence or marked as a gap.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ACT II: Architectural Metrics Band -->
+    <section class="cs-metrics" data-nav-theme="light">
+      <dl class="cs-metrics-grid">
+        <div class="cs-metric-item" data-reveal><dd>3</dd><dt>clear verdicts for any job: Go, Maybe, or Skip</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>10</dd><dt>job systems read directly with zero copy-paste</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>118</dd><dt>company boards scanned in ~10 minutes, down from 40</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>$0</dd><dt>in extra AI bills, because it runs natively in Claude Code</dt></div>
+      </dl>
+    </section>
+
+    <!-- ACT III: Sticky Editorial Narrative -->
+    <section class="cs-story" id="story" data-nav-theme="light">
+      <article class="cs-chapter">
+        <div class="cs-chapter-rail">
+          <span class="cs-chapter-num">01 / THE PROBLEM</span>
+          <h2>Fast AI lies.<br>Honest tailoring is slow.</h2>
+        </div>
+        <div class="cs-chapter-body" data-reveal>
+          <p class="cs-lead-para">
+            A genuinely strong application takes hours — tailoring the CV, writing a letter, answering form prompts, and prepping for the interview — so most people blast the same generic CV everywhere.
+          </p>
+          <p class="cs-body-para">
+            Off-the-shelf AI tools are faster, but they quietly invent facts and inflate numbers — leaving you to explain hallucinations across the interview table. jobfarming eliminates both traps.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ACT IV: Dark Obsidian Illuminated Workflow Rail -->
+    <section class="cs-process" id="process" data-nav-theme="dark">
+      <span class="cs-process-watermark" aria-hidden="true">SIX STAGES</span>
+
+      <div class="cs-process-top">
         <div>
-          <h3>Facts are locked</h3>
-          <p>Everything else depends on this one. The AI can reword your profile, but it can’t add to it. A separate check, with no AI in it, looks up the numbers, dates and names.</p>
+          <span class="cs-pill-tag" style="margin-bottom:0.9rem;">END-TO-END FLOW</span>
+          <h2>What it does</h2>
         </div>
-        <p class="proof"><b>Your profile says</b> Rebuilt the payments service, cutting failed payments by <mark>35%</mark></p>
-        <p class="proof"><b>Goes on your CV</b> Cut failed payments by <mark>35%</mark> by rebuilding the payments service</p>
-        <p class="proof fail"><b>Gets blocked</b> Cut failed payments by <mark>50%</mark> by rebuilding the payments service</p>
+        <span class="cs-process-counter" id="csProcessCounter">STEP 01 / 06</span>
+      </div>
+
+      <div class="cs-process-track" aria-hidden="true">
+        <div class="cs-process-beam" id="csProcessBeam"></div>
+      </div>
+
+      <div class="cs-process-grid">
+        <article class="cs-step-card is-active" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">01</span><span class="cs-step-dot"></span></div>
+          <h3>Profile</h3>
+          <p>Import your CV once and log concrete wins locally as they happen.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">02</span><span class="cs-step-dot"></span></div>
+          <h3>Find</h3>
+          <p>Scans company job boards directly and drops roles that don’t suit you.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">03</span><span class="cs-step-dot"></span></div>
+          <h3>Decide</h3>
+          <p>Compares each role against your verified profile and returns Go, Maybe, or Skip.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">04</span><span class="cs-step-dot"></span></div>
+          <h3>Apply</h3>
+          <p>Drafts the tailored CV, cover letter, and form answers locked strictly to real facts.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">05</span><span class="cs-step-dot"></span></div>
+          <h3>Prepare</h3>
+          <p>Turns missing requirements into a focused study sheet and runs a mock interview.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">06</span><span class="cs-step-dot"></span></div>
+          <h3>Follow up</h3>
+          <p>Tracks every application and flags exactly who needs a follow-up next.</p>
+        </article>
       </div>
     </section>
-    <section class="cv">
-      <div>
-        <h2>An ATS-friendly CV template</h2>
-        <p>Many companies run your CV through software (an ATS) before a person sees it. So the template is built for that software to read.</p>
-        <ul>
-          <li>One column, so lines don’t get mixed up</li>
-          <li>Real text, with no tables or images</li>
-          <li>The usual headings, like Experience and Skills</li>
-          <li>One page where possible</li>
-        </ul>
-        <p>jobfarming also scores every CV it makes for this. The template gets 100 out of 100 on that check.</p>
-        <div class="buttons"><a class="button" href="../ats-cv-template.pdf" download>Download the template</a></div>
+
+    <!-- ACT V: Signature Call Cinema Monolith + Decision Matrix -->
+    <section class="cs-decisions-section" id="decisions" data-nav-theme="light">
+      <div class="cs-signature" data-reveal>
+        <div class="cs-signature-inner">
+          <div>
+            <span class="cs-signature-label">SIGNATURE PRODUCT CALL</span>
+            <h2>I took the entire web app out.</h2>
+          </div>
+          <div class="cs-signature-body">
+            <p>
+              I had already built a web app for jobfarming. Then I asked my own annoying question: <strong>who actually needs this?</strong> Everyone using jobfarming was already living inside Claude Code.
+            </p>
+            <p>
+              So I deleted the web app. Now you run one command, pay $0 in extra API bills, and keep your career data permanently on your own computer.
+            </p>
+          </div>
+        </div>
       </div>
-      <a class="sheet" href="../ats-cv-template.pdf"><img src="../images/ats-cv-template.jpg" width="1270" height="1797" alt="The CV template, with tips in place of each section’s text. Opens the PDF."></a>
+
+      <div class="cs-decisions-head">
+        <h2>What I decided</h2>
+        <p>9 MORE PRODUCT CALLS · HOVER TO FOCUS</p>
+      </div>
+
+      <div class="cs-decision-grid">
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 01</span><span class="cs-dec-tag">VERIFICATION</span></div>
+          <h3>Facts are locked</h3>
+          <p>The AI can reword your profile, but every line has to point back to an entry in it. A separate non-AI check blocks any name, date, or number it can’t find there.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 02</span><span class="cs-dec-tag">NO GUESSING</span></div>
+          <h3>Ask, don’t guess</h3>
+          <p>If a line needs a fact you haven’t given, it asks you for it — so your profile gets stronger every single run.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 03</span><span class="cs-dec-tag">SAID NO TO SCORES</span></div>
+          <h3>A verdict instead of a score</h3>
+          <p>“74% match” doesn’t tell you what to do tonight. Go, Maybe, or Skip does — with the reason in one sentence.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 04</span><span class="cs-dec-tag">ASYMMETRIC RISK</span></div>
+          <h3>When in doubt, keep the job</h3>
+          <p>Wrongly skipping a great job costs more than skimming a bad one. Only a true deal-breaker forces a Skip, like a blocked company.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 05</span><span class="cs-dec-tag">HUMAN CONTROL</span></div>
+          <h3>You press send</h3>
+          <p>It prepares everything and stops right there. Your name is on the application, so you always get the last look.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 06</span><span class="cs-dec-tag">GENERALITY</span></div>
+          <h3>Any profession</h3>
+          <p>Tested continuously across a made-up engineer, a salesperson, and a product manager so it doesn’t only work for people like me.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 07</span><span class="cs-dec-tag">INTERVIEW PREP</span></div>
+          <h3>Prep comes from the gaps</h3>
+          <p>Whatever the role asks for and your profile lacks automatically becomes your targeted study list.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 08</span><span class="cs-dec-tag">PRIVACY</span></div>
+          <h3>Your data stays with you</h3>
+          <p>Your career is personal, so the profile lives locally on your machine. Open it, edit it, take it anywhere.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 09</span><span class="cs-dec-tag">PERFORMANCE</span></div>
+          <h3>Make the scan worth waiting for</h3>
+          <p>A full board scan originally took 40 minutes — far too long to sit through. Optimized it down to ~10 minutes.</p>
+        </article>
+      </div>
     </section>
-    <section class="part">
-      <h2>Try it</h2>
-      <div class="body">
-        <p>The plugin is free and open source. You need Claude Code and uv, a free Python tool. Then type these two lines in Claude Code:</p>
-        <pre><code>/plugin marketplace add hasanAbbas2004/jobfarming
-/plugin install jobfarming@jobfarming</code></pre>
-        <div class="buttons"><a class="button" href="https://github.com/hasanAbbas2004/jobfarming">See it on GitHub</a></div>
-      </div>
+
+    <!-- ACT VI: Visual Artifact Stage -->
+    <section class="cs-artifact" id="artifact" data-nav-theme="light">
+      <figure class="cs-artifact-frame" data-reveal data-lightbox>
+        <div class="cs-artifact-head">
+          <h2>What comes out</h2>
+          <span class="cs-zoom-cue">CLICK TO INSPECT FULLSCREEN ⤢</span>
+        </div>
+        <div class="cs-artifact-img">
+          <img src="../images/jobfarming-cv.jpg" width="1290" height="705" alt="A one-page CV made by jobfarming for a made-up engineer">
+        </div>
+        <figcaption class="cs-stage-caption">A one-page CV generated for the same made-up engineer. Every line traces cleanly back to verified profile entries.</figcaption>
+      </figure>
     </section>
   </main>
-  <footer>
-    <h2>Want to talk about it?</h2>
-    <p><a class="email" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
-    <p class="links"><a href="quilt.html">Next: Quilt</a> <a href="../index.html#work">All case studies</a></p>
+
+  <!-- ACT VII: Next Case Study Banner + Dark Footer -->
+  <a class="cs-next-banner" href="quilt.html" data-nav-theme="dark">
+    <div class="cs-next-inner">
+      <div>
+        <p class="cs-next-eyebrow">NEXT CASE STUDY · 03 / 04</p>
+        <p class="cs-next-title">QUILT</p>
+      </div>
+      <span class="cs-next-arrow" aria-hidden="true">→</span>
+    </div>
+  </a>
+
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="footer-inner">
+      <p class="footer-eyebrow">WANT TO TALK ABOUT JOBFARMING?</p>
+      <h2 class="footer-display">LET’S TALK</h2>
+      <p class="footer-copy">Want to talk about cutting unnecessary UI, or designing AI tools people can actually trust?</p>
+      <div class="footer-pills">
+        <a class="pill-btn pill-ghost" href="../index.html#work">All Case Studies</a>
+        <a class="pill-btn pill-ghost" href="../Hasan-Abbas-CV.pdf" download>Download CV</a>
+        <a class="pill-btn pill-light" href="mailto:ha170104pk@gmail.com">Contact Me</a>
+      </div>
+      <p class="footer-email"><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HASAN ABBAS · PRODUCT MANAGER</span>
+      <span><a href="../index.html">RETURN TO PORTFOLIO</a></span>
+    </div>
   </footer>
+
+  <script src="case.js" defer></script>
 </body>
 </html>

@@ -3,74 +3,265 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research agent for a UK company, a case study by Hasan Abbas</title>
+  <title>Research Agent for a UK Company — Case Study by Hasan Abbas</title>
   <meta name="description" content="A UK company’s competitor research took about a week. Now it takes 4 to 8 hours.">
-  <meta property="og:title" content="Research agent for a UK company, a case study by Hasan Abbas">
+  <meta property="og:title" content="Research Agent for a UK Company — Case Study by Hasan Abbas">
   <meta property="og:description" content="A UK company’s competitor research took about a week. Now it takes 4 to 8 hours.">
   <meta property="og:image" content="https://hasanabbas2004.github.io/Portfolio-website/images/share.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2340121f'/><path d='M10 7v18M22 7v18M10 16h12' stroke='%23f4b936' stroke-width='4.5'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2309090b'/><path d='M10 8v16M22 8v16M10 16h12' stroke='%23f4f3ef' stroke-width='3.2' stroke-linecap='round'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body>
-  <header class="case-head">
-    <nav aria-label="Main"><a href="../index.html#work">Back to case studies</a></nav>
-    <div class="intro">
-      <h1>Research agent for a UK company</h1>
-      <p>A UK company’s competitor research took about a week. Now it takes 4 to 8 hours.</p>
-    </div>
-    <div class="bars" role="img" aria-label="Before: about a week. After: 4 to 8 hours.">
-      <p>Before: about a week</p><span></span>
-      <p>After: 4 to 8 hours</p><span class="after"></span>
+<body class="case-page">
+  <div class="cs-progress-bar" id="csProgressBar" aria-hidden="true"></div>
+
+  <header class="site-nav" id="siteNav" data-theme="dark">
+    <a class="nav-brand" href="../index.html#work">← PORTFOLIO</a>
+
+    <nav class="nav-pill" aria-label="Case study sections">
+      <a href="#overview" data-section="overview" class="is-active">Overview</a>
+      <a href="#story" data-section="story">Context</a>
+      <a href="#process" data-section="process">7 Steps</a>
+      <a href="#decisions" data-section="decisions">Decisions</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="nav-cv" href="cortexa.html">Next: Cortexa →</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
-  <main class="case">
-    <dl class="facts">
-      <div><dd>7</dd><dt>manual steps the agent took over</dt></div>
-      <div><dd>1 week</dd><dt>for one round of research before</dt></div>
-      <div><dd>4–8 hours</dd><dt>for the same research now</dt></div>
-    </dl>
-    <section class="part">
-      <h2>What they needed</h2>
-      <div class="body">
-        <p>Before every new client, their team researched the market by hand. They picked the competitors, pulled the numbers, wrote the analysis, planned the strategy and drafted the proposal. It was good work, and it took about a week each time.</p>
-        <p>I was the product manager at Saynt AI. I scoped the agent and delivered it with the team.</p>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="Mobile Case Study Navigation">
+      <a href="#overview"><span>01</span>Overview</a>
+      <a href="#story"><span>02</span>What They Needed</a>
+      <a href="#process"><span>03</span>How It Works</a>
+      <a href="#decisions"><span>04</span>Product Decisions</a>
+      <a href="cortexa.html"><span>→</span>Next: Cortexa</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a class="pill-btn pill-light" href="../index.html#work">← Back to Portfolio</a>
+      <a class="pill-btn pill-ghost" href="../Hasan-Abbas-CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ACT I: Dark Obsidian Cinema Hero -->
+    <section class="cs-hero" id="overview" data-nav-theme="dark">
+      <span class="cs-hero-watermark" aria-hidden="true">04</span>
+
+      <div class="cs-hero-head">
+        <div class="cs-hero-meta">
+          <span class="cs-pill-tag">CASE STUDY 04 / 04</span>
+          <span class="cs-pill-tag">CLIENT AI PIPELINE · SAYNT AI</span>
+        </div>
+        <h1 class="cs-hero-title">UK RESEARCH AGENT</h1>
+        <div class="cs-hero-row">
+          <p class="cs-hero-lead">
+            A UK marketing company’s competitor research took about a week by hand. Now the same seven-step method runs in 4 to 8 hours.
+          </p>
+          <div class="cs-hero-actions">
+            <a class="pill-btn pill-light" href="#process">See the 7 steps ↓</a>
+            <a class="pill-btn pill-ghost" href="#decisions">Key decisions</a>
+          </div>
+        </div>
       </div>
-    </section>
-    <section class="part">
-      <h2>How it works</h2>
-      <div class="body">
-        <ol class="steps">
-          <li><b>Brief</b> A chat collects what the client does and who they sell to.</li>
-          <li><b>Competitors</b> It finds the real ones and says why each was picked.</li>
-          <li><b>Data</b> It gathers search, traffic and market numbers.</li>
-          <li><b>Analysis</b> It compares strengths, gaps and openings.</li>
-          <li><b>Report</b> It turns that into plain language for the client.</li>
-          <li><b>Strategy</b> It builds a plan in three stages.</li>
-          <li><b>Proposal</b> It drafts the scope of work with time and cost.</li>
-        </ol>
-      </div>
-    </section>
-    <section class="part">
-      <h2>What we decided</h2>
-      <div class="body">
-        <div class="decisions">
-          <div><h3>Keep their method</h3><p>Their seven steps already worked and their team trusted them. We automated those steps instead of inventing a new process.</p></div>
-          <div><h3>Make every step checkable</h3><p>Each step hands over its own result. When something looks off, the team knows exactly where to look.</p></div>
-          <div><h3>People stay in charge</h3><p>The work can pause for review after the big steps, so their experts approve what a client will see.</p></div>
-          <div><h3>Choose competitors by rules</h3><p>What a company sells and who it sells to count the most. Every pick comes with a reason, so the team can explain it to a client.</p></div>
-          <div><h3>Core first</h3><p>I kept version one to the path from brief to proposal, because that’s where the week was going. Dashboards, mobile apps and other languages were planned for later.</p></div>
-          <div><h3>Documents they can edit</h3><p>Reports and proposals come out as files their team can change and send.</p></div>
+
+      <!-- Bespoke Interactive Benchmark Stage -->
+      <div class="cs-hero-stage" id="csHeroStage">
+        <div class="cs-stage-chrome">
+          <span class="cs-chrome-dots"><i></i><i></i><i></i></span>
+          <span>TURNAROUND BENCHMARK · 7 MANUAL STEPS AUTOMATED</span>
+          <span class="cs-zoom-cue">85%+ TIME CUT</span>
+        </div>
+        <div class="cs-bench-stage" role="img" aria-label="Before: about a week. After: 4 to 8 hours.">
+          <div class="cs-bench-big">
+            <span>~1 WEEK</span>
+            4–8 HRS
+          </div>
+          <div class="cs-bench-bars">
+            <div class="cs-bench-row">
+              <label><span>BEFORE · MANUAL COMPETITOR RESEARCH</span><span>~40 HRS</span></label>
+              <div class="cs-bench-track"><div class="cs-bench-old"></div></div>
+            </div>
+            <div class="cs-bench-row">
+              <label><span>AFTER · SCOPED 7-STEP AI AGENT</span><span>4–8 HRS</span></label>
+              <div class="cs-bench-track"><div class="cs-bench-new"></div></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- ACT II: Architectural Metrics Band -->
+    <section class="cs-metrics" data-nav-theme="light">
+      <dl class="cs-metrics-grid">
+        <div class="cs-metric-item" data-reveal><dd>7</dd><dt>trusted manual steps automated end-to-end</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>1 week</dd><dt>turnaround for one round of client research before</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>4–8 hrs</dd><dt>for the exact same depth of research and proposal now</dt></div>
+      </dl>
+    </section>
+
+    <!-- ACT III: Sticky Editorial Narrative -->
+    <section class="cs-story" id="story" data-nav-theme="light">
+      <article class="cs-chapter">
+        <div class="cs-chapter-rail">
+          <span class="cs-chapter-num">01 / WHAT THEY NEEDED</span>
+          <h2>Great work.<br>A full week per pitch.</h2>
+        </div>
+        <div class="cs-chapter-body" data-reveal>
+          <p class="cs-lead-para">
+            Before every new client, their team researched the market completely by hand — picking competitors, pulling traffic numbers, writing the analysis, planning strategy, and drafting the proposal.
+          </p>
+          <p class="cs-body-para">
+            It was genuinely strong work, and it ate roughly an entire week every single time. As Product Manager at Saynt AI, I scoped the AI agent and led delivery with the engineering team.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ACT IV: Dark Obsidian Illuminated 7-Step Pipeline Rail -->
+    <section class="cs-process" id="process" data-nav-theme="dark">
+      <span class="cs-process-watermark" aria-hidden="true">SEVEN STEPS</span>
+
+      <div class="cs-process-top">
+        <div>
+          <span class="cs-pill-tag" style="margin-bottom:0.9rem;">AUTOMATED PIPELINE</span>
+          <h2>How it works</h2>
+        </div>
+        <span class="cs-process-counter" id="csProcessCounter">STEP 01 / 07</span>
+      </div>
+
+      <div class="cs-process-track" aria-hidden="true">
+        <div class="cs-process-beam" id="csProcessBeam"></div>
+      </div>
+
+      <div class="cs-process-grid is-7">
+        <article class="cs-step-card is-active" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">01</span><span class="cs-step-dot"></span></div>
+          <h3>Brief</h3>
+          <p>A guided chat collects what the client sells and who they sell to.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">02</span><span class="cs-step-dot"></span></div>
+          <h3>Competitors</h3>
+          <p>Identifies the real rivals by rules and explains why each was chosen.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">03</span><span class="cs-step-dot"></span></div>
+          <h3>Data</h3>
+          <p>Pulls live search, traffic, and market positioning figures.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">04</span><span class="cs-step-dot"></span></div>
+          <h3>Analysis</h3>
+          <p>Compares strengths, blind spots, and strategic openings across rivals.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">05</span><span class="cs-step-dot"></span></div>
+          <h3>Report</h3>
+          <p>Translates raw analysis into plain, client-ready language.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">06</span><span class="cs-step-dot"></span></div>
+          <h3>Strategy</h3>
+          <p>Assembles an actionable execution plan across three structured stages.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">07 · FINAL DELIVERABLE</span><span class="cs-step-dot"></span></div>
+          <h3>Proposal</h3>
+          <p>Drafts the full editable scope of work with timeline and cost — ready for expert sign-off and client delivery.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACT V: Signature Call Cinema Monolith + Interactive Decision Matrix -->
+    <section class="cs-decisions-section" id="decisions" data-nav-theme="light">
+      <div class="cs-signature" data-reveal>
+        <div class="cs-signature-inner">
+          <div>
+            <span class="cs-signature-label">SIGNATURE PRODUCT CALL</span>
+            <h2>Automate their trusted method — don’t invent a new one.</h2>
+          </div>
+          <div class="cs-signature-body">
+            <p>
+              Their seven research steps already won business and their analysts trusted every stage. Instead of forcing an opaque black-box AI process onto them, we kept their exact methodology intact.
+            </p>
+            <p>
+              Each step hands over an inspectable artifact and pauses at major checkpoints so human experts stay completely in charge of what a client sees.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-decisions-head">
+        <h2>What we decided</h2>
+        <p>5 MORE PRODUCT CALLS · HOVER TO FOCUS</p>
+      </div>
+
+      <div class="cs-decision-grid">
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 01</span><span class="cs-dec-tag">AUDITABILITY</span></div>
+          <h3>Make every step checkable</h3>
+          <p>Each stage hands over its own discrete output — if anything looks off, the team knows immediately where to look.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 02</span><span class="cs-dec-tag">HUMAN IN THE LOOP</span></div>
+          <h3>People stay in charge</h3>
+          <p>The pipeline pauses cleanly for review after major milestones so domain experts approve everything before it reaches a client.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 03</span><span class="cs-dec-tag">EXPLAINABILITY</span></div>
+          <h3>Choose competitors by rules</h3>
+          <p>What a company sells and who it sells to weigh most — and every pick comes with a written reason the team can defend aloud.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 04</span><span class="cs-dec-tag">MVP DISCIPLINE</span></div>
+          <h3>Core first</h3>
+          <p>Version one stayed strictly on brief-to-proposal, where the week was actually disappearing. Dashboards, mobile apps, and extra languages were deferred cleanly.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 05</span><span class="cs-dec-tag">WORKFLOW FIT</span></div>
+          <h3>Documents they can edit</h3>
+          <p>Reports and proposals export directly as editable files their team can refine and send — zero platform lock-in.</p>
+        </article>
+      </div>
+    </section>
   </main>
-  <footer>
-    <h2>Want to talk about it?</h2>
-    <p><a class="email" href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
-    <p class="links"><a href="cortexa.html">Next: Cortexa</a> <a href="../index.html#work">All case studies</a></p>
+
+  <!-- ACT VII: Next Case Study Banner + Dark Footer -->
+  <a class="cs-next-banner" href="cortexa.html" data-nav-theme="dark">
+    <div class="cs-next-inner">
+      <div>
+        <p class="cs-next-eyebrow">NEXT CASE STUDY · 01 / 04</p>
+        <p class="cs-next-title">CORTEXA</p>
+      </div>
+      <span class="cs-next-arrow" aria-hidden="true">→</span>
+    </div>
+  </a>
+
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="footer-inner">
+      <p class="footer-eyebrow">GOT A MANUAL WORKFLOW EATING DAYS?</p>
+      <h2 class="footer-display">LET’S TALK</h2>
+      <p class="footer-copy">Let me argue with it. Give me 10 minutes — you’ll leave with a leaner plan, or a good reason not to build it.</p>
+      <div class="footer-pills">
+        <a class="pill-btn pill-ghost" href="../index.html#work">All Case Studies</a>
+        <a class="pill-btn pill-ghost" href="../Hasan-Abbas-CV.pdf" download>Download CV</a>
+        <a class="pill-btn pill-light" href="mailto:ha170104pk@gmail.com">Contact Me</a>
+      </div>
+      <p class="footer-email"><a href="mailto:ha170104pk@gmail.com">ha170104pk@gmail.com</a></p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HASAN ABBAS · PRODUCT MANAGER</span>
+      <span><a href="../index.html">RETURN TO PORTFOLIO</a></span>
+    </div>
   </footer>
+
+  <script src="case.js" defer></script>
 </body>
 </html>

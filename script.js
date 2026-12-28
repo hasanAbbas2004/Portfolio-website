@@ -352,8 +352,8 @@
     }
   ];
 
-  function buildSkillCanvas(pillar) {
-    const W = 1720, H = 1000;
+  function buildSkillCanvas(pillar, narrow) {
+    const W = narrow ? 1000 : 1720, H = narrow ? 1160 : 1000;
     const c = document.createElement('canvas');
     c.width = W;
     c.height = H;
@@ -388,17 +388,17 @@
     ctx.lineWidth = 2;
     ctx.stroke();
 
-    const padX = 92;
+    const padX = narrow ? 60 : 84;
 
-    ctx.font = '500 21px "JetBrains Mono", ui-monospace, monospace';
-    ctx.fillStyle = 'rgba(244, 243, 239, 0.46)';
+    ctx.font = '500 29px "JetBrains Mono", ui-monospace, monospace';
+    ctx.fillStyle = 'rgba(244, 243, 239, 0.7)';
     ctx.textBaseline = 'middle';
-    ctx.fillText(`${pillar.num} / 03   ·   ${pillar.tag}`, padX, 94);
+    ctx.fillText(narrow ? `${pillar.num} / 03` : `${pillar.num} / 03   ·   ${pillar.tag}`, padX, 94);
 
-    ctx.font = '500 18px "JetBrains Mono", ui-monospace, monospace';
+    ctx.font = '500 26px "JetBrains Mono", ui-monospace, monospace';
     const badgeW = ctx.measureText(pillar.badge).width + 44;
     const badgeX = W - padX - badgeW;
-    roundRect(badgeX, 72, badgeW, 44, 22);
+    roundRect(badgeX, 68, badgeW, 52, 26);
     ctx.fillStyle = 'rgba(255, 255, 255, 0.05)';
     ctx.fill();
     ctx.strokeStyle = 'rgba(255, 255, 255, 0.18)';
@@ -414,20 +414,22 @@
     ctx.lineWidth = 1.5;
     ctx.stroke();
 
-    ctx.font = '700 96px "Space Grotesk", system-ui, sans-serif';
+    ctx.font = narrow ? '700 104px "Space Grotesk", system-ui, sans-serif' : '700 112px "Space Grotesk", system-ui, sans-serif';
     ctx.fillStyle = '#ffffff';
     ctx.textBaseline = 'alphabetic';
-    ctx.fillText(pillar.cardTitle, padX, 260);
+    ctx.fillText(pillar.cardTitle, padX, 262);
 
-    ctx.font = '400 28px "DM Sans", system-ui, sans-serif';
-    ctx.fillStyle = 'rgba(244, 243, 239, 0.60)';
-    ctx.fillText(pillar.cardLead, padX, 314);
+    if (!narrow) {
+      ctx.font = '400 38px "DM Sans", system-ui, sans-serif';
+      ctx.fillStyle = 'rgba(244, 243, 239, 0.78)';
+      ctx.fillText(pillar.cardLead, padX, 326);
+    }
 
-    const cols = 3, rows = 3;
+    const cols = narrow ? 2 : 3, rows = Math.ceil(pillar.skills.length / cols);
     const gapX = 24, gapY = 24;
-    const gridTop = 376;
+    const gridTop = narrow ? 320 : 374;
     const gridW = W - padX * 2;
-    const gridH = H - gridTop - 86;
+    const gridH = H - gridTop - 70;
     const cellW = (gridW - gapX * (cols - 1)) / cols;
     const cellH = (gridH - gapY * (rows - 1)) / rows;
 
@@ -448,8 +450,8 @@
       ctx.lineWidth = 1.6;
       ctx.stroke();
 
-      ctx.font = '500 18px "JetBrains Mono", ui-monospace, monospace';
-      ctx.fillStyle = 'rgba(244, 243, 239, 0.34)';
+      ctx.font = '500 24px "JetBrains Mono", ui-monospace, monospace';
+      ctx.fillStyle = 'rgba(244, 243, 239, 0.55)';
       ctx.textBaseline = 'top';
       ctx.fillText(`0${idx + 1}`, x + 28, y + 24);
 
@@ -458,10 +460,10 @@
       ctx.fillStyle = 'rgba(255, 255, 255, 0.28)';
       ctx.fill();
 
-      ctx.font = '500 34px "DM Sans", system-ui, sans-serif';
+      ctx.font = `500 ${narrow ? 42 : 47}px "DM Sans", system-ui, sans-serif`;
       ctx.fillStyle = '#f4f3ef';
       ctx.textBaseline = 'bottom';
-      ctx.fillText(label, x + 28, y + cellH - 26);
+      ctx.fillText(label, x + 28, y + cellH - 20);
     });
 
     return c;
@@ -659,7 +661,7 @@
 
     function uploadSkillTextures() {
       SKILL_PILLARS.forEach((pillar, i) => {
-        const offscreen = buildSkillCanvas(pillar);
+        const offscreen = buildSkillCanvas(pillar, isMobile());
         gl.bindTexture(gl.TEXTURE_2D, textures[i]);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
         gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
@@ -677,13 +679,20 @@
     function resizeCanvas() {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const w = stage.clientWidth;
-      const h = stage.clientHeight;
+      const h = canvas.clientHeight;
       canvas.width = Math.max(1, Math.floor(w * dpr));
       canvas.height = Math.max(1, Math.floor(h * dpr));
       gl.viewport(0, 0, canvas.width, canvas.height);
     }
     resizeCanvas();
-    window.addEventListener('resize', resizeCanvas, { passive: true });
+    let wasNarrow = isMobile();
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      if (isMobile() !== wasNarrow) {
+        wasNarrow = isMobile();
+        uploadSkillTextures();
+      }
+    }, { passive: true });
 
     let dragging = false;
     let startX = 0;
@@ -769,8 +778,10 @@
         gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
 
         const aspect = canvas.width / Math.max(1, canvas.height);
-        const cardH = aspect < 1.35 ? 1.18 : 1.38;
-        const cardW = cardH * 1.72;
+        // As tall as the stage allows, but never wider than about 72% of it (88% on phones)
+        const ratio = isMobile() ? 1000 / 1160 : 1.72;
+        const cardH = Math.min(1.56, (2 * aspect * (isMobile() ? 0.88 : 0.72)) / ratio);
+        const cardW = cardH * ratio;
 
         gl.uniform1f(uAspect, aspect);
         gl.uniform1f(uCardW, cardW);

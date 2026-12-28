@@ -48,10 +48,10 @@
     <nav class="nav-pill" aria-label="Primary">
       <a href="#home" data-section="home" class="is-active">Home</a>
       <a href="#about" data-section="about">About</a>
+      <a href="#work" data-section="work">Case Studies</a>
+      <a href="#projects" data-section="projects">Projects</a>
       <a href="#experience" data-section="experience">Experience</a>
       <a href="#skills" data-section="skills">Skills</a>
-      <a href="#projects" data-section="projects">Projects</a>
-      <a href="#work" data-section="work">Case Studies</a>
     </nav>
 
     <div class="nav-actions">
@@ -76,10 +76,10 @@
     <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
       <a href="#home"><span>01</span>Home</a>
       <a href="#about"><span>02</span>About</a>
-      <a href="#experience"><span>03</span>Experience</a>
-      <a href="#skills"><span>04</span>Skills</a>
-      <a href="#projects"><span>05</span>Projects</a>
-      <a href="#work"><span>06</span>Case Studies</a>
+      <a href="#work"><span>03</span>Case Studies</a>
+      <a href="#projects"><span>04</span>Projects</a>
+      <a href="#experience"><span>05</span>Experience</a>
+      <a href="#skills"><span>06</span>Skills</a>
       <a href="#contact"><span>07</span>Contact</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -172,7 +172,138 @@
       </div>
     </section>
 
-    <!-- 3. Dark Horizontal Scroll-Pinned Experience & Impact Section -->
+    <!-- 3. Light Gallery — 4-Item 3D Orbital Ring -> Vertical Tilted 3D Drum ("CASE STUDIES") -->
+    <section class="drum-track" id="work" data-nav-theme="light">
+      <div class="drum-sticky">
+        <div class="drum-header">
+          <div>
+            <h2 class="section-label">CASE STUDIES</h2>
+            <p class="section-sub">Who needed it, what I decided, and why.</p>
+          </div>
+          <div class="drum-mobile-controls">
+            <button class="ctrl-circle" id="drumPrev" type="button" aria-label="Previous case study">←</button>
+            <button class="ctrl-circle" id="drumNext" type="button" aria-label="Next case study">→</button>
+          </div>
+        </div>
+
+        <div class="drum-stage" id="drumStage">
+          <!-- Left Active Case Study Info -->
+          <div class="drum-left" id="drumLeft">
+            <span class="drum-tag" id="drumTag">01 / 04 · PRODUCT OWNERSHIP</span>
+            <h3 class="drum-active-title" id="drumTitle">Cortexa</h3>
+            <p class="drum-active-desc" id="drumDesc">
+              Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Owned two of its three products.
+            </p>
+            <p class="drum-decision" id="drumDecision">
+              <b>The call I like most:</b> letting the AI say “not sure, call them.”
+            </p>
+            <a class="case-open-btn drum-open-cta" id="drumLink" href="work/cortexa.html">Read case study →</a>
+          </div>
+
+          <!-- Center 3D Orbital Ring -> Vertical Drum Viewport (Strictly 4 Case Studies) -->
+          <div class="drum-center" id="drumCenter">
+            <div class="drum-emblem" id="drumEmblem" aria-hidden="true">
+              <span>CASES ’26</span>
+              <small>4 PRODUCT CASE STUDIES</small>
+            </div>
+            <div class="drum-world" id="drumWorld">
+              <article class="drum-card" data-idx="0">
+                <img src="images/cortexa-card.jpg" width="1920" height="1200" alt="Cortexa’s sales pipeline, with eight customers sorted by how far along they are" decoding="async">
+                <span class="drum-card-badge">01 · Cortexa</span>
+              </article>
+              <article class="drum-card" data-idx="1">
+                <img src="images/jobfarming-fit.jpg" width="1200" height="1245" alt="jobfarming Go fit verdict and evidence report" decoding="async">
+                <span class="drum-card-badge">02 · jobfarming</span>
+              </article>
+              <article class="drum-card" data-idx="2">
+                <img src="images/quilt-form.jpg" width="1350" height="1350" alt="Quilt mandate form to build a family-office shortlist" decoding="async">
+                <span class="drum-card-badge">03 · Quilt</span>
+              </article>
+              <article class="drum-card" data-idx="3">
+                <img src="images/uk-research-card.png" width="1600" height="1000" alt="UK Research Agent 7-step automated pipeline benchmark" decoding="async">
+                <span class="drum-card-badge">04 · UK Research Agent</span>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Interactive Vertical Index (Strictly 4 Case Studies) -->
+          <div class="drum-right" id="drumRight" role="tablist" aria-label="Case studies index">
+            <button type="button" class="drum-idx-btn is-active" data-idx="0">Cortexa</button>
+            <button type="button" class="drum-idx-btn" data-idx="1">jobfarming</button>
+            <button type="button" class="drum-idx-btn" data-idx="2">Quilt</button>
+            <button type="button" class="drum-idx-btn" data-idx="3">UK Research Agent</button>
+          </div>
+        </div>
+
+        <div class="drum-footer-cue">
+          <span class="drum-cue-pill" id="drumCuePill">↓ SCROLL TO UNFOLD · CLICK CARD TO OPEN</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Light Gallery — Editorial Accordion strictly for PROJECTS (RAVEN & Trail) -->
+    <section class="skills-section" id="projects" data-nav-theme="light">
+      <div class="skills-intro">
+        <h2>PROJECTS</h2>
+        <p>For any tech guy looking: I got my hands dirty in these projects too.</p>
+      </div>
+
+      <div class="accordion-list" id="projectsAccordion">
+        <!-- Project 01: RAVEN -->
+        <article class="acc-item is-open">
+          <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="proj-panel-1">
+            <span class="acc-num">01</span>
+            <span class="acc-title">RAVEN</span>
+            <span class="acc-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="acc-body" id="proj-panel-1">
+            <div class="acc-body-inner">
+              <p class="acc-kicker-sub">AI AGENTS THAT INVESTIGATE A PYTHON REPOSITORY</p>
+              <p class="acc-desc">
+                One agent plans, one gathers evidence, one runs the code in Docker and one checks every finding. If there’s no evidence, RAVEN says so.
+              </p>
+              <div class="acc-footer">
+                <div class="acc-tags">
+                  <span class="acc-tags-label">ARCHITECTURE:</span>
+                  <span>Planner Agent · Evidence Gatherer · Isolated Docker Sandbox · Strict Verifier</span>
+                </div>
+                <span class="acc-badge">HANDS-ON BUILD</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02: Trail -->
+        <article class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="proj-panel-2">
+            <span class="acc-num">02</span>
+            <span class="acc-title">TRAIL</span>
+            <span class="acc-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="acc-body" id="proj-panel-2">
+            <div class="acc-body-inner">
+              <p class="acc-kicker-sub">AN AI CAREER COUNSELLOR FOR STUDENTS</p>
+              <p class="acc-desc">
+                It talks a student through their skills and goals, and looks up what each career asks for today — turning uncertainty into a realistic roadmap grounded in live market requirements.
+              </p>
+              <div class="acc-footer">
+                <div class="acc-tags">
+                  <span class="acc-tags-label">CAPABILITIES:</span>
+                  <span>Guided Skill Discovery · Live Role Requirements Lookup · Career Path Mapping</span>
+                </div>
+                <span class="acc-badge">HANDS-ON BUILD</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Dark Horizontal Scroll-Pinned Experience & Impact Section -->
     <section class="exp-track" id="experience" data-nav-theme="dark">
       <div class="exp-sticky">
         <div class="exp-topbar">
@@ -322,7 +453,7 @@
       </div>
     </section>
 
-    <!-- 4. Light Gallery — Scroll-Locked 3D Curved Obsidian Skills Showcase -->
+    <!-- 6. Light Gallery — Scroll-Locked 3D Curved Obsidian Skills Showcase -->
     <section class="skills-ribbon-track" id="skills" data-nav-theme="light">
       <div class="skills-ribbon-sticky">
         <div class="section-header-bar">
@@ -346,7 +477,7 @@
         </div>
 
         <div class="case-caption" id="skillCaption">
-          <div class="case-caption-top">
+          <div class="case-caption-top sr-only">
             <h3 id="skillTitle">Management</h3>
             <p id="skillSubtitle">Talking to users first, scoping tight MVPs, writing crisp PRDs, and cutting scope to hold delivery dates.</p>
             <span class="case-counter" id="skillCounter">01 / 03</span>
@@ -366,137 +497,6 @@
         <ul><li>Jira</li><li>ClickUp</li><li>Confluence</li><li>Slack</li><li>Claude Code</li><li>Cursor</li><li>Zapier</li><li>HubSpot</li><li>Coda</li></ul>
         <h3>Engineering</h3>
         <ul><li>Multi-agent systems</li><li>RAG</li><li>Prompt engineering</li><li>LangGraph</li><li>LangChain</li><li>Python</li><li>FastAPI</li><li>Django</li><li>SQL</li></ul>
-      </div>
-    </section>
-
-    <!-- 5. Light Gallery — Editorial Accordion strictly for PROJECTS (RAVEN & Trail) -->
-    <section class="skills-section" id="projects" data-nav-theme="light">
-      <div class="skills-intro">
-        <h2>PROJECTS</h2>
-        <p>For any tech guy looking: I got my hands dirty in these projects too.</p>
-      </div>
-
-      <div class="accordion-list" id="projectsAccordion">
-        <!-- Project 01: RAVEN -->
-        <article class="acc-item is-open">
-          <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="proj-panel-1">
-            <span class="acc-num">01</span>
-            <span class="acc-title">RAVEN</span>
-            <span class="acc-chevron" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-            </span>
-          </button>
-          <div class="acc-body" id="proj-panel-1">
-            <div class="acc-body-inner">
-              <p class="acc-kicker-sub">AI AGENTS THAT INVESTIGATE A PYTHON REPOSITORY</p>
-              <p class="acc-desc">
-                One agent plans, one gathers evidence, one runs the code in Docker and one checks every finding. If there’s no evidence, RAVEN says so.
-              </p>
-              <div class="acc-footer">
-                <div class="acc-tags">
-                  <span class="acc-tags-label">ARCHITECTURE:</span>
-                  <span>Planner Agent · Evidence Gatherer · Isolated Docker Sandbox · Strict Verifier</span>
-                </div>
-                <span class="acc-badge">HANDS-ON BUILD</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 02: Trail -->
-        <article class="acc-item">
-          <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="proj-panel-2">
-            <span class="acc-num">02</span>
-            <span class="acc-title">TRAIL</span>
-            <span class="acc-chevron" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-            </span>
-          </button>
-          <div class="acc-body" id="proj-panel-2">
-            <div class="acc-body-inner">
-              <p class="acc-kicker-sub">AN AI CAREER COUNSELLOR FOR STUDENTS</p>
-              <p class="acc-desc">
-                It talks a student through their skills and goals, and looks up what each career asks for today — turning uncertainty into a realistic roadmap grounded in live market requirements.
-              </p>
-              <div class="acc-footer">
-                <div class="acc-tags">
-                  <span class="acc-tags-label">CAPABILITIES:</span>
-                  <span>Guided Skill Discovery · Live Role Requirements Lookup · Career Path Mapping</span>
-                </div>
-                <span class="acc-badge">HANDS-ON BUILD</span>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 6. Light Gallery — 4-Item 3D Orbital Ring -> Vertical Tilted 3D Drum ("CASE STUDIES") -->
-    <section class="drum-track" id="work" data-nav-theme="light">
-      <div class="drum-sticky">
-        <div class="drum-header">
-          <div>
-            <h2 class="section-label">CASE STUDIES</h2>
-            <p class="section-sub">Who needed it, what I decided, and why.</p>
-          </div>
-          <div class="drum-mobile-controls">
-            <button class="ctrl-circle" id="drumPrev" type="button" aria-label="Previous case study">←</button>
-            <button class="ctrl-circle" id="drumNext" type="button" aria-label="Next case study">→</button>
-          </div>
-        </div>
-
-        <div class="drum-stage" id="drumStage">
-          <!-- Left Active Case Study Info -->
-          <div class="drum-left" id="drumLeft">
-            <span class="drum-tag" id="drumTag">01 / 04 · PRODUCT OWNERSHIP</span>
-            <h3 class="drum-active-title" id="drumTitle">Cortexa</h3>
-            <p class="drum-active-desc" id="drumDesc">
-              Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Owned two of its three products.
-            </p>
-            <p class="drum-decision" id="drumDecision">
-              <b>The call I like most:</b> letting the AI say “not sure, call them.”
-            </p>
-            <a class="case-open-btn drum-open-cta" id="drumLink" href="work/cortexa.html">Read case study →</a>
-          </div>
-
-          <!-- Center 3D Orbital Ring -> Vertical Drum Viewport (Strictly 4 Case Studies) -->
-          <div class="drum-center" id="drumCenter">
-            <div class="drum-emblem" id="drumEmblem" aria-hidden="true">
-              <span>CASES ’26</span>
-              <small>4 PRODUCT CASE STUDIES</small>
-            </div>
-            <div class="drum-world" id="drumWorld">
-              <article class="drum-card" data-idx="0">
-                <img src="images/cortexa-home.jpg" width="1920" height="975" alt="Cortexa Business Intelligence OS home page" decoding="async">
-                <span class="drum-card-badge">01 · Cortexa</span>
-              </article>
-              <article class="drum-card" data-idx="1">
-                <img src="images/jobfarming-fit.jpg" width="1200" height="1245" alt="jobfarming Go fit verdict and evidence report" decoding="async">
-                <span class="drum-card-badge">02 · jobfarming</span>
-              </article>
-              <article class="drum-card" data-idx="2">
-                <img src="images/quilt-form.jpg" width="1350" height="1350" alt="Quilt mandate form to build a family-office shortlist" decoding="async">
-                <span class="drum-card-badge">03 · Quilt</span>
-              </article>
-              <article class="drum-card" data-idx="3">
-                <img src="images/uk-research-card.png" width="1600" height="1000" alt="UK Research Agent 7-step automated pipeline benchmark" decoding="async">
-                <span class="drum-card-badge">04 · UK Research Agent</span>
-              </article>
-            </div>
-          </div>
-
-          <!-- Right Interactive Vertical Index (Strictly 4 Case Studies) -->
-          <div class="drum-right" id="drumRight" role="tablist" aria-label="Case studies index">
-            <button type="button" class="drum-idx-btn is-active" data-idx="0">Cortexa</button>
-            <button type="button" class="drum-idx-btn" data-idx="1">jobfarming</button>
-            <button type="button" class="drum-idx-btn" data-idx="2">Quilt</button>
-            <button type="button" class="drum-idx-btn" data-idx="3">UK Research Agent</button>
-          </div>
-        </div>
-
-        <div class="drum-footer-cue">
-          <span class="drum-cue-pill" id="drumCuePill">↓ SCROLL TO UNFOLD · CLICK CARD TO OPEN</span>
-        </div>
       </div>
     </section>
   </main>

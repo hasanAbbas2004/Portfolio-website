@@ -15,6 +15,19 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body class="case-page">
+  <svg width="0" height="0" class="sr-only" aria-hidden="true">
+    <defs>
+      <linearGradient id="cx-purple" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8359de"/><stop offset="1" stop-color="#6947be"/></linearGradient>
+      <linearGradient id="cx-teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89cbd0"/><stop offset="1" stop-color="#6d8ccb"/></linearGradient>
+      <linearGradient id="cx-orange" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#d26368"/><stop offset="1" stop-color="#e2ab52"/></linearGradient>
+      <symbol id="cx-logo" viewBox="95 24 268 270">
+        <path d="M206 82h55a37 37 0 0 1 37 37v45M153 132v72a45 45 0 0 0 45 45h32" fill="none" stroke="#5e3db0" stroke-width="17" stroke-linecap="round"/>
+        <rect x="105" y="34" width="102" height="100" rx="20" fill="url(#cx-purple)"/>
+        <rect x="240" y="174" width="112" height="110" rx="18" fill="url(#cx-orange)"/>
+        <circle cx="228" cy="180" r="33" fill="url(#cx-teal)"/>
+      </symbol>
+    </defs>
+  </svg>
   <div class="cs-progress-bar" id="csProgressBar" aria-hidden="true"></div>
 
   <!-- Adaptive Floating Top Navigation -->
@@ -23,10 +36,10 @@
 
     <nav class="nav-pill" aria-label="Case study sections">
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
-      <a href="#story" data-section="story">Context</a>
-      <a href="#process" data-section="process">Process</a>
+      <a href="#story" data-section="story">Problem</a>
+      <a href="#modules" data-section="modules">What it does</a>
+      <a href="#options" data-section="options">Options</a>
       <a href="#decisions" data-section="decisions">Decisions</a>
-      <a href="#artifact" data-section="artifact">Artifact</a>
     </nav>
 
     <div class="nav-actions">
@@ -40,10 +53,10 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer-nav" aria-label="Mobile Case Study Navigation">
       <a href="#overview"><span>01</span>Overview</a>
-      <a href="#story"><span>02</span>Context</a>
-      <a href="#process"><span>03</span>How We Chose</a>
-      <a href="#decisions"><span>04</span>Product Decisions</a>
-      <a href="#artifact"><span>05</span>Marketing UI</a>
+      <a href="#story"><span>02</span>The problem</a>
+      <a href="#modules"><span>03</span>What it does</a>
+      <a href="#options"><span>04</span>The options</a>
+      <a href="#decisions"><span>05</span>Decisions</a>
       <a href="jobfarming.html"><span>→</span>Next: jobfarming</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -53,229 +66,181 @@
   </div>
 
   <main>
-    <!-- ACT I: Dark Obsidian Cinema Hero -->
-    <section class="cs-hero" id="overview" data-nav-theme="dark">
-      <span class="cs-hero-watermark" aria-hidden="true">01</span>
-
+    <section class="cs-hero cx-hero" id="overview" data-nav-theme="dark">
       <div class="cs-hero-head">
         <div class="cs-hero-meta">
           <span class="cs-pill-tag">CASE STUDY 01 / 04</span>
-          <span class="cs-pill-tag">OWNED SALES &amp; MARKETING · 2 OF 3 PRODUCTS</span>
+          <span class="cs-pill-tag">BUILT SALES &amp; MARKETING · 2 OF 3 PRODUCTS</span>
         </div>
         <h1 class="cs-hero-title">CORTEXA</h1>
-        <div class="cs-hero-row">
-          <p class="cs-hero-lead">
-            Sales, marketing, and business advice in one place — built for owners who don’t have a team for each.
-          </p>
-          <div class="cs-hero-actions">
-            <a class="pill-btn pill-light" href="#decisions">Key decisions ↓</a>
-            <a class="pill-btn pill-ghost" href="#process">20-week process</a>
-          </div>
-        </div>
+        <p class="cx-line">Your business shouldn’t need three apps to talk to each other.</p>
+        <p class="cs-hero-lead">Cortexa does the sales, the marketing and the business advice in one place, for owners who don’t have a team for each.</p>
+        <p class="cs-hero-lead"><b>My part:</b> I owned and built sales and marketing, two of its three products, on a team of four.</p>
       </div>
-
-      <figure class="cs-hero-stage" id="csHeroStage" data-lightbox>
-        <div class="cs-stage-chrome">
-          <span class="cs-chrome-dots"><i></i><i></i><i></i></span>
-          <span>CORTEXA · BUSINESS INTELLIGENCE OS</span>
-          <span class="cs-zoom-cue">EXPAND ⤢</span>
-        </div>
-        <div class="cs-hero-media-wrap">
-          <img src="../images/cortexa-home.jpg" width="1920" height="975" alt="Cortexa’s home page, with its sales, marketing and AI copilot modules">
-        </div>
-        <figcaption class="cs-stage-caption">Cortexa’s home page — unifying Sales Intelligence, Marketing Engine, and AI Copilot.</figcaption>
-      </figure>
+    <svg class="cx-mark" viewBox="95 24 268 270" role="img" aria-label="The Cortexa logo: three shapes joined by one line, labelled Sales, Advice and Marketing">
+      <use href="#cx-logo" x="95" y="24" width="268" height="270"/>
+      <g font-family="Space Grotesk, sans-serif" font-weight="700" text-anchor="middle"><text x="156" y="92" font-size="24" fill="#fff">Sales</text><text x="228" y="185" font-size="16" fill="#40121f">Advice</text><text x="296" y="244" font-size="19" fill="#40121f">Marketing</text></g>
+    </svg>
     </section>
 
-    <!-- ACT II: Architectural Metrics Band -->
-    <section class="cs-metrics" data-nav-theme="light">
+    <section class="merge" id="story" data-nav-theme="light">
+      <div class="stage">
+        <div class="say before">
+          <h2>You’re the sales team, the marketing team and the strategy team.</h2>
+          <p>There’s no budget to hire anyone, and your customers live in four different places.</p>
+        </div>
+        <div class="say after">
+          <h2>Now put it all on one desk.</h2>
+          <p>No three apps. No three subscriptions. No moving your customers from one to the other.</p>
+        </div>
+        <div class="desk">
+          <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M14 25C40 -5 35 90 60 60S70 5 86 25M15 75C40 100 45 10 62 30S75 95 88 74M14 25C5 60 60 40 48 80S85 60 86 25"/></svg>
+          <div class="thing app" style="--x:13%;--y:27%;--r:-7deg;--mx:25%;--my:13%"><b>Marketing app</b><span>Your session has expired. Log in again.</span></div>
+          <div class="thing app" style="--x:86%;--y:22%;--r:5deg;--mx:75%;--my:15%"><b>Sales app</b><span>Import your contacts to get started.</span></div>
+          <div class="thing sheet-x" style="--x:42%;--y:67%;--r:4deg;--mx:27%;--my:62%"><b>customers_FINAL_v3</b><i></i></div>
+          <div class="thing paper" style="--x:62%;--y:78%;--r:-11deg;--mx:75%;--my:65%"><b>Price list</b><span>The new one. Or is it the old one?</span></div>
+          <a class="thing note" style="--x:32%;--y:31%;--r:6deg;--mx:26%;--my:38%" href="https://www.brightlocal.com/research/smb-marketing-2025/"><b>54%</b> of owners do their marketing alone</a>
+          <a class="thing note" style="--x:61%;--y:28%;--r:-5deg;--mx:74%;--my:40%" href="https://localiq.com/blog/small-business-marketing-trends-report-2026/"><b>52%</b> have under $1,000 a month for marketing</a>
+          <a class="thing note" style="--x:20%;--y:76%;--r:-4deg;--mx:26%;--my:87%" href="https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/resources/smb-trends-report-6th-edition_Salesforce.pdf"><b>46%</b> are overwhelmed by too many apps</a>
+          <a class="thing note" style="--x:85%;--y:70%;--r:7deg;--mx:74%;--my:89%" href="https://www.fedsmallbusiness.org/reports/survey/2026/2026-report-on-employer-firms"><b>57%</b> struggle to find customers and grow sales</a>
+        </div>
+        <figure class="window">
+          <div class="bar"><svg aria-hidden="true"><use href="#cx-logo"/></svg><b>Cortexa</b><span>Sales</span><span>Marketing</span><span>Business</span></div>
+          <img src="../images/cortexa-pipeline.jpg" width="2304" height="916" alt="Cortexa’s sales pipeline: eight customers sorted into uncontacted, contacted, qualified and dead">
+        </figure>
+      </div>
+    </section>
+
+    <section class="modules cx-block" id="modules" data-nav-theme="light">
+      <div class="cs-decisions-head">
+        <h2>Three jobs, done for you</h2>
+        <p class="cx-side">Pick one. The screens show a made-up bakery that wants to sell to cafes.</p>
+      </div>
+      <fieldset class="tabs">
+        <legend class="sr-only">Choose a module</legend>
+        <label><input type="radio" name="module" value="sales" checked><span>Sales</span></label>
+        <label><input type="radio" name="module" value="marketing"><span>Marketing</span></label>
+        <label><input type="radio" name="module" value="business"><span>Business</span></label>
+      </fieldset>
+      <div class="panels">
+        <div class="panel sales">
+          <div>
+            <h3>It finds customers and calls them</h3>
+            <ul>
+              <li>Finds people and companies who’d buy from you</li>
+              <li>Calls them and books the meeting while they’re still on the phone</li>
+              <li>Writes up every call, with what to do next</li>
+              <li>Follows up by email, so nobody gets forgotten</li>
+              <li>Shows you where every customer stands</li>
+            </ul>
+            <p class="who">I built this one.</p>
+          </div>
+          <figure data-lightbox>
+            <img src="../images/cortexa-call.jpg" width="1240" height="504" loading="lazy" alt="A call transcript. The agent asks Priya where she gets her pastries. She needs them before seven, and says yes to a sample box.">
+            <img src="../images/cortexa-next-step.jpg" width="1280" height="212" loading="lazy" alt="After the call. Sentiment: positive. Interest: high. Next step: send a sample box and a weekly price.">
+          </figure>
+        </div>
+        <div class="panel marketing">
+          <div>
+            <h3>It tells you what to say, and who you’re up against</h3>
+            <ul>
+              <li>Finds your competitors and what they’re good at</li>
+              <li>Spots what none of them are saying</li>
+              <li>Shows where you’re strong and where you’re not</li>
+              <li>Writes your marketing plan: who to reach, and where</li>
+              <li>Gives you ideas for what to post next</li>
+            </ul>
+            <p class="who">I built this one too.</p>
+          </div>
+          <figure data-lightbox><img src="../images/cortexa-competitors.jpg" width="1052" height="1120" loading="lazy" alt="Three competitors with their strengths, and a tip: nobody here talks about early delivery, so be the bakery that arrives before the first customer."></figure>
+        </div>
+        <div class="panel business">
+          <div>
+            <h3>It answers like someone who works there</h3>
+            <ul>
+              <li>Ask it anything about your business, in your own words</li>
+              <li>Answers from your documents, your customers and your calls</li>
+              <li>Tells you which file the answer came from</li>
+              <li>Remembers what you’ve told it</li>
+            </ul>
+            <p class="who">My teammates built this one.</p>
+          </div>
+          <figure data-lightbox><img src="../images/cortexa-adviser.jpg" width="1352" height="1164" loading="lazy" alt="The owner asks who to call back first. Cortexa says Priya at Lantern Cafe, and why. Asked about a discount, it says up to 10%, from the price list."></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="thread cx-block" data-nav-theme="light">
+      <h2 class="cx-h2">Why they belong together</h2>
+      <ol>
+        <li><h3>Marketing finds your opening</h3><p>None of the other bakeries talk about early delivery.</p></li>
+        <li><h3>Sales makes the call</h3><p>Priya needs her pastries before seven. You deliver at six.</p></li>
+        <li><h3>Business knows both</h3><p>“Who should I call back first?” Priya, and it tells you why.</p></li>
+      </ol>
+      <p class="end">With separate tools, you’re the one who has to remember all that.</p>
+    </section>
+
+    <section class="options cx-block" id="options" data-nav-theme="light">
+      <div class="cs-decisions-head">
+        <h2>What else could you do?</h2>
+      </div>
+      <table>
+        <thead><tr><th scope="col">Your options</th><th scope="col">What you get</th><th scope="col">Who does the work</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Do it alone</th><td><b>Your evenings</b> <a href="https://localiq.com/blog/small-business-marketing-trends-report-2026/">60% spend 1 to 10 hours a week</a> on marketing</td><td>You</td></tr>
+          <tr><th scope="row">Buy separate tools</th><td><b>An app for each job</b> and a login for each app</td><td>Still you, and now you connect the tools too</td></tr>
+          <tr><th scope="row">Pay an agency</th><td><b>Someone else’s marketing team</b></td><td>They do the marketing. Selling is still on you</td></tr>
+          <tr><th scope="row">Hire someone</th><td><b>One person</b></td><td>They do, for one of the three jobs</td></tr>
+          <tr class="us"><th scope="row"><svg aria-hidden="true"><use href="#cx-logo"/></svg>Cortexa</th><td><b>All three, in one subscription</b> Each one has its own setup</td><td>Cortexa does it. You approve it</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="verdict" id="decisions" data-nav-theme="dark">
+      <div>
+        <h2>The decision I like most</h2>
+        <p>Cortexa had to say yes or no to every lead. On the borderline ones it changed its mind from one run to the next, and an owner can’t trust that.</p>
+        <p>So I gave it a third answer. You try it.</p>
+      </div>
+      <fieldset class="lead">
+        <legend>Is this a good lead for the bakery?</legend>
+        <p class="card-x"><b>The Reading Room</b> A bookshop with a small coffee corner. It’s nearby and it’s busy. Nobody knows if it sells food.</p>
+        <div class="answers">
+          <label><input type="radio" name="answer" value="yes"><span>Yes</span></label>
+          <label><input type="radio" name="answer" value="no"><span>No</span></label>
+          <label><input type="radio" name="answer" value="call"><span>Not sure, call them</span></label>
+        </div>
+        <div class="reply" aria-live="polite">
+          <p class="r-none">Go on, pick one.</p>
+          <p class="r-yes">Maybe. But if they don’t sell food, you’ve wasted a meeting. The AI said yes to leads like this too, and then no the next time.</p>
+          <p class="r-no">Maybe. But you might have just thrown away a good customer. The AI said no to leads like this too, and then yes the next time.</p>
+          <p class="r-call"><b>That’s the one I added.</b> A good salesperson wouldn’t guess, they’d pick up the phone. We tested 12 sample leads five times each, and every one got the same decision every time.</p>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="cs-decisions-section" data-nav-theme="light">
+      <div class="cs-decisions-head"><h2>What else we decided</h2></div>
+      <div class="cs-decision-grid cx-also">
+        <article class="cs-dec-card" data-reveal><h3>Do the work</h3><p>Plenty of tools show you a chart. Cortexa makes the call.</p></article>
+        <article class="cs-dec-card" data-reveal><h3>The owner stays in charge</h3><p>Nobody gets contacted until you approve the plan.</p></article>
+        <article class="cs-dec-card" data-reveal><h3>Build for one person first</h3><p>The owner who does everything alone. Team accounts could wait.</p></article>
+        <article class="cs-dec-card" data-reveal><h3>Sales first</h3><p>Then marketing, then advice, so the adviser has real calls to talk about.</p></article>
+        <article class="cs-dec-card" data-reveal><h3>Keep setup simple</h3><p>We planned for nine in ten users being beginners or somewhere in the middle.</p></article>
+        <article class="cs-dec-card" data-reveal><h3>Protect the scope</h3><p>A new idea had to get through the priority list first.</p></article>
+      </div>
+    </section>
+
+    <section class="cs-metrics cx-line-facts" data-nav-theme="light">
       <dl class="cs-metrics-grid">
-        <div class="cs-metric-item" data-reveal><dd>5–7</dd><dt>tools a small business juggles for sales and marketing</dt></div>
-        <div class="cs-metric-item" data-reveal><dd>1</dd><dt>unified platform designed to replace them</dt></div>
-        <div class="cs-metric-item" data-reveal><dd>150+</dd><dt>product requirements defined before building</dt></div>
-        <div class="cs-metric-item" data-reveal><dd>70%</dd><dt>less manual work — the efficiency goal we set</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>Owners first</dd><dt>We interviewed small business owners about how they sell today</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>3 rivals</dd><dt>HubSpot, Pipedrive and Clay, studied for what they leave out</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>150+</dd><dt>requirements defined and sorted before building</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>20 weeks</dd><dt>planned in five phases and two-week sprints</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>70%</dd><dt>less manual work for the owner, the goal we set</dt></div>
       </dl>
     </section>
 
-    <!-- ACT III: Sticky Editorial Storytelling Chapters -->
-    <section class="cs-story" id="story" data-nav-theme="light">
-      <article class="cs-chapter">
-        <div class="cs-chapter-rail">
-          <span class="cs-chapter-num">01 / CONTEXT</span>
-          <h2>The problem</h2>
-        </div>
-        <div class="cs-chapter-body" data-reveal>
-          <p class="cs-lead-para">
-            A small business owner is the sales team, the marketing team, and the strategy team — paying for five to seven tools that don’t talk to each other.
-          </p>
-          <p class="cs-body-para">
-            The big enterprise suites, like HubSpot and Salesforce, are expensive and hard to learn. We saw a clear gap: one affordable product that tells you what to do and then actually does it.
-          </p>
-        </div>
-      </article>
-
-      <article class="cs-chapter">
-        <div class="cs-chapter-rail">
-          <span class="cs-chapter-num">02 / OWNERSHIP</span>
-          <h2>My part</h2>
-        </div>
-        <div class="cs-chapter-body" data-reveal>
-          <p class="cs-lead-para">
-            I owned sales and marketing — two of Cortexa’s three products — on a core team of four.
-          </p>
-          <p class="cs-body-para">
-            That covered the entire lifecycle: how Cortexa finds leads, calls them, books meetings, follows up, and studies your competitors.
-          </p>
-        </div>
-      </article>
-
-      <article class="cs-chapter">
-        <div class="cs-chapter-rail">
-          <span class="cs-chapter-num">03 / AUDIENCE</span>
-          <h2>Who it’s for</h2>
-        </div>
-        <div class="cs-chapter-body" data-reveal>
-          <p class="cs-lead-para">
-            First, the solo owner doing everything alone on a tight budget. Second, the technical founder who needs to grow fast.
-          </p>
-          <p class="cs-body-para">
-            We planned for nine in ten users being beginners or somewhere in the middle — which meant setup had to stay dead simple and every recommendation had to be crystal clear.
-          </p>
-        </div>
-      </article>
-    </section>
-
-    <!-- ACT IV: Dark Obsidian Illuminated Process Rail -->
-    <section class="cs-process" id="process" data-nav-theme="dark">
-      <span class="cs-process-watermark" aria-hidden="true">HOW WE CHOSE</span>
-
-      <div class="cs-process-top">
-        <div>
-          <span class="cs-pill-tag" style="margin-bottom:0.9rem;">DISCOVERY TO DELIVERY</span>
-          <h2>How we chose what to build</h2>
-        </div>
-        <span class="cs-process-counter" id="csProcessCounter">STEP 01 / 06</span>
-      </div>
-
-      <div class="cs-process-track" aria-hidden="true">
-        <div class="cs-process-beam" id="csProcessBeam"></div>
-      </div>
-
-      <div class="cs-process-grid">
-        <article class="cs-step-card is-active" tabindex="0">
-          <div class="cs-step-head"><span class="cs-step-num">01</span><span class="cs-step-dot"></span></div>
-          <h3>Ask</h3>
-          <p>We interviewed small business owners about how they actually sell today — before touching features.</p>
-        </article>
-        <article class="cs-step-card" tabindex="0">
-          <div class="cs-step-head"><span class="cs-step-num">02</span><span class="cs-step-dot"></span></div>
-          <h3>Compare</h3>
-          <p>We studied HubSpot, Pipedrive, and Clay to see where they overwhelm solo operators or leave gaps.</p>
-        </article>
-        <article class="cs-step-card" tabindex="0">
-          <div class="cs-step-head"><span class="cs-step-num">03</span><span class="cs-step-dot"></span></div>
-          <h3>Sketch</h3>
-          <p>We mocked up every screen before writing code so flows were tested cheaply.</p>
-        </article>
-        <article class="cs-step-card" tabindex="0">
-          <div class="cs-step-head"><span class="cs-step-num">04</span><span class="cs-step-dot"></span></div>
-          <h3>Walk through</h3>
-          <p>We followed each task from the user’s side, start to finish, stripping dead ends.</p>
-        </article>
-        <article class="cs-step-card" tabindex="0">
-          <div class="cs-step-head"><span class="cs-step-num">05</span><span class="cs-step-dot"></span></div>
-          <h3>Prioritise</h3>
-          <p>We sorted 150+ requirements ruthlessly into must, should, could, and won’t.</p>
-        </article>
-        <article class="cs-step-card" tabindex="0">
-          <div class="cs-step-head"><span class="cs-step-num">06</span><span class="cs-step-dot"></span></div>
-          <h3>Plan</h3>
-          <p>We split execution into five phases across 20 weeks, structured in crisp two-week sprints.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ACT V: Signature Call Cinema Monolith + Interactive Decision Matrix -->
-    <section class="cs-decisions-section" id="decisions" data-nav-theme="light">
-      <div class="cs-signature" data-reveal>
-        <div class="cs-signature-inner">
-          <div>
-            <span class="cs-signature-label">THE DECISION I LIKE MOST</span>
-            <h2>Letting the AI say “not sure, call them.”</h2>
-          </div>
-          <div class="cs-signature-body">
-            <p>
-              The product had to say yes or no to every lead. On borderline ones it changed its mind from one run to the next — and an owner can’t trust a tool that flips its answer.
-            </p>
-            <p>
-              Those were the exact leads where a human salesperson would hesitate too. So I introduced a third answer: <strong>“not sure, call them.”</strong> A short call is how a salesperson settles it anyway. We tested 12 sample leads five times each, and every single one got the exact same decision every time.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="cs-decisions-head">
-        <h2>What we decided</h2>
-        <p>8 PRODUCT CALLS · HOVER TO FOCUS</p>
-      </div>
-
-      <div class="cs-decision-grid">
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 01</span><span class="cs-dec-tag">ACTION OVER CHARTS</span></div>
-          <h3>Do the work, don’t just report on it</h3>
-          <p>Plenty of tools show you a chart. Cortexa finds the lead, makes the call, and books the meeting.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 02</span><span class="cs-dec-tag">SCOPE CUT</span></div>
-          <h3>Build for one person first</h3>
-          <p>Team accounts, a mobile app, and payments were left for later. One owner getting real value came first.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 03</span><span class="cs-dec-tag">SEQUENCING</span></div>
-          <h3>Sales first</h3>
-          <p>Sales came first, then marketing, then the business adviser — giving the adviser real calls and campaigns to reason over.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 04</span><span class="cs-dec-tag">TRUST</span></div>
-          <h3>The owner stays in charge</h3>
-          <p>Cortexa writes the campaign plan, and nobody gets contacted until the owner approves it.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 05</span><span class="cs-dec-tag">CONVERSION</span></div>
-          <h3>Book it on the call</h3>
-          <p>The voice agent offers free slots and books while the prospect is still on the phone, when interest is highest.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 06</span><span class="cs-dec-tag">CLARITY</span></div>
-          <h3>Turn calls into next steps</h3>
-          <p>Every call becomes a summary, an interest level, and a next step, so the owner acts without replaying recordings.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 07</span><span class="cs-dec-tag">GROUNDING</span></div>
-          <h3>Advice about your business</h3>
-          <p>The adviser answers from your own calls, documents, and history — never generic textbook tips.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 08</span><span class="cs-dec-tag">GOVERNANCE</span></div>
-          <h3>Protect the scope</h3>
-          <p>New ideas had to pass through the priority list and a formal change process before entering a sprint.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ACT VI: Visual Artifact Stage -->
-    <section class="cs-artifact" id="artifact" data-nav-theme="light">
-      <figure class="cs-artifact-frame" data-reveal data-lightbox>
-        <div class="cs-artifact-head">
-          <h2>Setting up marketing</h2>
-          <span class="cs-zoom-cue">CLICK TO INSPECT FULLSCREEN ⤢</span>
-        </div>
-        <div class="cs-artifact-img">
-          <img src="../images/cortexa-marketing.jpg" width="1650" height="615" alt="Cortexa’s marketing setup screen with Instagram, Facebook and LinkedIn">
-        </div>
-        <figcaption class="cs-stage-caption">You pick the channels, the goal, and the style — zero bloat, instant clarity.</figcaption>
-      </figure>
-    </section>
   </main>
 
   <!-- ACT VII: Next Case Study Banner + Dark Minimal Footer -->
@@ -293,7 +258,7 @@
     <div class="footer-inner">
       <p class="footer-eyebrow">WANT TO TALK ABOUT CORTEXA?</p>
       <h2 class="footer-display">LET’S TALK</h2>
-      <p class="footer-copy">Got an idea you’re sure about? Give me 10 minutes — you’ll leave with a sharper version of it, or a good reason to drop it.</p>
+      <p class="footer-copy">Got an idea you’re sure about? Give me 10 minutes. You’ll leave with a sharper version of it, or a good reason to drop it.</p>
       <div class="footer-pills">
         <a class="pill-btn pill-ghost" href="../index.html#work">All Case Studies</a>
         <a class="pill-btn pill-ghost" href="../Hasan-Abbas-CV.pdf" download>Download CV</a>

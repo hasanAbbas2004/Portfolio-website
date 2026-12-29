@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hasan Abbas — Case Study Interactive Monograph Engine
+   Hasan Abbas - Case Study Interactive Monograph Engine
    Works cleanly on file:// and http://, desktop, tablet, and mobile.
    Features:
    - Top hairline reading progress bar

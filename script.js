@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hasan Abbas — Interactive Motion & WebGL Engine
+   Hasan Abbas - Interactive Motion & WebGL Engine
    Zero external dependencies. Silky 60fps rAF interpolation, scroll-locked
    WebGL 3D curved Skills canvases (file:// & http:// safe), 4-item Orbital
    Ring -> Vertical 3D Drum for Case Studies, scroll-scrub portals & timeline.
@@ -341,7 +341,7 @@
       tag: 'TECHNICAL DEPTH',
       title: 'Engineering',
       cardTitle: 'ENGINEERING',
-      subtitle: 'Production multi-agent architectures, Corrective RAG pipelines, and Python backends — sitting with the tech nerds.',
+      subtitle: 'Production multi-agent architectures, Corrective RAG pipelines, and Python backends. Sitting with the tech nerds.',
       cardLead: 'Production multi-agent systems, retrieval pipelines, and backend engineering.',
       badge: '9 TECHNOLOGIES',
       skills: [
@@ -866,21 +866,21 @@
     {
       tag: '02 / 04 · EVIDENCE-LOCKED AI',
       title: 'jobfarming',
-      desc: 'Turns one career profile into a CV, a cover letter, and interview prep for each job — and every line has to be true.',
+      desc: 'Turns one career profile into a CV, a cover letter, and interview prep for each job, and every line has to be true.',
       decision: '<b>I said no to:</b> numeric scores, auto-applying, and an unnecessary web app.',
       href: 'work/jobfarming.html'
     },
     {
       tag: '03 / 04 · FUNDRAISING INTELLIGENCE',
       title: 'Quilt',
-      desc: 'Gives fund managers a short list of family offices to contact, with a source for every claim — 22 screened, 8 ready, $2.61 per run.',
+      desc: 'Gives fund managers a short list of family offices to contact, with a source for every claim: 22 screened, 8 ready, $2.61 per run.',
       decision: '<b>I said yes to:</b> one actionable shortlist instead of four half-better modules.',
       href: 'work/quilt.html'
     },
     {
       tag: '04 / 04 · CLIENT AI PIPELINE',
       title: 'UK Research Agent',
-      desc: 'Their seven-step competitor research took about a week by hand. Scoped and delivered an AI workflow that cut it to 4–8 hours.',
+      desc: 'Their seven-step competitor research took about a week by hand. Scoped and delivered an AI workflow that cut it to 4-8 hours.',
       decision: '<b>Key rule:</b> keep their trusted seven-step method with human review checkpoints.',
       href: 'work/uk-research-agent.html'
     }

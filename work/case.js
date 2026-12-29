@@ -187,4 +187,37 @@
     modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
     window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
   }
+
+  // 5. UK Research Agent: which agent went wrong, and the hours of the week
+  const press = (group, btn) => group.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+
+  const pieces = document.getElementById('splitPieces');
+  if (pieces) {
+    const answer = document.getElementById('splitAnswer');
+    pieces.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => {
+      press(pieces, btn);
+      answer.textContent = `Fix the ${btn.lastChild.textContent} agent. Leave the other five alone.`;
+    }));
+  }
+
+  const weekPick = document.getElementById('weekPick');
+  if (weekPick) {
+    const cells = Array.from(document.querySelectorAll('#weekCal i'));
+    const read = document.getElementById('weekRead');
+    const lines = {
+      40: ['About 40 hours', 'The whole week, for one round of research.'],
+      4.5: ['About 4.5 hours', 'Done before Monday is over.'],
+      7: ['About 7 hours', 'Still done before Monday is over.']
+    };
+    const show = (hours) => {
+      cells.forEach((cell, i) => cell.style.setProperty('--fill', clamp(hours - i, 0, 1)));
+      read.querySelector('b').textContent = lines[hours][0];
+      read.querySelector('span').textContent = lines[hours][1];
+    };
+    weekPick.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => {
+      press(weekPick, btn);
+      show(Number(btn.dataset.hours));
+    }));
+    show(4.5);
+  }
 })();

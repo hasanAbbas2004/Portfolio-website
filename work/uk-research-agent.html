@@ -24,6 +24,8 @@
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
       <a href="#story" data-section="story">Context</a>
       <a href="#process" data-section="process">7 Steps</a>
+      <a href="#agents" data-section="agents">6 Agents</a>
+      <a href="#results" data-section="results">Results</a>
       <a href="#decisions" data-section="decisions">Decisions</a>
     </nav>
 
@@ -40,7 +42,9 @@
       <a href="#overview"><span>01</span>Overview</a>
       <a href="#story"><span>02</span>What They Needed</a>
       <a href="#process"><span>03</span>How It Works</a>
-      <a href="#decisions"><span>04</span>Product Decisions</a>
+      <a href="#agents"><span>04</span>Six Agents</a>
+      <a href="#results"><span>05</span>Results</a>
+      <a href="#decisions"><span>06</span>Product Decisions</a>
       <a href="cortexa.html"><span>→</span>Next: Cortexa</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -66,7 +70,7 @@
           </p>
           <div class="cs-hero-actions">
             <a class="pill-btn pill-light" href="#process">See the 7 steps ↓</a>
-            <a class="pill-btn pill-ghost" href="#decisions">Key decisions</a>
+            <a class="pill-btn pill-ghost" href="#results">See the results</a>
           </div>
         </div>
       </div>
@@ -76,7 +80,7 @@
         <div class="cs-stage-chrome">
           <span class="cs-chrome-dots"><i></i><i></i><i></i></span>
           <span>TURNAROUND BENCHMARK · 7 MANUAL STEPS AUTOMATED</span>
-          <span class="cs-zoom-cue">85%+ TIME CUT</span>
+          <span class="cs-zoom-cue">80-90% LESS TIME</span>
         </div>
         <div class="cs-bench-stage" role="img" aria-label="Before: about a week. After: 4 to 8 hours.">
           <div class="cs-bench-big">
@@ -89,7 +93,7 @@
               <div class="cs-bench-track"><div class="cs-bench-old"></div></div>
             </div>
             <div class="cs-bench-row">
-              <label><span>AFTER · SCOPED 7-STEP AI AGENT</span><span>4-8 HRS</span></label>
+              <label><span>AFTER · SIX AI AGENTS, SAME 7 STEPS</span><span>4-8 HRS</span></label>
               <div class="cs-bench-track"><div class="cs-bench-new"></div></div>
             </div>
           </div>
@@ -176,6 +180,74 @@
           <h3>Proposal</h3>
           <p>Drafts the full editable scope of work with timeline and cost, ready for expert sign-off and client delivery.</p>
         </article>
+      </div>
+    </section>
+
+    <!-- One agent or six: the same bar, whole and split -->
+    <section class="split" id="agents" data-nav-theme="light">
+      <div class="split-story" data-reveal>
+        <h2>They asked for one agent. I said no.</h2>
+        <div>
+          <p>The client wanted a single agent that does the whole competitor analysis, start to finish. It sounds simpler. But when one agent does everything and the report comes out wrong, you have to search everything to find out why.</p>
+          <p>So I pushed for six specialized agents. Each owns one step, and the last one takes both strategy and proposal.</p>
+        </div>
+      </div>
+
+      <div class="split-stage" data-reveal>
+        <p class="split-cue">Something went wrong. Pick where.</p>
+        <div class="split-row">
+          <p class="split-label">What they asked for</p>
+          <div class="split-whole">One agent <span>Where is the problem? Could be anywhere.</span></div>
+        </div>
+        <div class="split-row">
+          <p class="split-label">What we built</p>
+          <div class="split-pieces" id="splitPieces" role="group" aria-label="Pick the agent that went wrong">
+            <button type="button" class="split-piece" aria-pressed="false"><span>01</span>Brief</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>02</span>Competitors</button>
+            <button type="button" class="split-piece" aria-pressed="true"><span>03</span>Data</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>04</span>Analysis</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>05</span>Report</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>06</span>Strategy + Proposal</button>
+          </div>
+        </div>
+        <p class="split-answer" id="splitAnswer" aria-live="polite">Fix the Data agent. Leave the other five alone.</p>
+      </div>
+
+      <div class="split-end">
+      <ul class="split-why" data-reveal>
+        <li><b>One job each.</b> Every agent has a special duty and nothing else to think about.</li>
+        <li><b>They can work in parallel.</b> Work that doesn’t depend on another step doesn’t have to wait for it.</li>
+        <li><b>Power goes where it’s needed.</b> Heavy steps get more resources. Data-heavy steps get more memory.</li>
+      </ul>
+      <p class="split-effect" data-reveal><span>The effect</span>When something breaks, we know which agent did it. The fix is smaller and easier.</p>
+      </div>
+    </section>
+
+    <!-- Results: a real 40-hour week, one cell per hour -->
+    <section class="week" id="results" data-nav-theme="dark">
+      <div class="week-grid">
+        <div class="week-copy">
+          <h2>Then we put a clock on it</h2>
+          <p>I ran it live, and so did the client. The time depends on how many competitors you add. Three is the minimum.</p>
+          <div class="week-pick" id="weekPick" role="group" aria-label="Compare the time taken">
+            <button type="button" data-hours="40" aria-pressed="false">By hand</button>
+            <button type="button" data-hours="4.5" aria-pressed="true">3 competitors</button>
+            <button type="button" data-hours="7" aria-pressed="false">5 competitors</button>
+          </div>
+          <p class="week-read" id="weekRead" aria-live="polite"><b>About 4.5 hours</b><span>Done before Monday is over.</span></p>
+        </div>
+        <div class="week-cal" id="weekCal" aria-hidden="true">
+            <div class="week-day"><span>MON</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>TUE</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>WED</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>THU</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>FRI</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="week-after">
+        <p data-reveal><b>More clients, same team.</b> They can go after more clients now without hiring new people.</p>
+        <p data-reveal><b>It easily pays for itself.</b></p>
+        <p data-reveal><b>They came back for phase 2.</b> Phase 3 is in talks.</p>
       </div>
     </section>
 

@@ -3020,6 +3020,16 @@ body.cs-ready .cs-hero-stage {
 .cx-also { grid-template-columns: repeat(3, 1fr); }
 .cx-line-facts dd { font-size: clamp(1.8rem, 2.5vw, 2.4rem); line-height: 1.05; }
 
+/* Every outside number, with the survey it came from */
+#sources { scroll-margin-top: 2.5rem; }
+.sources ul { margin-top: 1.5rem; list-style: none; }
+.sources li { display: grid; grid-template-columns: 6rem 1fr auto; align-items: baseline; gap: 0.25rem 1.5rem; padding: 0.9rem 0; border-top: 1px solid #dcdad2; }
+.sources li b { font: 700 1.4rem/1.2 var(--display); color: var(--ink-dark); }
+.sources a { text-decoration: underline; text-underline-offset: 0.2em; }
+.sources a:hover { text-decoration-thickness: 2px; }
+.sources ul + p { padding-top: 1.1rem; border-top: 1px solid #dcdad2; }
+@media (max-width: 860px) { .sources li { grid-template-columns: 4rem 1fr; } .sources li a { grid-column: 2; } }
+
 /* The messy desk. Without scroll effects, the desk and the window simply follow each other. */
 .merge { padding: 0 var(--edge); background: #dcdad2; view-timeline: --merge block; }
 .stage { display: grid; gap: 2.5rem; padding-block: clamp(2.5rem, 5vw, 4rem); }
@@ -3040,7 +3050,9 @@ body.cs-ready .cs-hero-stage {
 .paper { padding-block: 1.5rem 2.5rem; clip-path: polygon(0 0, calc(100% - 1.5rem) 0, 100% 1.5rem, 100% 100%, 0 100%); }
 .note { width: clamp(12rem, 17vw, 15.5rem); background: var(--bg-dark); color: var(--ink-light); font-weight: 500; }
 .note b { color: #fff; font: 700 clamp(2.25rem, 3.4vw, 3.1rem)/1 var(--display); letter-spacing: -0.04em; }
-.note:hover { text-decoration: underline; }
+.note small { display: block; margin-top: 0.5rem; font-size: max(0.8rem, 0.75em); text-decoration: underline; text-underline-offset: 0.2em; }
+.note:hover small { text-decoration-thickness: 2px; }
+.say a { text-decoration: underline; text-underline-offset: 0.2em; }
 .window { overflow: hidden; width: min(100%, 68rem); margin-inline: auto; border-radius: 12px; background: #182338; box-shadow: 0 30px 60px -30px rgb(24 35 56 / 0.8); }
 .window .bar { display: flex; align-items: center; gap: 0.5rem 1.5rem; padding: 0.8rem 1.25rem; color: #fff; font-size: 1rem; }
 .window .bar svg { width: 1.9rem; height: 1.9rem; margin-right: -0.9rem; }

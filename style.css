@@ -2979,7 +2979,7 @@ body.cs-ready .cs-hero-stage {
 /* The option turned down is crossed out, and pointing at a tile swaps it for the reason */
 .jf-board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; }
 .jf-board ul { display: contents; }
-.jf-top { display: flex; flex-direction: column; justify-content: center; gap: 0.9rem; padding-right: 1rem; }
+.jf-top { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.9rem 2rem; margin-bottom: 1.25rem; }
 .jf-board .cs-dec-card { display: flex; flex-direction: column; justify-content: center; padding: 1.35rem 1.4rem; }
 .jf-board .cs-dec-card h3 { margin: 0.35rem 0 0; font-size: 1.35rem; }
 .jf-board s { text-decoration-thickness: 2px; }

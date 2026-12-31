@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jobfarming user stories | Hasan Abbas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+@page { size: A4; margin: 14mm 18mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 10pt/1.34 "Source Sans 3", system-ui, sans-serif; color: #111113; background: #fff; max-width: 174mm; margin: 0 auto; }
+h1 { font-size: 19pt; line-height: 1.2; }
+.meta { color: #55555e; margin: 1mm 0 3mm; }
+h2 { font-size: 12pt; margin: 3.4mm 0 1mm; break-after: avoid; }
+p { margin-bottom: 1.6mm; }
+ul, ol { padding-left: 5.5mm; margin-bottom: 1.6mm; }
+li { margin-bottom: .5mm; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; }
+th, td { text-align: left; vertical-align: top; padding: 1mm 2mm; border: .2mm solid #c9c8c2; }
+th { font-weight: 600; }
+tr { break-inside: avoid; }
+a { color: inherit; }
+@media screen { body { padding: 32px 20px; font-size: 17px; max-width: 780px; } h1 { font-size: 34px; } h2 { font-size: 22px; margin-top: 28px; } p, ul, ol { margin-bottom: 10px; } th, td { padding: 8px 10px; } }
+h3 { font-size: 10.6pt; margin: 3.4mm 0 .8mm; break-after: avoid; }
+.story { break-inside: avoid; }
+.story th { width: 21%; }
+.story ul { margin-bottom: 0; padding-left: 4.5mm; }
+@media screen { h3 { font-size: 19px; margin-top: 22px; } }
+</style>
+</head>
+<body>
+<h1>jobfarming: User Stories</h1>
+<p class="meta">Hasan Abbas, Product Manager.</p>
+<p>These stories turn the product requirements into pieces of work that can be built and tested. Each one says who needs it and why, what I'm assuming, and what has to be true before I accept it.</p>
+<div class="story"><h2>Must have</h2>
+<p>These four take someone from an old CV to an application they can send. If one of them is missing, the others aren't much use.</p>
+<h3>1. Set up my profile once</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want to hand over my CV once and have it turned into a career profile, so that I don't have to dig up the same dates, numbers and projects for every application.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>Every other story depends on this one. A mistake here would be repeated in every CV that follows, so getting it right matters more than getting it done quickly.</li><li>A CV leaves things out. I'll add more to the profile over time.</li><li>My CV doesn't say what I'm looking for, so it has to ask me about roles, places and pay.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I can give it a PDF, a Word file or pasted text.</li><li>I see what it understood and can correct it before I rely on it.</li><li>It lists every number, date and name in the profile that it can't find in my CV.</li><li>If a date it needs is missing or unclear, it asks me and doesn't guess.</li><li>If I already have a profile, it only adds what's new. Where the two disagree, I decide which is right.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>2. Know if a job is worth applying to</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want a clear answer on whether to apply, and why, so that I spend my time on jobs I have a real chance of getting.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>My profile is set up (story 1).</li><li>Job posts mix what they need with what they'd like. The answer has to treat those differently.</li><li>I've said what I won't accept, such as pay below my minimum or companies I don't want.</li><li>It's advice. I can still apply to a job it told me to skip.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I can add a job by its link. If the page can't be read, it asks me to paste the text.</li><li>If the job has already closed, it tells me and stops there.</li><li>Every requirement is shown with proof from my profile, or marked as a gap.</li><li>I get Go when I have proof for every must-have, Maybe when some are missing, and Skip when the job breaks one of my own rules.</li><li>The reason fits in one sentence.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>3. Send a CV I can defend</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want a CV written for this job using only what I've really done, so that I can answer for every line when the interviewer asks about it.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>I've seen the verdict and want to go ahead (story 2).</li><li>Rewording my experience is fine. Adding to it is not.</li><li>The check covers numbers, dates and most names. It can miss a vague claim such as "expert in sales", so I still read the CV before I send it.</li><li>Many companies run CVs through software before a person sees them.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>The experience that matters most for this job is easy to find near the top.</li><li>No CV is produced while the check finds a number, date or name that my profile doesn't back up.</li><li>A line that can't be backed up is rewritten or taken out, and I'm told which fact was missing.</li><li>It uses the job's own words for skills I can prove, and never adds a skill I don't have.</li><li>I get a PDF with one column and standard headings, which screening software can read.</li><li>If I edited the last version by hand, my copy is kept.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>4. Write the cover letter and form answers</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want a cover letter and answers to the application form, so that I don't drop a good job because the form was too long.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>Most application forms can't be read automatically, so I paste the questions in.</li><li>It can't know why I want the job. That has to come from me.</li><li>I send the application myself. My name is on it, so I get the last look.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>Facts about me go through the same check as the CV.</li><li>It follows writing rules I've saved, such as "keep it to three short paragraphs".</li><li>It never makes up a reason why I want the job.</li><li>If a question is about something I haven't done, it leaves the answer out and tells me.</li><li>Answers are ready to copy and stay within the form's word limit.</li></ul></td></tr>
+</table></div>
+<div class="story"><h2>Should have</h2>
+<p>These help with the rest of the search: finding jobs, keeping track of them and getting ready to talk to people.</p>
+<h3>5. Find jobs I can get</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want to search many job sites in one go and see only the jobs open to me, so that I'm not reading hundreds of posts I could never apply to.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>I've set the job titles and places I want. Without them, everything gets through.</li><li>Some listings come from a public list that can be about a day old.</li><li>Posts often say "Remote" when they mean one country. When it isn't clear, the job stays on my list, because missing a good one costs me more than reading a bad one.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I can ask in plain words, such as "find me remote product manager jobs in the UK".</li><li>When it scans companies I follow, jobs that fail my filters are set aside with the reason, so I can overrule it.</li><li>A job on both a job site and the company's own page shows up once.</li><li>If one source can't be checked, I'm told which, and the rest still run.</li><li>Checking about 120 company job boards takes around 10 minutes.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>6. Remember what I sent</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want a copy of exactly what I sent to each company, so that when they call three weeks later I know which CV they're looking at.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>It can't see when I apply, so I have to tell it.</li><li>My profile keeps changing, so making the CV again later wouldn't give me the same one.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>When I say I've applied, it saves the CV, cover letter and form answers from that day, with the date.</li><li>Nothing I change later alters that copy.</li><li>I can see all my jobs in one list, each with its verdict, where it stands and when that last changed.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>7. Follow up on time</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker, I want to know who I should write to today, so that I don't lose a job because I forgot to reply.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>My applications are recorded (story 6).</li><li>It doesn't read my email, so I tell it when a company answers.</li><li>Following up too often can hurt, so there has to be a point where it stops.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>A follow-up comes up 7 days after I apply, and 7 days after the last one.</li><li>Overdue ones are marked, so I know where to start.</li><li>It reminds me to answer when a company has replied, and to say thank you after an interview.</li><li>It drafts each message, and I send it.</li><li>After two follow-ups with no answer it suggests letting go, but only I can close the application.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>8. Practise before the interview</h3>
+<table>
+<tr><th>Value statement</th><td>As a job seeker with an interview coming up, I want to practise on questions about that job, so that I find my weak answers before the interviewer does.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>It already knows what the job asks for and where my gaps are (story 2).</li><li>Better answers have to come from my own work. A perfect answer about something I never did would hurt me in the room.</li><li>General advice about interviews isn't checked against my profile, and the page says so.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I get a study list made of the things this job asks for that I can't show yet.</li><li>It asks one question at a time, about six in a session, including at least one on a gap if I have any.</li><li>After each answer I hear what worked, what to fix and, where my own experience allows, a better way to say it.</li><li>I can ask for a hint, skip a question or stop.</li><li>My answers are saved as I go, so stopping early loses nothing.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>9. Save a win when it happens</h3>
+<table>
+<tr><th>Value statement</th><td>As someone with a job, I want to note an achievement while I still remember the details, so that I have the proof ready the next time I'm looking.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>People will only do this if it's quick.</li><li>Some good work has no number attached, and that's fine.</li><li>This has no benefit today. It pays off months later, when the details would have been forgotten.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I can say it in a sentence or two, in my own words.</li><li>It asks for the missing result or number once, and then saves what I gave it.</li><li>It never adds a result, a tool or a bigger claim than I made. "Helped with" stays "helped with".</li><li>If it's already in my profile, it tells me and doesn't save it twice.</li><li>I can ask which entries are thin and fill them in later.</li></ul></td></tr>
+</table></div>
+<div class="story"><h2>Definition of done</h2>
+<p>A story can meet its own criteria and still not be ready for people to use. So these apply to every story:</p>
+<ul><li>Every acceptance criterion has been tried, including the cases where something goes wrong.</li><li>The automated tests pass, on a fresh install as well.</li><li>The change has been reviewed, and any serious problem fixed.</li><li>It has been used from start to finish the way a job seeker would use it.</li><li>When something fails, the message says what to do next.</li><li>Nothing is sent on the user's behalf, and none of their files are overwritten.</li><li>The user guide covers it, including what it can't do.</li><li>I've approved the release.</li></ul></div>
+</body>
+</html>

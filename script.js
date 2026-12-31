@@ -277,16 +277,19 @@
     const $ = (id) => document.getElementById(id);
     const tabs = Array.from(sec.querySelectorAll('[role="tab"]'));
     const cards = Array.from(sec.querySelectorAll('.work-card'));
+    const info = $('workInfo'); // description and link: moves under whichever name is open
+    const [desc, call, link] = [$('workDesc'), $('workCall'), $('workLink')];
     let set = 'case';
 
     function show(idx) {
       const item = WORK[set].items[idx];
-      $('workTitle').textContent = item.title;
-      $('workDesc').textContent = item.desc;
-      $('workCall').innerHTML = item.call;
-      $('workLink').hidden = !item.href;
-      if (item.href) $('workLink').href = item.href;
-      $('workList').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === idx)));
+      desc.textContent = item.desc;
+      call.innerHTML = item.call;
+      link.hidden = !item.href;
+      if (item.href) link.href = item.href;
+      const rows = Array.from($('workList').children);
+      rows.forEach((row, i) => row.querySelector('button').setAttribute('aria-expanded', String(i === idx)));
+      rows[idx].append(info);
       cards.filter((c) => c.dataset.set === set).forEach((card, i) => {
         const away = i - idx;
         card.style.setProperty('--away', away);
@@ -311,11 +314,17 @@
       cards.forEach((c) => { c.hidden = c.dataset.set !== name; });
       $('workSub').textContent = WORK[name].sub;
       $('workList').replaceChildren(...WORK[name].items.map((item, i) => {
+        const row = document.createElement('div');
+        const h = document.createElement('h3');
         const b = document.createElement('button');
+        row.className = 'work-item';
         b.type = 'button';
         b.textContent = item.title;
+        b.setAttribute('aria-controls', 'workInfo');
         b.addEventListener('click', () => show(i));
-        return b;
+        h.append(b);
+        row.append(h);
+        return row;
       }));
       show(0);
       window.dispatchEvent(new Event('scroll')); // the menu takes the section's new colour

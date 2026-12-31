@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jobfarming PRD | Hasan Abbas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+@page { size: A4; margin: 12mm 18mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 10pt/1.31 "Source Sans 3", system-ui, sans-serif; color: #111113; background: #fff; max-width: 174mm; margin: 0 auto; }
+h1 { font-size: 19pt; line-height: 1.2; }
+.meta { color: #55555e; margin: 1mm 0 3mm; }
+h2 { font-size: 12pt; margin: 3.4mm 0 1mm; break-after: avoid; }
+p { margin-bottom: 1.6mm; }
+ul, ol { padding-left: 5.5mm; margin-bottom: 1.6mm; }
+li { margin-bottom: .6mm; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; }
+th, td { text-align: left; vertical-align: top; padding: .8mm 2mm; border: .2mm solid #c9c8c2; }
+th { font-weight: 600; }
+tr { break-inside: avoid; }
+a { color: inherit; }
+@media screen { body { padding: 32px 20px; font-size: 17px; max-width: 780px; } h1 { font-size: 34px; } h2 { font-size: 22px; margin-top: 28px; } p, ul, ol { margin-bottom: 10px; } th, td { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<h1>jobfarming: Product Requirements Document</h1>
+<p class="meta">Hasan Abbas, Product Manager.</p>
+
+<h2>1. Problem and opportunity</h2>
+<p>Looking for a job is expensive, and you pay for it when you have the least money. The candidates I interviewed had applied to around 200 to 300 jobs. If each application takes 30 minutes, that is 100 to 150 hours, or up to almost four weeks of full-time work, with no pay.</p>
+<p>So people cut corners. They send the same CV everywhere and hear nothing back. Or they ask an AI tool to rewrite it, and it can add a number or a skill they never had. They find out in the interview, when someone asks about it.</p>
+<p>A lot of the time goes on jobs they could never get. In my own search, one scan went through 12,471 job posts. Only 693 passed basic filters, and most of those still wanted someone more senior or in another country.</p>
+<p><b>Why now:</b> AI can already write a decent CV in minutes. What people still can't do is trust it with their name on it.</p>
+
+<h2>2. Goals and success metrics</h2>
+<p>The goal is to make a good application quick enough to do every time, and honest enough to defend in an interview. jobfarming is free, so I measure success by whether people come back to it.</p>
+<table>
+<tr><th style="width:36%">Target</th><th>Why it matters</th></tr>
+<tr><td>An application is ready in under 10 minutes, down from about 30</td><td>Over 200 applications, that gives someone back about 67 hours.</td></tr>
+<tr><td>No made-up numbers, dates or names in a finished CV</td><td>One false claim can cost you the offer.</td></tr>
+<tr><td>Half of new users prepare a second application within a week</td><td>People only come back if the first one was worth sending.</td></tr>
+<tr><td>Jobs it recommends get more replies than jobs it is unsure about</td><td>If they don't, its advice is wasting people's time.</td></tr>
+</table>
+
+<h2>3. Target audience</h2>
+<p>People applying to many jobs at once, in any profession, who already use Claude Code (an AI assistant made by Anthropic). They are short on time, and many are short on money too, so another monthly subscription is hard to justify.</p>
+<table>
+<tr><th style="width:36%">What they ask</th><th>What it spares them</th></tr>
+<tr><td>"Find me remote product manager jobs in the UK"</td><td>Checking dozens of websites every day</td></tr>
+<tr><td>"Check my best 10 matches"</td><td>An evening spent on a job they were never going to get</td></tr>
+<tr><td>"Apply to this one"</td><td>Rewriting the CV and cover letter from scratch. They still send it themselves.</td></tr>
+<tr><td>"Which follow-ups are overdue?"</td><td>Losing a job because they forgot to write back</td></tr>
+<tr><td>"Interview me for this job"</td><td>Hearing the hard questions for the first time in the real interview</td></tr>
+</table>
+
+<h2>4. Scope</h2>
+<table>
+<tr><th style="width:17%">Must have</th><td>A career profile built from your CV, an honest view of whether a job suits you, a CV, cover letter and form answers for that job, and a check that the facts in them are yours. Without the check, people would have to verify every line themselves, and the time saved is gone.</td></tr>
+<tr><th>Should have</th><td>Finding jobs, preparing for interviews, and tracking who to follow up with. These matter once people trust what it writes.</td></tr>
+<tr><th>Later</th><td>Other languages, and job searches that run on their own.</td></tr>
+<tr><th>Won't have</th><td>Applying on your behalf. A wrong application goes out under your name, and you can't take it back.</td></tr>
+</table>
+
+<h2>5. Proposed solution</h2>
+<p>You give jobfarming your CV once and add to it as your career grows. For any job, it tells you whether to go for it, writes the application from what you have really done, and helps you practise for the interview. You ask for what you want in plain English.</p>
+<p>These are the decisions that shaped it, and what I accepted in return:</p>
+<table>
+<tr><th style="width:26%">Decision</th><th style="width:40%">What you gain</th><th>What it costs</th></tr>
+<tr><td>It can reword your experience but never add to it</td><td>You can explain every number on your CV when they ask.</td><td>Speed. It sometimes stops to ask you for a missing detail.</td></tr>
+<tr><td>It answers Go, Maybe or Skip, with the reason</td><td>You know what to do tonight. A 74% match leaves you guessing.</td><td>Fine ranking. Two "Go" jobs look equally good.</td></tr>
+<tr><td>When it is unsure, it keeps the job on your list</td><td>You don't miss a good job because of a filter.</td><td>A few extra posts to read.</td></tr>
+<tr><td>It uses a public list for most job sites</td><td>You can search over 110 sources, without me connecting to each one.</td><td>Freshness. Those posts can be about a day old.</td></tr>
+</table>
+
+<h2>6. User journey</h2>
+<ol>
+<li>You give it your CV and correct anything it misread.</li>
+<li>You search for jobs, or paste a link to one you found.</li>
+<li>It tells you Go, Maybe or Skip, and why.</li>
+<li>For the jobs you choose, it writes the CV, the cover letter and the form answers.</li>
+<li>You read them, change what you like, and send them.</li>
+<li>It keeps a copy of what you sent, tells you when to follow up, and helps you prepare when they reply.</li>
+</ol>
+<p>Things don't always go to plan, so these cases matter too:</p>
+<ul>
+<li><b>You don't have a number for something you achieved.</b> It leaves the number out and reminds you to look for one. It won't guess.</li>
+<li><b>It can't back up a line in your CV.</b> The line comes out, and it asks you for the missing fact.</li>
+<li><b>It can't open a job post.</b> It asks you to paste the text, so you never apply based on a guess.</li>
+</ul>
+
+<h2>7. Technical considerations</h2>
+<p><b>Cost to run.</b> There are no servers to pay for and no extra AI bill, because it runs inside the Claude Code plan people already have. That is how it can stay free. It also means people who don't have Claude Code can't use it.</p>
+<p><b>Privacy.</b> Your career history is saved on your own computer. The AI has to read it to help you, so that part goes to Anthropic, as it does with anything you ask Claude Code.</p>
+<p><b>Speed.</b> Checking 118 company job boards used to take 40 minutes, and nobody waits that long. It now takes about 10.</p>
+<table>
+<tr><th style="width:40%">Risk</th><th>What I do about it</th></tr>
+<tr><td>The check catches wrong numbers, dates and most names, but can miss a vague claim like "expert in sales"</td><td>I tell people this up front, and they read and send everything themselves.</td></tr>
+<tr><td>A job site changes or shuts down, and its jobs disappear from your search</td><td>It uses many sources. If one stops working, it tells you which, and the rest carry on.</td></tr>
+<tr><td>People try it once and don't return</td><td>I ask them why before building anything new.</td></tr>
+</table>
+</body>
+</html>

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="../style.css?v=56f898f4">
+  <link rel="stylesheet" href="../style.css?v=551166ee">
 </head>
 <body class="cs-still case-page">
   <div class="cs-progress-bar" id="csProgressBar" aria-hidden="true"></div>
@@ -22,9 +22,9 @@
 
     <nav class="nav-pill" aria-label="Page sections">
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
+      <a href="#story" data-section="story">The problem</a>
+      <a href="#part" data-section="part">My part</a>
       <a href="#sources" data-section="sources">Sources</a>
-      <a href="#story" data-section="story">What it does</a>
-      <a href="#decisions" data-section="decisions">Decisions</a>
     </nav>
 
     <div class="nav-actions">
@@ -38,10 +38,9 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
       <a href="#overview"><span>01</span>Overview</a>
-      <a href="#sources"><span>02</span>Sources</a>
-      <a href="#story"><span>03</span>What it does</a>
-      <a href="#decisions"><span>04</span>What I decided</a>
-      <a href="#journey"><span>05</span>How it grew</a>
+      <a href="#story"><span>02</span>The problem</a>
+      <a href="#part"><span>03</span>My part</a>
+      <a href="#sources"><span>04</span>Sources</a>
       <a href="cortexa.html"><span>→</span>Case study: Cortexa</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -51,7 +50,6 @@
   </div>
 
   <main>
-    <!-- ACT I: Dark Obsidian Cinema Hero -->
     <section class="cs-hero quilt-hero" id="overview" data-nav-theme="dark">
       <div class="cs-hero-head">
         <div class="cs-hero-meta">
@@ -78,7 +76,6 @@
       </figure>
     </section>
 
-    <!-- ACT II: Architectural Metrics Band -->
     <section class="cs-metrics" data-nav-theme="light">
       <dl class="cs-metrics-grid">
         <div class="cs-metric-item"><dd>22</dd><dt>firms checked in a single live run</dt></div>
@@ -88,12 +85,17 @@
       </dl>
     </section>
 
+    <section class="cs-brief" id="story" data-nav-theme="light">
+      <div><h2 class="cx-h2">The problem</h2><p>Family offices invest in funds, but <b>they’re hard to find</b>. Investor databases cost <b>$15,000 to $50,000 a year</b>, and cheap contact lists go out of date fast.</p></div>
+      <div id="part"><h2 class="cx-h2">My part</h2><p>I decided what to build, and built it. People from the family office world tried an earlier version and asked for a clearer product, so I cut it down to <b>one button and one shortlist</b>.</p></div>
+    </section>
+
     <section class="cx-block jf-work" id="sources" data-nav-theme="light">
       <div class="jf-bar">
         <h2 class="cx-h2">Every fact shows where it came from</h2>
         <div class="jf-docs"><a class="pill-btn" href="../quilt-25-family-offices-with-sources.xlsx" download>Download 25 firms with sources ↓</a></div>
       </div>
-      <p class="fl-story">Anyone can sell you a list. With this one you can check it: every fact has its source, a link to it and the date it was checked. If something can’t be backed up, it’s left blank.</p>
+      <p class="fl-story">Anyone can sell you a list. This one you can check. If a fact can’t be backed up, it’s left blank.</p>
       <table class="jf-ledger quilt-proof">
         <caption>One firm from the list: WE Family Offices</caption>
         <thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Where it came from</th><th scope="col">Checked</th></tr></thead>
@@ -104,40 +106,7 @@
           <tr><th scope="row">Type</th><td>Multi-family office</td><td><a href="https://www.wefamilyoffices.com" target="_blank" rel="noopener noreferrer">The firm’s own website ↗</a></td><td>Aug 14, 2026</td></tr>
         </tbody>
       </table>
-      <p class="quilt-note">The download has the 25 biggest firms on our August 2026 list, by assets managed. It’s a few months old, so check the links before you use it. Names, emails and phone numbers of people are left out.</p>
-    </section>
-
-    <section class="cx-block jf-does" id="story" data-nav-theme="light">
-      <h2 class="cx-h2">What it does</h2>
-      <p>A family office manages one or more families’ money. Many invest in funds, but <b>they’re hard to find</b>. You tell Quilt what you’re raising for. It searches public records in the US and UK, <b>checks each firm</b>, and gives you <b>a short list</b> with who to contact and what to do next.</p>
-    </section>
-
-    <section class="cx-block jf-does" id="who" data-nav-theme="light">
-      <h2 class="cx-h2">Who it’s for</h2>
-      <p>Someone raising <b>a small fund, often their first</b>, with almost no team. Investor databases cost $15,000 to $50,000 a year. Cheap contact lists cost a few hundred dollars and go out of date fast. <b>Quilt sits between the two.</b></p>
-    </section>
-
-    <section class="cx-block jf-work" id="decisions" data-nav-theme="light">
-      <div class="jf-bar"><h2 class="cx-h2">What I decided</h2></div>
-      <table class="jf-ledger">
-        <thead><tr><th scope="col">I said no to</th><th scope="col">I went with</th><th scope="col">Because</th></tr></thead>
-        <tbody>
-          <tr><td><s>Four half-better modules</s></td><th scope="row">One shortlist</th><td>Someone raising a fund needs one answer first: who do I contact?</td></tr>
-          <tr><td><s>A guessed email</s></td><th scope="row">Checked, or left blank</th><td>One wrong contact and you stop trusting the rest of the list.</td></tr>
-          <tr><td><s>Anyone who manages wealth</s></td><th scope="row">Family offices only</th><td>Wealth managers and private banks can look right on paper, but they aren’t what the buyer asked for.</td></tr>
-          <tr><td><s>Deep research on every firm</s></td><th scope="row">Free records first</th><td>They rule out weak matches, so we only pay to research the strong ones. That keeps a run under $3.</td></tr>
-          <tr><td><s>Every setting we had</s></td><th scope="row">The five that matter</th><td>The rest didn’t change the result, so the buyer didn’t need to see them.</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="cx-block jf-journey quilt-journey" id="journey" data-nav-theme="light">
-      <h2 class="cx-h2">How it grew</h2>
-      <ol>
-        <li><h3>Version one</h3><p>50 checked family offices you could ask about in plain English.</p></li>
-        <li><h3>Version two</h3><p>Three agents found firms, kept them up to date and answered questions about 3,200 of them.</p></li>
-        <li><h3>Quilt</h3><p>People from the family office world tried version two and asked for a clearer product. So I stopped adding features and built one button and one shortlist.</p></li>
-      </ol>
+      <p class="quilt-note">The download is from August 2026, so check the links before you use it. People’s names and contact details are left out.</p>
     </section>
   </main>
 

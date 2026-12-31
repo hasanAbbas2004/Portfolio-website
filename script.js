@@ -445,6 +445,31 @@
     }
   }
 
+  function initAboutReveal() {
+    const about = document.getElementById('about');
+    if (!about || prefersReduced) return;
+
+    about.classList.add('me-animate');
+
+    const reveal = () => about.classList.add('is-revealed');
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            // Double rAF guarantees the browser paints the initial hidden state before transitioning
+            requestAnimationFrame(() => requestAnimationFrame(reveal));
+            io.unobserve(about);
+            break;
+          }
+        }
+      }, { threshold: 0.14, rootMargin: '0px 0px -36px 0px' });
+      io.observe(about);
+    } else {
+      reveal();
+    }
+  }
+
   // Boot Landing Page
   initPreloader();
   initPmCount();
@@ -452,6 +477,7 @@
   initHeroParallax();
   initCases();
   initCopyEmail();
+  initAboutReveal();
 
   createScrollDrum({
     trackId: 'work',

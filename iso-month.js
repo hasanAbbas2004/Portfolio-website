@@ -408,13 +408,13 @@
     const g = iso.g;
     let u = 0;
     let tc = t0;
-    const fam = '"Newsreader", Georgia, serif';
 
     for (const [text, kind] of segments) {
       const isAccent = kind === 'A' || kind === 'na';
       const isBig = kind === 'B' || kind === 'A' || kind === 'n' || kind === 'na';
-      const sizeM = (isBig ? 1.48 : 0.88) * scale;
-      const weight = isBig ? 600 : 500;
+      const fam = isBig ? '"Space Grotesk", sans-serif' : '"DM Sans", sans-serif';
+      const sizeM = (isBig ? 1.44 : 0.86) * scale;
+      const weight = isBig ? 700 : 500;
       const targetCol = isAccent ? C.accent : (kind === 'soft' ? C.soft : C.ink);
       const ghostCol = isAccent ? C.accentLt : C.ghost;
 
@@ -442,7 +442,7 @@
             g2.fillText(ch, 0, 0);
           });
         }
-        u += cw + 0.04 * sizeM;
+        u += cw + 0.03 * sizeM;
         tc += step;
       }
     }

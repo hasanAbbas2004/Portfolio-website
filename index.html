@@ -11,8 +11,8 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2309090b'/><path d='M10 8v16M22 8v16M10 16h12' stroke='%23f4f3ef' stroke-width='3.2' stroke-linecap='round'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=551166ee">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=7079c10d">
 </head>
 <body class="is-loading">
   <a class="skip-link" href="#work">Skip to case studies</a>
@@ -48,7 +48,9 @@
 
     <nav class="nav-pill" aria-label="Primary">
       <a href="#why" data-section="why">Why</a>
-      <a href="#work" data-section="work">Work</a>
+      <a href="#work" data-section="work">Case Studies</a>
+      <a href="#projects" data-section="projects">Projects</a>
+      <a href="#month" data-section="month">30 Days</a>
       <a href="#about" data-section="about">About</a>
     </nav>
 
@@ -73,10 +75,11 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
       <a href="#why"><span>01</span>Why</a>
-      <a href="#work"><span>02</span>Work</a>
-      <a href="#month"><span>03</span>My first 30 days</a>
-      <a href="#about"><span>04</span>About</a>
-      <a href="#contact"><span>05</span>Let’s talk</a>
+      <a href="#work"><span>02</span>Case Studies</a>
+      <a href="#projects"><span>03</span>Projects</a>
+      <a href="#month"><span>04</span>My First 30 Days</a>
+      <a href="#about"><span>05</span>About</a>
+      <a href="#contact"><span>06</span>Let’s Talk</a>
     </nav>
     <div class="mobile-drawer-foot">
       <a class="pill-btn pill-light" href="Hasan-Abbas-CV.pdf" download>Download my CV</a>
@@ -102,7 +105,8 @@
           </div>
 
           <div class="hero-why hero-meta">
-<p class="hero-fact"><b>80%</b> of features are rarely or never used. <a href="#why">See why ↓</a></p><p class="hero-answer">I find the 20% before you pay for the rest.</p>
+            <p class="hero-fact"><b>80%</b> of features are rarely or never used. <a href="#why">See why ↓</a></p>
+            <p class="hero-answer">I find the 20% before you pay for the rest.</p>
             <div class="hero-actions">
               <a class="pill-btn hero-btn" href="Hasan-Abbas-CV.pdf" download>Download my CV ↓</a>
               <a class="pill-btn hero-btn is-outline" href="#work">See what I did build →</a>
@@ -135,71 +139,201 @@
       </dl>
     </section>
 
-    <!-- 3. Work: case studies and projects -->
-    <section class="work" id="work" data-nav-theme="light">
-      <div class="work-tabs" role="tablist" aria-label="Work">
-        <button type="button" role="tab" id="tabCase" data-set="case" aria-selected="true" aria-controls="workStage">Case studies <sup>4</sup></button>
-        <button type="button" role="tab" id="tabProject" data-set="project" aria-selected="false" aria-controls="workStage" tabindex="-1">Projects <sup>3</sup></button>
-      </div>
-      <p class="work-sub" id="workSub"></p>
-
-      <div class="work-stage" id="workStage" role="tabpanel" aria-labelledby="tabCase">
-        <div class="work-list" id="workList">
-          <div class="work-info" id="workInfo">
-            <p id="workDesc"></p>
-            <p class="work-call" id="workCall"></p>
-            <a class="pill-btn work-link" id="workLink" href="work/cortexa.html">Read the case study →</a>
+    <!-- 3. Case Studies — Scroll-Locked 1-by-1 3D Orbital Ring -> Vertical Drum (Light Gallery) -->
+    <section class="drum-track" id="work" data-nav-theme="light">
+      <div class="drum-sticky">
+        <div class="drum-header">
+          <div>
+            <h2 class="section-label">CASE STUDIES</h2>
+            <p class="section-sub">Who needed it, what I decided, and why.</p>
+          </div>
+          <div class="drum-mobile-controls">
+            <button class="ctrl-circle" id="casePrev" type="button" aria-label="Previous case study">←</button>
+            <button class="ctrl-circle" id="caseNext" type="button" aria-label="Next case study">→</button>
           </div>
         </div>
-        <div class="work-drum" id="workDrum">
-          <button type="button" class="work-card" data-set="case" aria-label="Cortexa" tabindex="-1"><img src="images/cortexa-card.jpg" width="1920" height="1200" alt="Cortexa’s sales pipeline, with eight customers sorted by how far along they are" loading="lazy" decoding="async"></button>
-          <button type="button" class="work-card" data-set="case" aria-label="jobfarming" tabindex="-1"><img src="images/jobfarming-card.jpg" width="1920" height="1202" alt="jobfarming’s answer in Claude Code, with a Go verdict" loading="lazy" decoding="async"></button>
-          <button type="button" class="work-card" data-set="case" aria-label="Fluorish" tabindex="-1"><img src="images/fluorish-card.jpg" width="1920" height="1200" alt="The Fluorish website: the front desk that never misses a call" loading="lazy" decoding="async"></button>
-          <button type="button" class="work-card" data-set="case" aria-label="UK Research Agent" tabindex="-1"><img src="images/uk-research-card.png" width="1600" height="1000" alt="UK Research Agent: about a week of research, now 4 to 8 hours" loading="lazy" decoding="async"></button>
-          <button type="button" class="work-card" data-set="project" aria-label="Quilt" tabindex="-1"><img src="images/quilt-sheet.jpg" width="1920" height="1201" alt="Quilt’s Excel sheet, with a source for every fact" loading="lazy" decoding="async"></button>
-          <button type="button" class="work-card" data-set="project" aria-label="RAVEN" tabindex="-1"><img src="images/raven-card.png" width="1600" height="1000" alt="RAVEN’s four agents and a sample run" loading="lazy" decoding="async"></button>
-          <button type="button" class="work-card" data-set="project" aria-label="Trail" tabindex="-1"><img src="images/trail-card.png" width="1600" height="1000" alt="Trail, showing a student how well their skills fit three roles" loading="lazy" decoding="async"></button>
+
+        <div class="drum-stage" id="caseStage">
+          <div class="drum-left" id="caseLeft">
+            <span class="drum-tag" id="caseTag">01 / 04 · PRODUCT OWNERSHIP</span>
+            <h3 class="drum-active-title" id="caseTitle">Cortexa</h3>
+            <p class="drum-active-desc" id="caseDesc">
+              Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Owned two of its three products.
+            </p>
+            <p class="drum-decision" id="caseCall">
+              <b>The call I like most:</b> letting the AI say “not sure, call them.”
+            </p>
+            <a class="case-open-btn drum-open-cta" id="caseLink" href="work/cortexa.html">Read the case study →</a>
+          </div>
+
+          <div class="drum-center" id="caseCenter">
+            <div class="drum-emblem" id="caseEmblem" aria-hidden="true">
+              <span>CASES ’26</span>
+              <small>4 CASE STUDIES · 1 BY 1</small>
+            </div>
+            <div class="drum-world" id="caseWorld">
+              <article class="drum-card" data-idx="0">
+                <img src="images/cortexa-card.jpg" width="1920" height="1200" alt="Cortexa’s sales pipeline with customers sorted by stage" decoding="async">
+                <span class="drum-card-badge">01 · Cortexa</span>
+              </article>
+              <article class="drum-card" data-idx="1">
+                <img src="images/jobfarming-card.jpg" width="1920" height="1202" alt="jobfarming’s Go verdict and evidence report in Claude Code" decoding="async">
+                <span class="drum-card-badge">02 · jobfarming</span>
+              </article>
+              <article class="drum-card" data-idx="2">
+                <img src="images/fluorish-card.jpg" width="1920" height="1200" alt="Fluorish AI dental receptionist website" decoding="async">
+                <span class="drum-card-badge">03 · Fluorish</span>
+              </article>
+              <article class="drum-card" data-idx="3">
+                <img src="images/uk-research-card.png" width="1600" height="1000" alt="UK Research Agent benchmark: 1 week cut to 4 to 8 hours" decoding="async">
+                <span class="drum-card-badge">04 · UK Research Agent</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="drum-right" id="caseRight" role="tablist" aria-label="Case studies index">
+            <button type="button" class="drum-idx-btn is-active" data-idx="0">Cortexa</button>
+            <button type="button" class="drum-idx-btn" data-idx="1">jobfarming</button>
+            <button type="button" class="drum-idx-btn" data-idx="2">Fluorish</button>
+            <button type="button" class="drum-idx-btn" data-idx="3">UK Research Agent</button>
+          </div>
+        </div>
+
+        <div class="drum-footer-cue">
+          <span class="drum-cue-pill" id="caseCuePill">↓ SCROLL TO STEP THROUGH 1 BY 1</span>
         </div>
       </div>
     </section>
 
-    <!-- 4. The first 30 days: a month from left to right -->
-    <section class="month" id="month" data-nav-id="work" data-nav-theme="dark">
-      <div class="month-pin" id="monthPin">
-      <h2>My first 30 days with you</h2>
-      <div class="month-stage">
-        <ol class="month-weeks" id="monthWeeks">
-          <li class="is-on"><p class="wk">Week 1</p><h3><button type="button" aria-pressed="true">I listen.</button></h3><p>I ask your users what they do today.</p>
-          <div class="case">
-            <button type="button" aria-expanded="false" aria-controls="case1">What Tails.com heard<i aria-hidden="true">i</i></button>
-            <div class="case-pop" id="case1"><b>Tails.com</b><p>This dog food company wanted more customers to stay. The team talked to customers almost every week, and learned a common reason people left: the dog didn’t like the food.</p><p class="case-end">So they started asking about the dog early, while they could still help.</p><a href="https://www.producttalk.org/2020/08/actionable-outcomes/" target="_blank" rel="noopener">Read the interview<span class="sr-only"> about Tails.com, opens in a new tab</span> ↗</a></div>
-          </div></li>
-          <li><p class="wk">Week 2</p><h3><button type="button" aria-pressed="false">I question.</button></h3><p>We pick one goal and cut what doesn’t help.</p>
-          <div class="case">
-            <button type="button" aria-expanded="false" aria-controls="case2">What MTV really wanted<i aria-hidden="true">i</i></button>
-            <div class="case-pop" id="case2"><b>MTV</b><p>MTV asked a startup for analytics, so the startup built a dashboard. MTV still called every Friday for the report. When the founder finally asked why, it turned out nobody read it. MTV’s clients just liked getting an email each week.</p><p class="case-end">Asking first would have saved three months.</p><p class="case-book">From the book <cite>The Mom Test</cite></p></div>
-          </div></li>
-          <li><p class="wk">Week 3</p><h3><button type="button" aria-pressed="false">I validate.</button></h3><p>I test the riskiest guess the cheapest way.</p>
-          <div class="case">
-            <button type="button" aria-expanded="false" aria-controls="case3">How Dropbox did it<i aria-hidden="true">i</i></button>
-            <div class="case-pop" id="case3"><b>Dropbox</b><p>The guess: people want this. Before Dropbox was open to everyone, its founder tested that with a three-minute video showing how it would work.</p><p class="case-end">The waiting list went from 5,000 to 75,000 people overnight.</p><a href="https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product/" target="_blank" rel="noopener">Read the article<span class="sr-only"> about Dropbox, opens in a new tab</span> ↗</a></div>
-          </div></li>
-          <li><p class="wk">Week 4</p><h3><button type="button" aria-pressed="false">We start.</button></h3><p>Real users get it. We keep it, change it or drop it.</p>
-          <div class="case">
-            <button type="button" aria-expanded="false" aria-controls="case4">How Votizen decided<i aria-hidden="true">i</i></button>
-            <div class="case-pop" id="case4"><b>Votizen</b><p>Before launching a social network for voters, the founder put a number on what he expected people to do. Only 4% told a friend. So he dropped the network and helped people contact their representatives instead.</p><p class="case-end">Then 54% told a friend.</p><p class="case-book">From the book <cite>The Lean Startup</cite></p></div>
-          </div></li>
-        </ol>
-        <div class="month-board">
-          <p class="month-count" id="monthCount"><b>12 ideas</b> <span>and users brought up 6</span></p>
-          <ul class="month-notes" id="monthNotes" data-week="1" aria-label="Ideas on the roadmap"><li data-until="1">Dark mode</li><li data-until="3" data-asked>Dashboard</li><li data-until="1">AI chatbot</li><li data-until="1" data-asked>Faster search</li><li data-until="4" data-asked>Weekly email</li><li data-until="1">Mobile app</li><li data-until="1">Custom themes</li><li data-until="2" data-asked>Excel export</li><li data-until="1" data-asked>Single sign-on</li><li data-until="2" data-asked>Slack alerts</li><li data-until="1">Referral badges</li><li data-until="1">Saved filters</li></ul>
-          <p class="month-after"><b>12 ideas in. 1 worth building.</b> Then we repeat.</p>
+    <!-- 4. Projects — Scroll-Locked 1-by-1 3D Vertical Drum (Dark Obsidian) -->
+    <section class="drum-track drum-track-dark" id="projects" data-nav-theme="dark">
+      <div class="drum-sticky">
+        <div class="drum-header">
+          <div>
+            <h2 class="section-label">PROJECTS</h2>
+            <p class="section-sub">For any tech guy looking: I got my hands dirty in these too.</p>
+          </div>
+          <div class="drum-mobile-controls">
+            <button class="ctrl-circle" id="projPrev" type="button" aria-label="Previous project">←</button>
+            <button class="ctrl-circle" id="projNext" type="button" aria-label="Next project">→</button>
+          </div>
         </div>
-      </div>
+
+        <div class="drum-stage" id="projStage">
+          <div class="drum-left is-visible" id="projLeft">
+            <span class="drum-tag" id="projTag">01 / 03 · FUNDRAISING INTELLIGENCE</span>
+            <h3 class="drum-active-title" id="projTitle">Quilt</h3>
+            <p class="drum-active-desc" id="projDesc">
+              Gives fund managers a short list of family offices to contact, and shows where every fact came from.
+            </p>
+            <p class="drum-decision" id="projCall">
+              <b>What sets it apart:</b> every fact has a source, a link and a date.
+            </p>
+            <a class="case-open-btn drum-open-cta" id="projLink" href="work/quilt.html">See how it works →</a>
+          </div>
+
+          <div class="drum-center" id="projCenter">
+            <div class="drum-world" id="projWorld">
+              <article class="drum-card" data-idx="0">
+                <img src="images/quilt-sheet.jpg" width="1920" height="1201" alt="Quilt’s Excel sheet with a source, link, and verification date for every fact" decoding="async">
+                <span class="drum-card-badge">01 · Quilt</span>
+              </article>
+              <article class="drum-card" data-idx="1">
+                <img src="images/raven-card.png" width="1600" height="1000" alt="RAVEN’s four AI agents inspecting a Python repository in Docker" decoding="async">
+                <span class="drum-card-badge">02 · RAVEN</span>
+              </article>
+              <article class="drum-card" data-idx="2">
+                <img src="images/trail-card.png" width="1600" height="1000" alt="Trail AI career counsellor mapping student skills to live roles" decoding="async">
+                <span class="drum-card-badge">03 · Trail</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="drum-right" id="projRight" role="tablist" aria-label="Projects index">
+            <button type="button" class="drum-idx-btn is-active" data-idx="0">Quilt</button>
+            <button type="button" class="drum-idx-btn" data-idx="1">RAVEN</button>
+            <button type="button" class="drum-idx-btn" data-idx="2">Trail</button>
+          </div>
+        </div>
+
+        <div class="drum-footer-cue">
+          <span class="drum-cue-pill" id="projCuePill">↓ SCROLL TO STEP THROUGH PROJECTS</span>
+        </div>
       </div>
     </section>
 
-    <!-- 5. About, with experience and skills -->
+    <!-- 5. My First 30 Days — Full-Bleed Scroll-Driven Isometric People Scene (Lemo-Opuscar No. 84) -->
+    <section class="iso-month" id="month" data-nav-theme="light">
+      <div class="iso-sticky">
+        <canvas class="iso-canvas" id="isoMonthCanvas" aria-label="Isometric animated scene showing how 12 product ideas narrow to 1 validated feature over four weeks"></canvas>
+
+        <!-- Minimal Top Editorial Guide HUD -->
+        <div class="iso-hud-top">
+          <div>
+            <p class="iso-eyebrow">MY FIRST 30 DAYS WITH YOU</p>
+            <h2 class="iso-heading">12 ideas in. 1 worth building.</h2>
+          </div>
+          <div class="iso-week-bar" role="group" aria-label="Jump to week">
+            <div class="iso-progress-track" aria-hidden="true"><div class="iso-progress-fill" id="isoProgressFill"></div></div>
+            <div class="iso-week-pills">
+              <button type="button" class="iso-wk-btn is-active" aria-pressed="true"><span>W1</span> I listen</button>
+              <button type="button" class="iso-wk-btn" aria-pressed="false"><span>W2</span> I question</button>
+              <button type="button" class="iso-wk-btn" aria-pressed="false"><span>W3</span> I validate</button>
+              <button type="button" class="iso-wk-btn" aria-pressed="false"><span>W4</span> We start</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lemo-Opuscar Pale Paper Bottom Subtitle / Narration Guide Bar with Case Popovers -->
+        <div class="iso-sub-bar" aria-live="polite">
+          <div class="iso-sub-cue is-active" data-wk="1">
+            <div class="iso-sub-text">
+              <span class="iso-sub-wk">WEEK 1 · I LISTEN</span>
+              <p>I ask your users what they do today. <b>12 ideas</b> on the table, and users actually brought up <b>6</b>.</p>
+            </div>
+            <div class="case iso-case">
+              <button type="button" aria-expanded="false" aria-controls="case1">What Tails.com heard<i aria-hidden="true">i</i></button>
+              <div class="case-pop" id="case1"><b>Tails.com</b><p>This dog food company wanted more customers to stay. The team talked to customers almost every week, and learned a common reason people left: the dog didn’t like the food.</p><p class="case-end">So they started asking about the dog early, while they could still help.</p><a href="https://www.producttalk.org/2020/08/actionable-outcomes/" target="_blank" rel="noopener">Read the interview<span class="sr-only"> about Tails.com, opens in a new tab</span> ↗</a></div>
+            </div>
+          </div>
+
+          <div class="iso-sub-cue" data-wk="2" hidden>
+            <div class="iso-sub-text">
+              <span class="iso-sub-wk">WEEK 2 · I QUESTION</span>
+              <p>We pick one clear goal and cut what doesn’t help, narrowing down to <b>4 ideas</b> that move it.</p>
+            </div>
+            <div class="case iso-case">
+              <button type="button" aria-expanded="false" aria-controls="case2">What MTV really wanted<i aria-hidden="true">i</i></button>
+              <div class="case-pop" id="case2"><b>MTV</b><p>MTV asked a startup for analytics, so the startup built a dashboard. MTV still called every Friday for the report. When the founder finally asked why, it turned out nobody read it. MTV’s clients just liked getting an email each week.</p><p class="case-end">Asking first would have saved three months.</p><p class="case-book">From the book <cite>The Mom Test</cite></p></div>
+            </div>
+          </div>
+
+          <div class="iso-sub-cue" data-wk="3" hidden>
+            <div class="iso-sub-text">
+              <span class="iso-sub-wk">WEEK 3 · I VALIDATE</span>
+              <p>I test the riskiest guess the cheapest way. <b>2 ideas</b> tested side by side, and <b>1</b> passes with real users.</p>
+            </div>
+            <div class="case iso-case">
+              <button type="button" aria-expanded="false" aria-controls="case3">How Dropbox did it<i aria-hidden="true">i</i></button>
+              <div class="case-pop" id="case3"><b>Dropbox</b><p>The guess: people want this. Before Dropbox was open to everyone, its founder tested that with a three-minute video showing how it would work.</p><p class="case-end">The waiting list went from 5,000 to 75,000 people overnight.</p><a href="https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product/" target="_blank" rel="noopener">Read the article<span class="sr-only"> about Dropbox, opens in a new tab</span> ↗</a></div>
+            </div>
+          </div>
+
+          <div class="iso-sub-cue" data-wk="4" hidden>
+            <div class="iso-sub-text">
+              <span class="iso-sub-wk">WEEK 4 · WE START</span>
+              <p>Real users get the <b>1 winning feature</b>. We keep it, change it, or drop it, then repeat.</p>
+            </div>
+            <div class="case iso-case">
+              <button type="button" aria-expanded="false" aria-controls="case4">How Votizen decided<i aria-hidden="true">i</i></button>
+              <div class="case-pop" id="case4"><b>Votizen</b><p>Before launching a social network for voters, the founder put a number on what he expected people to do. Only 4% told a friend. So he dropped the network and helped people contact their representatives instead.</p><p class="case-end">Then 54% told a friend.</p><p class="case-book">From the book <cite>The Lean Startup</cite></p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About, with experience and skills -->
     <section class="me" id="about" data-nav-theme="light">
       <h2>About me</h2>
       <div class="me-about">
@@ -219,7 +353,7 @@
     </section>
   </main>
 
-  <!-- 6. Dark Minimalist Closing Footer -->
+  <!-- 7. Dark Minimalist Closing Footer -->
   <footer class="site-footer" id="contact" data-nav-theme="dark">
     <div class="footer-inner">
       <p class="footer-eyebrow">GOT AN IDEA YOU’RE SURE ABOUT?</p>
@@ -234,7 +368,6 @@
         <a class="pill-btn pill-ghost" href="https://github.com/hasanAbbas2004" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="pill-btn pill-ghost" href="Hasan-Abbas-CV.pdf" download>Download CV</a>
         <button class="pill-btn pill-ghost" id="copyEmailBtn" type="button" data-email="ha170104pk@gmail.com">Copy Email</button>
-        
       </div>
 
       <p class="footer-email">
@@ -248,6 +381,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=59ea41f7" defer></script>
+  <script src="script.js?v=0a7e6823" defer></script>
+  <script src="iso-month.js?v=4fd0a769" defer></script>
 </body>
 </html>

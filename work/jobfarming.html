@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="../style.css?v=551166ee">
+  <link rel="stylesheet" href="../style.css?v=7079c10d">
 </head>
 <body class="cs-still case-page">
 
@@ -21,9 +21,10 @@
 
     <nav class="nav-pill" aria-label="Case study sections">
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
-      <a href="#story" data-section="story">The problem</a>
-      <a href="#part" data-section="part">My part</a>
+      <a href="#story" data-section="story">Problem</a>
+      <a href="#services" data-section="services">What it does</a>
       <a href="#decisions" data-section="decisions">Decisions</a>
+      <a href="#try" data-section="try">Try it</a>
     </nav>
 
     <div class="nav-actions">
@@ -38,8 +39,10 @@
     <nav class="mobile-drawer-nav" aria-label="Mobile Case Study Navigation">
       <a href="#overview"><span>01</span>Overview</a>
       <a href="#story"><span>02</span>The problem</a>
-      <a href="#part"><span>03</span>My part</a>
-      <a href="#decisions"><span>04</span>Decisions</a>
+      <a href="#services"><span>03</span>What it does</a>
+      <a href="#decisions"><span>04</span>What I decided</a>
+      <a href="#journey"><span>05</span>The journey</a>
+      <a href="#try"><span>06</span>Try it</a>
       <a href="fluorish.html"><span>→</span>Next: Fluorish</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -82,9 +85,42 @@
       </dl>
     </section>
 
-    <section class="cs-brief" id="story" data-nav-theme="light">
-      <div><h2 class="cx-h2">The problem</h2><p>The candidates I interviewed had each applied to <b>around 200 to 300 jobs</b>. At half an hour each, that’s <b>100 to 150 hours</b> of the same work.</p></div>
-      <div id="part"><h2 class="cx-h2">My part</h2><p><b>All of it.</b> I interviewed the candidates, decided what to build and what to leave out, and built it myself. It’s free and open source.</p></div>
+    <section class="cx-block jf-pain" id="story" data-nav-theme="light">
+      <h2 class="cx-h2">The problem</h2>
+      <ul class="jf-list is-3">
+            <li><h3>Finding the right jobs</h3><p>No single job board has them all. The one you’d love might only be on the company’s own careers page.</p></li>
+            <li><h3>Saying what you want, again</h3><p>Your role, your location, your salary. You tell every site, and you still scroll past jobs you’d never take.</p></li>
+            <li><h3>A new CV for every job</h3><p>Each job asks for something different, so you should tailor it each time. Most people get tired and send the same one everywhere.</p></li>
+            <li><h3>And a cover letter too</h3><p>You’ve just finished the CV, and now you have to explain why you want to work there.</p></li>
+            <li><h3>Remembering everything about you</h3><p>The project from two years ago, the number that proved it worked. You need it tonight and you can’t remember it.</p></li>
+            <li><h3>Remembering what you wrote</h3><p>A company calls three weeks later. Which CV did you send them, and what did you say in the form?</p></li>
+          </ul>
+      <p class="jf-say">And you have to track all of it like your life depends on it.</p>
+    </section>
+
+    <section class="cx-block jf-problem" id="cost" data-nav-theme="light">
+      <div>
+        <h2 class="cx-h2">What it costs you</h2>
+        <p class="jf-say">I interviewed candidates, and they told me they’d applied to around 200 to 300 jobs.</p>
+            <p>You can use online tools, but they’re going to cost you. Imagine paying for that without a job.</p>
+            <p>jobfarming only needs Claude Code. You’ll want that anyway, to build your portfolio and get better at your work. So why not use it to find a good job too?</p>
+      </div>
+      <div class="jf-bill">
+        <h3>One job search</h3>
+        <dl>
+          <div><dt>Applications</dt><dd>200 to 300</dd></div>
+          <div><dt>Time on each one, let’s say</dt><dd>30 minutes</dd></div>
+          <div><dt>Remembering what you wrote</dt><dd>every time</dd></div>
+          <div><dt>Online tools</dt><dd>extra</dd></div>
+          <div><dt>Paycheck while you look</dt><dd>none</dd></div>
+          <div class="total"><dt>Your time</dt><dd>100 to 150 hours</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="cx-block jf-does" id="services" data-nav-theme="light">
+      <h2 class="cx-h2">What it does</h2>
+      <p>You give it your CV once. It <b>finds jobs</b> that suit you and tells you <b>Go, Maybe or Skip</b>. For the ones you pick, it <b>writes</b> the CV, the cover letter and the form answers. Then it <b>reminds you</b> who to follow up with, and <b>interviews you</b> before they do.</p>
     </section>
 
     <section class="cx-block jf-work" id="decisions" data-nav-theme="light">
@@ -112,8 +148,40 @@
           <tr><td><s>A 74% match</s></td><th scope="row">Go, Maybe or Skip</th><td>A percentage doesn’t tell you what to do tonight. This does, with the reason in one sentence.</td></tr>
           <tr><td><s>Apply for you</s></td><th scope="row">You press send</th><td>Your name is on the application, so you get the last look.</td></tr>
           <tr><td><s>A web app</s></td><th scope="row">One command</th><td>Everyone using jobfarming is already in Claude Code, so it lives there too.</td></tr>
+          <tr><td><s>Build 100 connections</s></td><th scope="row">Build 13, borrow the rest</th><td>It reads 13 job systems directly. The rest come through a public job list, so I didn’t have to build them.</td></tr>
         </tbody>
       </table>
+    </section>
+
+    <section class="cx-block jf-journey" id="journey" data-nav-theme="light">
+      <h2 class="cx-h2">The journey</h2>
+      <ol>
+        <li><h3>Just for me</h3><p>A solo project, to run my own job search from Claude Code.</p></li>
+        <li><h3>Then an app</h3><p>I built a web app around it, asked who needed it, and took it out.</p></li>
+        <li><h3>Then a plugin</h3><p>One install, and it works from any Claude Code session.</p></li>
+        <li><h3>Now it’s yours</h3><p>It’s public. Add the job boards you care about and find jobs you’d actually apply to.</p></li>
+      </ol>
+    </section>
+
+    <section class="cx-block jf-try" id="try" data-nav-theme="light">
+      <div>
+        <h2 class="cx-h2">Try it</h2>
+        <p>The plugin is free and open source. You need Claude Code and uv, a free Python tool. Then type these two lines in Claude Code:</p>
+        <pre><code>/plugin marketplace add hasanAbbas2004/jobfarming
+/plugin install jobfarming@jobfarming</code></pre>
+      </div>
+      <div class="jf-template">
+        <h2 class="cx-h2">Or just take the CV template</h2>
+        <p>Many companies run your CV through software (an ATS) before a person sees it. So the template is built for that software to read.</p>
+        <ul>
+          <li>One column, so lines don’t get mixed up</li>
+          <li>Real text, with no tables or images</li>
+          <li>The usual headings, like Experience and Skills</li>
+          <li>One page where possible</li>
+        </ul>
+        <p>jobfarming also scores every CV it makes for this. The template gets 100 out of 100 on that check.</p>
+        <a class="pill-btn" href="../ats-cv-template.pdf" download>Download the template</a>
+      </div>
     </section>
   </main>
 
@@ -146,6 +214,6 @@
     </div>
   </footer>
 
-  <script src="case.js" defer></script>
+  <script src="case.js?v=c39718a9" defer></script>
 </body>
 </html>

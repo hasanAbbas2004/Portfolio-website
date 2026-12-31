@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="../style.css?v=551166ee">
+  <link rel="stylesheet" href="../style.css?v=7079c10d">
 </head>
 <body class="case-page">
   <div class="cs-progress-bar" id="csProgressBar" aria-hidden="true"></div>
@@ -22,9 +22,11 @@
 
     <nav class="nav-pill" aria-label="Case study sections">
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
-      <a href="#story" data-section="story">The problem</a>
-      <a href="#part" data-section="part">My part</a>
-      <a href="#decisions" data-section="decisions">Decision</a>
+      <a href="#story" data-section="story">Context</a>
+      <a href="#process" data-section="process">7 Steps</a>
+      <a href="#agents" data-section="agents">6 Agents</a>
+      <a href="#results" data-section="results">Results</a>
+      <a href="#decisions" data-section="decisions">Decisions</a>
     </nav>
 
     <div class="nav-actions">
@@ -38,9 +40,11 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer-nav" aria-label="Mobile Case Study Navigation">
       <a href="#overview"><span>01</span>Overview</a>
-      <a href="#story"><span>02</span>The problem</a>
-      <a href="#part"><span>03</span>My part</a>
-      <a href="#decisions"><span>04</span>Decision</a>
+      <a href="#story"><span>02</span>What They Needed</a>
+      <a href="#process"><span>03</span>How It Works</a>
+      <a href="#agents"><span>04</span>Six Agents</a>
+      <a href="#results"><span>05</span>Results</a>
+      <a href="#decisions"><span>06</span>Product Decisions</a>
       <a href="cortexa.html"><span>→</span>Next: Cortexa</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -50,6 +54,7 @@
   </div>
 
   <main>
+    <!-- ACT I: Dark Obsidian Cinema Hero -->
     <section class="cs-hero" id="overview" data-nav-theme="dark">
       <span class="cs-hero-watermark" aria-hidden="true">04</span>
 
@@ -63,6 +68,10 @@
           <p class="cs-hero-lead">
             A UK marketing company’s competitor research took about a week by hand. Now the same seven-step method runs in 4 to 8 hours.
           </p>
+          <div class="cs-hero-actions">
+            <a class="pill-btn pill-light" href="#process">See the 7 steps ↓</a>
+            <a class="pill-btn pill-ghost" href="#results">See the results</a>
+          </div>
         </div>
       </div>
 
@@ -92,34 +101,206 @@
       </div>
     </section>
 
+    <!-- ACT II: Architectural Metrics Band -->
     <section class="cs-metrics" data-nav-theme="light">
       <dl class="cs-metrics-grid">
-        <div class="cs-metric-item"><dd>80-90%</dd><dt>less time on every round of research</dt></div>
-        <div class="cs-metric-item"><dd>4.5 hours</dd><dt>with three competitors, when we ran it live. Five took about 7</dt></div>
-        <div class="cs-metric-item"><dd>Phase 2</dd><dt>they came back for more, and phase 3 is in talks</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>7</dd><dt>trusted manual steps automated end-to-end</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>1 week</dd><dt>turnaround for one round of client research before</dt></div>
+        <div class="cs-metric-item" data-reveal><dd>4-8 hrs</dd><dt>for the exact same depth of research and proposal now</dt></div>
       </dl>
     </section>
 
-    <section class="cs-brief" id="story" data-nav-theme="light">
-      <div><h2 class="cx-h2">The problem</h2><p>Before every pitch, their team spent <b>about a week</b> researching the market by hand. Now they can go after <b>more clients without hiring</b>.</p></div>
-      <div id="part"><h2 class="cx-h2">My part</h2><p>I was <b>the product manager</b>. I scoped the product, led delivery with the engineers, ran the live test, and <b>pushed back on what the client asked for</b>.</p></div>
+    <!-- ACT III: Sticky Editorial Narrative -->
+    <section class="cs-story" id="story" data-nav-theme="light">
+      <article class="cs-chapter">
+        <div class="cs-chapter-rail">
+          <span class="cs-chapter-num">01 / WHAT THEY NEEDED</span>
+          <h2>Great work.<br>A full week per pitch.</h2>
+        </div>
+        <div class="cs-chapter-body" data-reveal>
+          <p class="cs-lead-para">
+            Before every new client, their team researched the market completely by hand: picking competitors, pulling traffic numbers, writing the analysis, planning strategy, and drafting the proposal.
+          </p>
+          <p class="cs-body-para">
+            It was genuinely strong work, and it ate roughly an entire week every single time. As Product Manager at Saynt AI, I scoped the AI agent and led delivery with the engineering team.
+          </p>
+        </div>
+      </article>
     </section>
 
-    <section class="split" id="decisions" data-nav-theme="light">
-      <div class="split-story">
-        <h2>They asked for one agent. I said no.</h2>
-        <p>If one agent does everything and the report comes out wrong, you have to search everything to find out why. So we built six, with one job each. When something breaks, we know which one to fix.</p>
+    <!-- ACT IV: Dark Obsidian Illuminated 7-Step Pipeline Rail -->
+    <section class="cs-process" id="process" data-nav-theme="dark">
+      <span class="cs-process-watermark" aria-hidden="true">SEVEN STEPS</span>
+
+      <div class="cs-process-top">
+        <div>
+          <span class="cs-pill-tag" style="margin-bottom:0.9rem;">AUTOMATED PIPELINE</span>
+          <h2>How it works</h2>
+        </div>
+        <span class="cs-process-counter" id="csProcessCounter">STEP 01 / 07</span>
       </div>
-      <div class="split-stage">
+
+      <div class="cs-process-track" aria-hidden="true">
+        <div class="cs-process-beam" id="csProcessBeam"></div>
+      </div>
+
+      <div class="cs-process-grid is-7">
+        <article class="cs-step-card is-active" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">01</span><span class="cs-step-dot"></span></div>
+          <h3>Brief</h3>
+          <p>A guided chat collects what the client sells and who they sell to.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">02</span><span class="cs-step-dot"></span></div>
+          <h3>Competitors</h3>
+          <p>Identifies the real rivals by rules and explains why each was chosen.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">03</span><span class="cs-step-dot"></span></div>
+          <h3>Data</h3>
+          <p>Pulls live search, traffic, and market positioning figures.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">04</span><span class="cs-step-dot"></span></div>
+          <h3>Analysis</h3>
+          <p>Compares strengths, blind spots, and strategic openings across rivals.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">05</span><span class="cs-step-dot"></span></div>
+          <h3>Report</h3>
+          <p>Translates raw analysis into plain, client-ready language.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">06</span><span class="cs-step-dot"></span></div>
+          <h3>Strategy</h3>
+          <p>Assembles an actionable execution plan across three structured stages.</p>
+        </article>
+        <article class="cs-step-card" tabindex="0">
+          <div class="cs-step-head"><span class="cs-step-num">07 · FINAL DELIVERABLE</span><span class="cs-step-dot"></span></div>
+          <h3>Proposal</h3>
+          <p>Drafts the full editable scope of work with timeline and cost, ready for expert sign-off and client delivery.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- One agent or six: the same bar, whole and split -->
+    <section class="split" id="agents" data-nav-theme="light">
+      <div class="split-story" data-reveal>
+        <h2>They asked for one agent. I said no.</h2>
+        <div>
+          <p>The client wanted a single agent that does the whole competitor analysis, start to finish. It sounds simpler. But when one agent does everything and the report comes out wrong, you have to search everything to find out why.</p>
+          <p>So I pushed for six specialized agents. Each owns one step, and the last one takes both strategy and proposal.</p>
+        </div>
+      </div>
+
+      <div class="split-stage" data-reveal>
+        <p class="split-cue">Something went wrong. Pick where.</p>
         <div class="split-row">
           <p class="split-label">What they asked for</p>
           <div class="split-whole">One agent <span>Where is the problem? Could be anywhere.</span></div>
         </div>
         <div class="split-row">
           <p class="split-label">What we built</p>
-          <div class="split-pieces"><div class="split-piece"><span>01</span>Brief</div><div class="split-piece"><span>02</span>Competitors</div><div class="split-piece is-bad"><span>03</span>Data</div><div class="split-piece"><span>04</span>Analysis</div><div class="split-piece"><span>05</span>Report</div><div class="split-piece"><span>06</span>Strategy + Proposal</div></div>
+          <div class="split-pieces" id="splitPieces" role="group" aria-label="Pick the agent that went wrong">
+            <button type="button" class="split-piece" aria-pressed="false"><span>01</span>Brief</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>02</span>Competitors</button>
+            <button type="button" class="split-piece" aria-pressed="true"><span>03</span>Data</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>04</span>Analysis</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>05</span>Report</button>
+            <button type="button" class="split-piece" aria-pressed="false"><span>06</span>Strategy + Proposal</button>
+          </div>
         </div>
-        <p class="split-answer">Fix the Data agent. Leave the other five alone.</p>
+        <p class="split-answer" id="splitAnswer" aria-live="polite">Fix the Data agent. Leave the other five alone.</p>
+      </div>
+
+      <div class="split-end">
+      <ul class="split-why" data-reveal>
+        <li><b>One job each.</b> Every agent has a special duty and nothing else to think about.</li>
+        <li><b>They can work in parallel.</b> Work that doesn’t depend on another step doesn’t have to wait for it.</li>
+        <li><b>Power goes where it’s needed.</b> Heavy steps get more resources. Data-heavy steps get more memory.</li>
+      </ul>
+      <p class="split-effect" data-reveal><span>The effect</span>When something breaks, we know which agent did it. The fix is smaller and easier.</p>
+      </div>
+    </section>
+
+    <!-- Results: a real 40-hour week, one cell per hour -->
+    <section class="week" id="results" data-nav-theme="dark">
+      <div class="week-grid">
+        <div class="week-copy">
+          <h2>Then we put a clock on it</h2>
+          <p>I ran it live, and so did the client. The time depends on how many competitors you add. Three is the minimum.</p>
+          <div class="week-pick" id="weekPick" role="group" aria-label="Compare the time taken">
+            <button type="button" data-hours="40" aria-pressed="false">By hand</button>
+            <button type="button" data-hours="4.5" aria-pressed="true">3 competitors</button>
+            <button type="button" data-hours="7" aria-pressed="false">5 competitors</button>
+          </div>
+          <p class="week-read" id="weekRead" aria-live="polite"><b>About 4.5 hours</b><span>Done before Monday is over.</span></p>
+        </div>
+        <div class="week-cal" id="weekCal" aria-hidden="true">
+            <div class="week-day"><span>MON</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>TUE</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>WED</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>THU</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="week-day"><span>FRI</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="week-after">
+        <p data-reveal><b>More clients, same team.</b> They can go after more clients now without hiring new people.</p>
+        <p data-reveal><b>It easily pays for itself.</b></p>
+        <p data-reveal><b>They came back for phase 2.</b> Phase 3 is in talks.</p>
+      </div>
+    </section>
+
+    <!-- ACT V: Signature Call Cinema Monolith + Interactive Decision Matrix -->
+    <section class="cs-decisions-section" id="decisions" data-nav-theme="light">
+      <div class="cs-signature" data-reveal>
+        <div class="cs-signature-inner">
+          <div>
+            <span class="cs-signature-label">SIGNATURE PRODUCT CALL</span>
+            <h2>Automate their trusted method, don’t invent a new one.</h2>
+          </div>
+          <div class="cs-signature-body">
+            <p>
+              Their seven research steps already won business and their analysts trusted every stage. Instead of forcing an opaque black-box AI process onto them, we kept their exact methodology intact.
+            </p>
+            <p>
+              Each step hands over an inspectable artifact and pauses at major checkpoints so human experts stay completely in charge of what a client sees.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-decisions-head">
+        <h2>What we decided</h2>
+        <p>5 MORE PRODUCT CALLS · HOVER TO FOCUS</p>
+      </div>
+
+      <div class="cs-decision-grid">
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 01</span><span class="cs-dec-tag">AUDITABILITY</span></div>
+          <h3>Make every step checkable</h3>
+          <p>Each stage hands over its own discrete output. If anything looks off, the team knows immediately where to look.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 02</span><span class="cs-dec-tag">HUMAN IN THE LOOP</span></div>
+          <h3>People stay in charge</h3>
+          <p>The pipeline pauses cleanly for review after major milestones so domain experts approve everything before it reaches a client.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 03</span><span class="cs-dec-tag">EXPLAINABILITY</span></div>
+          <h3>Choose competitors by rules</h3>
+          <p>What a company sells and who it sells to weigh most, and every pick comes with a written reason the team can defend aloud.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 04</span><span class="cs-dec-tag">MVP DISCIPLINE</span></div>
+          <h3>Core first</h3>
+          <p>Version one stayed strictly on brief-to-proposal, where the week was actually disappearing. Dashboards, mobile apps, and extra languages were deferred cleanly.</p>
+        </article>
+        <article class="cs-dec-card" data-reveal>
+          <div class="cs-dec-top"><span class="cs-dec-id">D · 05</span><span class="cs-dec-tag">WORKFLOW FIT</span></div>
+          <h3>Documents they can edit</h3>
+          <p>Reports and proposals export directly as editable files their team can refine and send, with zero platform lock-in.</p>
+        </article>
       </div>
     </section>
   </main>
@@ -153,6 +334,6 @@
     </div>
   </footer>
 
-  <script src="case.js" defer></script>
+  <script src="case.js?v=c39718a9" defer></script>
 </body>
 </html>

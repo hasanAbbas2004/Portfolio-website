@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="../style.css?v=551166ee">
+  <link rel="stylesheet" href="../style.css?v=7079c10d">
 </head>
 <body class="cs-still case-page">
 
@@ -21,9 +21,10 @@
 
     <nav class="nav-pill" aria-label="Case study sections">
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
-      <a href="#story" data-section="story">The problem</a>
+      <a href="#story" data-section="story">Problem</a>
+      <a href="#services" data-section="services">What it does</a>
       <a href="#results" data-section="results">Results</a>
-      <a href="#part" data-section="part">My part</a>
+      <a href="#decisions" data-section="decisions">Decisions</a>
     </nav>
 
     <div class="nav-actions">
@@ -38,8 +39,9 @@
     <nav class="mobile-drawer-nav" aria-label="Mobile Case Study Navigation">
       <a href="#overview"><span>01</span>Overview</a>
       <a href="#story"><span>02</span>The problem</a>
-      <a href="#results"><span>03</span>Results</a>
-      <a href="#part"><span>04</span>My part</a>
+      <a href="#services"><span>03</span>What it does</a>
+      <a href="#results"><span>04</span>What changed</a>
+      <a href="#decisions"><span>05</span>What we decided</a>
       <a href="uk-research-agent.html"><span>→</span>Next: UK Research Agent</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -73,12 +75,19 @@
     </section>
 
     <section class="cx-block jf-pain" id="story" data-nav-theme="light">
-      <h2 class="cx-h2">The problem: nobody picks up</h2>
+      <h2 class="cx-h2">The problem</h2>
+      <p class="fl-story">The receptionist is with a patient, and the phone rings. If nobody answers, that caller can try the next dentist. And if someone books but doesn’t turn up, the chair sits empty.</p>
       <ul class="jf-list is-3 fl-cost">
         <li><h3>30–38%</h3><p><b>of calls to dental practices are missed</b> while they’re open. <a class="src" href="https://www.dentaleconomics.com/practice/article/55385634/the-economics-of-missed-calls-quantifying-revenue-loss-in-dental-practices" target="_blank" rel="noopener noreferrer">Source: Dental Economics</a></p></li>
         <li><h3>$100,000+</h3><p><b>a year is what that can cost</b> a mid-sized practice, by one industry estimate. <a class="src" href="https://www.dentaleconomics.com/practice/article/55385634/the-economics-of-missed-calls-quantifying-revenue-loss-in-dental-practices" target="_blank" rel="noopener noreferrer">Source: Dental Economics</a></p></li>
         <li><h3>8 in 10</h3><p><b>dentists say no-shows and late cancellations</b> keep their schedule from being full. <a class="src" href="https://adanews.ada.org/ada-news/2022/november/dentists-report-less-busy-schedules-in-latest-hpi-poll/" target="_blank" rel="noopener noreferrer">Source: American Dental Association, 2022</a></p></li>
       </ul>
+      <p class="jf-say">So clinics lose patients twice: before they book, and after.</p>
+    </section>
+
+    <section class="cx-block jf-does" id="services" data-nav-theme="light">
+      <h2 class="cx-h2">What it does</h2>
+      <p>It <b>answers the call</b> and helps with the usual questions, like opening hours and insurance. It’s connected to the clinic’s <b>practice management software (PMS)</b>, so it sees which times are free and <b>books the visit</b> while the patient is still on the phone. Then it <b>sends the reminders</b>.</p>
     </section>
 
     <section class="cx-block jf-work" id="results" data-nav-theme="light">
@@ -86,17 +95,35 @@
       <table class="jf-ledger fl-table">
         <thead><tr><th scope="col">What changed</th><th scope="col">What caused it</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Fewer no-shows</th><td>Automatic reminders before each visit</td></tr>
-          <tr><th scope="row">Fewer missed bookings</th><td>Someone always picks up, and there are three ways to book</td></tr>
-          <tr><th scope="row">Open 24/7 for patients</th><td>The AI doesn’t go home at five</td></tr>
-          <tr><th scope="row">Less work for the receptionist</th><td>Bookings go straight into the clinic’s own software</td></tr>
+          <tr><th scope="row">Fewer no-shows</th><td><b>Automatic reminders before each visit.</b> Across 21 healthcare studies, patients who got a text reminder were 25% less likely to miss their appointment. <a class="src" href="https://doi.org/10.1136/bmjopen-2016-012116" target="_blank" rel="noopener noreferrer">Source: BMJ Open</a></td></tr>
+          <tr><th scope="row">Fewer missed bookings</th><td><b>Someone always picks up, and there are three ways to book.</b> A patient doesn’t have to wait for the front desk to be free.</td></tr>
+          <tr><th scope="row">Open 24/7 for patients</th><td><b>The AI doesn’t go home at five.</b> Someone with a toothache at night can book right then.</td></tr>
+          <tr><th scope="row">Less work for the receptionist</th><td><b>Routine calls are handled, and bookings go straight into the PMS.</b> That leaves more time for the patients in the room.</td></tr>
         </tbody>
       </table>
     </section>
 
-    <section class="cs-brief" id="part" data-nav-theme="light">
-      <div><h2 class="cx-h2">My part</h2><p>I was <b>the product manager</b>. We <b>started small</b>: one voice agent that could answer a call and make a simple booking, and nothing else.</p></div>
-      <div id="decisions"><h2 class="cx-h2">Why it mattered</h2><p>The biggest risk was an AI that couldn’t handle a real call. The client <b>tried it before we built the rest</b>, told us what was missing, and we grew it from there. <b>Now it’s live.</b></p></div>
+    <section class="cx-block jf-journey" id="decisions" data-nav-theme="light">
+      <h2 class="cx-h2">The big decision: start small, prove it, then grow</h2>
+      <p class="fl-story">We took a lean startup approach. The biggest risk was building a full product around an AI that couldn’t handle a real phone call. So we tested that first.</p>
+      <ol>
+        <li><h3>Build small</h3><p>One voice agent that could answer a call and make a simple booking. Nothing else.</p></li>
+        <li><h3>Test it</h3><p>The client called it and heard it work, before we built the rest.</p></li>
+        <li><h3>Learn</h3><p>They told us what was missing: a fuller setup for each clinic, and a link for patients who’d rather not call.</p></li>
+        <li><h3>Then grow</h3><p>We connected the PMS, then added reminders, the dashboard and the booking link. Now it’s live.</p></li>
+      </ol>
+    </section>
+
+    <section class="cx-block jf-work" id="direction" data-nav-theme="light">
+      <div class="jf-bar"><h2 class="cx-h2">What else shaped the product</h2></div>
+      <table class="jf-ledger">
+        <thead><tr><th scope="col">We decided to</th><th scope="col">Because</th><th scope="col">What it led to</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Aim for bookings, not answered calls</th><td>A clinic earns from visits. Answering the phone and taking a message only moves the work to later.</td><td>A call can end with a visit in the PMS, with nobody typing it in.</td></tr>
+          <tr><th scope="row">Protect the visits already booked</th><td>Finding a new patient and then losing them to a no-show wastes the effort.</td><td>Reminders became part of the product, and no-shows went down.</td></tr>
+          <tr><th scope="row">Build for many clinics, not one</th><td>Every clinic has its own hours, services and rules. A custom build for each wouldn’t grow.</td><td>A clinic can sign up and set it up for itself, so the client can sell it to others.</td></tr>
+        </tbody>
+      </table>
     </section>
   </main>
 
@@ -129,6 +156,6 @@
     </div>
   </footer>
 
-  <script src="case.js" defer></script>
+  <script src="case.js?v=c39718a9" defer></script>
 </body>
 </html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cortexa user stories | Hasan Abbas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+@page { size: A4; margin: 14mm 18mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 10pt/1.34 "Source Sans 3", system-ui, sans-serif; color: #111113; background: #fff; max-width: 174mm; margin: 0 auto; }
+h1 { font-size: 19pt; line-height: 1.2; }
+.meta { color: #55555e; margin: 1mm 0 3mm; }
+h2 { font-size: 12pt; margin: 3.4mm 0 1mm; break-after: avoid; }
+p { margin-bottom: 1.6mm; }
+ul, ol { padding-left: 5.5mm; margin-bottom: 1.6mm; }
+li { margin-bottom: .5mm; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; }
+th, td { text-align: left; vertical-align: top; padding: 1mm 2mm; border: .2mm solid #c9c8c2; }
+th { font-weight: 600; }
+tr { break-inside: avoid; }
+a { color: inherit; }
+@media screen { body { padding: 32px 20px; font-size: 17px; max-width: 780px; } h1 { font-size: 34px; } h2 { font-size: 22px; margin-top: 28px; } p, ul, ol { margin-bottom: 10px; } th, td { padding: 8px 10px; } }
+h3 { font-size: 10.6pt; margin: 3.4mm 0 .8mm; break-after: avoid; }
+.story { break-inside: avoid; }
+.story th { width: 21%; }
+.story ul { margin-bottom: 0; padding-left: 4.5mm; }
+@media screen { h3 { font-size: 19px; margin-top: 22px; } }
+</style>
+</head>
+<body>
+<h1>Cortexa: User Stories</h1>
+<p class="meta">Hasan Abbas, Product Manager. Built by a team of four. I owned and built Sales and Marketing.</p>
+<p>These stories turn the product requirements into pieces of work that can be built and tested. Each one says who needs it and why, what we're assuming, and what has to be true before we accept it.</p>
+<div class="story"><h2>Must have</h2>
+<p>These five take an owner from an empty calendar to a booked meeting. If one of them is missing, the owner is back to doing it by hand.</p>
+<h3>1. Tell it about my business once</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want to describe my business once, so that I don't have to explain it again every time I need a call, an email or a plan.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>Every other story uses these answers. If they're wrong, the calls will be wrong too.</li><li>Most owners aren't technical, so the questions have to be in everyday words.</li><li>People get interrupted. Setup has to survive that.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>Setup is eight short questions, including what the business does, who it sells to and what the owner wants to achieve.</li><li>It takes under 10 minutes.</li><li>If I leave halfway, I carry on from where I stopped.</li><li>I can change my answers later, and new work uses the new ones.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>2. Approve the plan before anyone is contacted</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want to see and approve the plan before the first call, so that nobody hears from my business in a way I didn't agree to.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>My business is set up (story 1).</li><li>I know what I want to sell, but I may not know who the best customer for it is.</li><li>Trust comes first. An owner who feels out of control will switch it off.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I say what I'm selling, who I want to reach, how many meetings I want and what it must never do.</li><li>I can add a document, such as a brochure, and it uses what's in it.</li><li>The plan shows who it will contact, what it will say and how it will choose.</li><li>If something important is missing, it asks me and doesn't guess.</li><li>I can ask for changes as many times as I need.</li><li>No call or email goes out until I approve.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>3. Find businesses worth calling</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want a list of businesses that fit what I sell, so that I don't waste calls on people who were never going to buy.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>The plan is approved, so it knows what a good customer looks like (story 2).</li><li>Public information about small businesses is often thin or out of date.</li><li>Some businesses can't be judged from the outside. A short call settles it faster than more research.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>Every business gets one of three answers: yes, no, or not sure, call them.</li><li>Each answer comes with a short reason I can read.</li><li>Anything on my "never do" list is a no, however good the business looks.</li><li>The same business gets the same decision when it's checked again.</li><li>The same business doesn't show up twice in a campaign.</li><li>If some details are missing, it carries on and shows what's missing.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>4. Call them and book the meeting</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want the calls made for me and the meetings put in my calendar, so that I can spend the day on my customers and still have new ones coming in.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>The business was a yes or a "not sure" (story 3).</li><li>My calendar is connected. Without it, nothing can be booked.</li><li>Most people are busy when the phone rings, so "call me later" is a normal answer.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>It knows who it's calling and what they do before they pick up.</li><li>It only calls within the hours and days I set, in the customer's local time.</li><li>It offers times when I'm free, and the meeting is in my calendar before the call ends.</li><li>It never says a meeting is booked unless it is.</li><li>If it doesn't know an answer, it offers to send it by email.</li><li>If nobody answers, it tries three times and then stops.</li><li>If someone asks never to be called again, no campaign contacts them again.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>5. Know what happened on every call</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want a short summary of each call and what to do next, so that I walk into a meeting prepared without listening to recordings.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>I'll read a few lines. I won't read a full transcript unless something looks wrong.</li><li>People don't always say yes or no clearly, so the summary will sometimes be unsure.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>Each call has a summary: how interested they were, what they need, and what they said about budget and timing.</li><li>It suggests the next step.</li><li>The full conversation is there if I want to check it.</li><li>The customer's status updates by itself, and I can change it.</li><li>I can see everyone in one view, from not contacted to meeting booked.</li></ul></td></tr>
+</table></div>
+<div class="story"><h2>Should have</h2>
+<p>These get more out of every campaign and help the owner decide what to do next.</p>
+<h3>6. Follow up so nobody is forgotten</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want people who were interested to hear from us again, so that I don't lose a sale because I got busy.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>The call has a summary, so the follow-up can pick up from there (story 5).</li><li>People who were keen should hear back sooner than people who weren't.</li><li>Too many messages do more harm than none.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>If someone asked for a call back at a certain time, they get it then.</li><li>Emails mention what was said on the call. If there was no call, they don't pretend there was one.</li><li>Each email says something new.</li><li>Every email has a link to book a meeting. Once they book, the emails stop.</li><li>Before a meeting, the customer gets a reminder. If they miss it, someone gets back in touch.</li><li>Anyone can opt out, and it's respected in every campaign.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>7. Change my mind halfway through</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want to pause or change a campaign while it's running, so that I'm not stuck with a plan that no longer fits.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>Things change: the week fills up, or a price goes up.</li><li>Starting again from scratch would lose the work already done.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I can pause, carry on or stop at any time.</li><li>I can give a new instruction in plain words, such as "stop calling on Fridays".</li><li>It tells me the change was made and what it affects.</li><li>If the change clashes with the plan, it asks me first.</li><li>When it reaches the number of meetings I asked for, it stops and tells me.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>8. See who I'm up against</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want to know what my competitors do well and what they leave out, so that I can give customers a reason to choose me.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>Owners know one or two competitors by name. They may not know the others.</li><li>It can only use what competitors say in public.</li><li>Market share for a small business is an estimate, and has to be shown as one.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>It finds up to three competitors, and I can ask for a closer look at one from its website.</li><li>For each, I see what they offer, who they aim at, and where they're strong and weak.</li><li>It points out what none of them are talking about.</li><li>It shows my own strengths and weaknesses next to theirs.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>9. Know what to say and what to post</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want a marketing plan and ideas for posts, so that marketing doesn't stop every time I run out of ideas.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>My business is set up (story 1), and it knows my competitors (story 8).</li><li>A plan only helps if one person can carry it out.</li><li>I post things myself. It gives me the ideas.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>The plan says who to reach, where to reach them and what to say.</li><li>It sounds like my business, using the tone I chose.</li><li>I get five to seven ideas at a time, each with the reason behind it.</li><li>I can ask for new ones whenever I need them.</li></ul></td></tr>
+</table></div>
+<div class="story"><h3>10. Ask it anything about my business</h3>
+<table>
+<tr><th>Value statement</th><td>As a business owner, I want to ask a question in my own words and get an answer from my own information, so that I don't have to dig through files and call notes.</td></tr>
+<tr><th>Assumptions</th><td><ul><li>The answer is only as good as what I've given it.</li><li>It needs real calls and real marketing work to talk about, so it was built last.</li></ul></td></tr>
+<tr><th>Acceptance criteria</th><td><ul><li>I can ask about my customers, my marketing or a document I added.</li><li>It tells me which document an answer came from.</li><li>It remembers what we talked about earlier in the conversation.</li><li>"Who should I call back first?" gives me a name and the reason.</li></ul></td></tr>
+</table></div>
+<div class="story"><h2>Definition of done</h2>
+<p>A story can meet its own criteria and still not be ready for an owner to use. So these apply to every story:</p>
+<ul><li>Every acceptance criterion has been tried, including the cases where something goes wrong.</li><li>It works from start to finish with the other parts, on real information and not placeholder text.</li><li>A teammate has reviewed the change, and any serious problem is fixed.</li><li>Test calls and emails only go to our own numbers and inboxes.</li><li>Nobody is contacted without the owner's approval.</li><li>One owner can never see another owner's customers.</li><li>When something fails, the message says what to do next.</li><li>Someone who isn't technical can use it without help.</li></ul></div>
+</body>
+</html>

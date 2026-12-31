@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cortexa PRD | Hasan Abbas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+@page { size: A4; margin: 12mm 18mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 10pt/1.31 "Source Sans 3", system-ui, sans-serif; color: #111113; background: #fff; max-width: 174mm; margin: 0 auto; }
+h1 { font-size: 19pt; line-height: 1.2; }
+.meta { color: #55555e; margin: 1mm 0 3mm; }
+h2 { font-size: 12pt; margin: 3.4mm 0 1mm; break-after: avoid; }
+p { margin-bottom: 1.6mm; }
+ul, ol { padding-left: 5.5mm; margin-bottom: 1.6mm; }
+li { margin-bottom: .6mm; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; }
+th, td { text-align: left; vertical-align: top; padding: .8mm 2mm; border: .2mm solid #c9c8c2; }
+th { font-weight: 600; }
+tr { break-inside: avoid; }
+a { color: inherit; }
+@media screen { body { padding: 32px 20px; font-size: 17px; max-width: 780px; } h1 { font-size: 34px; } h2 { font-size: 22px; margin-top: 28px; } p, ul, ol { margin-bottom: 10px; } th, td { padding: 8px 10px; } }
+</style>
+</head>
+<body>
+<h1>Cortexa: Product Requirements Document</h1>
+<p class="meta">Hasan Abbas, Product Manager. Built by a team of four. I owned and built Sales and Marketing.</p>
+
+<h2>1. Problem and opportunity</h2>
+<p>If you run a small business alone, you are also its sales team and its marketing team. You find the customers, call them, remember who to call back, and work out what to post, all after the day's real work is done. In a US Federal Reserve survey, 57% of small businesses said they struggle to find customers and grow sales.</p>
+<p>We interviewed five small business owners. Their tools didn't talk to each other, and too much of the week went on work done by hand. Buying another app doesn't fix that. It stores your contacts, but you still make the calls. When nobody follows up, a customer who was interested goes to someone else.</p>
+<p><b>Why now:</b> AI can now hold a real phone conversation and book a meeting while the customer is still on the line. Until recently, that meant hiring someone.</p>
+
+<h2>2. Goals and success metrics</h2>
+<p>The goal is to give owners their time back and still bring in customers. These are the targets we set:</p>
+<table>
+<tr><th style="width:36%">Target</th><th>Why it matters</th></tr>
+<tr><td>70% less manual work on sales and marketing</td><td>Someone who spends 10 hours a week on it gets 7 of them back.</td></tr>
+<tr><td>Setup takes under 10 minutes</td><td>An owner fits this in between customers. If it takes an afternoon, it won't happen.</td></tr>
+<tr><td>A campaign books the number of meetings the owner asked for</td><td>Calls made is a busy number. Meetings are what turn into sales.</td></tr>
+<tr><td>The same lead gets the same decision every time</td><td>If it changes its mind from one day to the next, the owner goes back to checking everything by hand.</td></tr>
+</table>
+
+<h2>3. Target audience</h2>
+<p>Owners who do everything themselves. They have little time and no technical staff, and we planned for nine in ten being beginners or somewhere in the middle. Startup founders looking for their first customers come second.</p>
+<table>
+<tr><th style="width:36%">What they ask</th><th>What it spares them</th></tr>
+<tr><td>"Find me cafes that might buy from us"</td><td>Evenings spent searching and copying phone numbers into a spreadsheet</td></tr>
+<tr><td>"Call them and book a meeting"</td><td>Dozens of cold calls, most of which nobody answers</td></tr>
+<tr><td>"Who should I call back first?"</td><td>Losing a customer who was interested because nobody got back to them</td></tr>
+<tr><td>"Who am I up against?"</td><td>Finding out what a competitor offers from a customer who just left</td></tr>
+<tr><td>"What should I post next?"</td><td>Staring at an empty page, then posting nothing</td></tr>
+</table>
+
+<h2>4. Scope</h2>
+<p>We started with more than 200 ideas and cut them to about 150 requirements, sorted by how much each one helps the owner.</p>
+<table>
+<tr><th style="width:17%">Must have</th><td>Finding businesses that fit, calling them, booking the meeting, a record of every call, and an adviser that can answer questions about all of it. Without the calls, this is one more list of names.</td></tr>
+<tr><th>Should have</th><td>Follow-up emails, competitor research, a marketing plan and ideas for posts. They bring in more from the same effort once the calls work.</td></tr>
+<tr><th>Later</th><td>Team accounts, a mobile app, WhatsApp and more languages.</td></tr>
+<tr><th>Won't have</th><td>Payments and invoices. Owners already have a way to get paid, and it wasn't the problem they told us about.</td></tr>
+</table>
+
+<h2>5. Proposed solution</h2>
+<p>Cortexa does the sales, the marketing and the business advice in one place. The owner says what they sell and who they want to reach. Cortexa writes the plan, and once the owner approves it, finds the businesses, calls them and books the meetings.</p>
+<p>These are the decisions that shaped it, and what we accepted in return:</p>
+<table>
+<tr><th style="width:26%">Decision</th><th style="width:40%">What you gain</th><th>What it costs</th></tr>
+<tr><td>It makes the calls. It doesn't stop at a report.</td><td>The work gets done while you serve customers.</td><td>A mistake is heard by a real customer, so the checks before each call matter more.</td></tr>
+<tr><td>Nobody is contacted until you approve the plan</td><td>Your name is only used in ways you agreed to.</td><td>A slower start. It waits for you.</td></tr>
+<tr><td>It can answer "not sure, call them"</td><td>You don't lose a good customer to a guess. In our test, all 12 sample leads got the same decision five times out of five. Before, two of them flipped.</td><td>Some calls go to businesses that turn out not to fit.</td></tr>
+<tr><td>It is built for one person first</td><td>There are no roles or permissions to set up.</td><td>Bigger teams have to wait.</td></tr>
+</table>
+
+<h2>6. User journey</h2>
+<ol>
+<li>You answer eight short questions about your business.</li>
+<li>You start a campaign: what you're selling, who you want to reach, how many meetings you want, and what it must never do.</li>
+<li>It writes the plan and asks about anything unclear. You change what you like and approve it.</li>
+<li>It finds businesses, checks that each one fits, and calls the ones worth calling.</li>
+<li>When someone says yes, it puts the meeting in your calendar during the call.</li>
+<li>It follows up with the rest by email. You can see where everyone stands, and pause it or change the plan at any time.</li>
+</ol>
+<p>Things don't always go to plan, so these cases matter too:</p>
+<ul>
+<li><b>Nobody picks up.</b> It tries three times, then lets it go.</li>
+<li><b>Someone says "never call me again".</b> It stops for good, in every future campaign as well.</li>
+<li><b>They book a meeting and don't turn up.</b> It gets back in touch to find another time.</li>
+</ul>
+
+<h2>7. Technical considerations</h2>
+<p><b>What it depends on.</b> Phone calls, email and the calendar run on other companies' services. If one goes down, that part of the campaign waits and tries again.</p>
+<p><b>Privacy.</b> Cortexa holds customer names, phone numbers and call notes. Each owner sees only their own.</p>
+<table>
+<tr><th style="width:40%">Risk</th><th>What we do about it</th></tr>
+<tr><td>It says something untrue on a call, and the owner has to put it right</td><td>It is told to use only the facts it was given. If it doesn't know, it offers to send the answer by email.</td></tr>
+<tr><td>It calls at a bad time and annoys the people the owner wants to win</td><td>The owner sets the calling hours. They apply in the customer's local time, and it can skip days such as weekends.</td></tr>
+<tr><td>New ideas keep coming and nothing gets finished</td><td>Every idea goes through the priority list before anyone builds it.</td></tr>
+</table>
+</body>
+</html>

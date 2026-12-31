@@ -1627,6 +1627,19 @@ body.cs-ready .cs-hero-stage {
 .cs-process .cx-side { color: var(--ink-light-muted); }
 .cs-dec-card, .cs-step-card { list-style: none; }
 
+:is(.cx-block, .jf-journey) > .fl-story { max-width: 62ch; margin-top: 1.25rem; font-size: 1.2rem; line-height: 1.55; color: var(--ink-muted); }
+.jf-list.fl-cost { margin-top: 2.25rem; }
+.jf-list.fl-cost h3 { font: 700 clamp(2.4rem, 4.4vw, 3.8rem)/1 var(--display); letter-spacing: -0.04em; }
+.jf-list.fl-cost p { margin-top: 0.7rem; }
+:is(.fl-cost, .jf-ledger) b { color: var(--ink-dark); font-weight: 600; }
+:is(.fl-cost, .jf-ledger) .src { display: inline-block; font-size: 0.95rem; text-decoration: underline; text-underline-offset: 3px; }
+.quilt-proof { margin-top: 2rem; }
+.quilt-proof caption { padding-bottom: 1rem; text-align: left; font: 600 1.3rem var(--display); letter-spacing: -0.02em; color: var(--ink-dark); }
+.quilt-proof td a { color: var(--ink-dark); text-decoration: underline; text-underline-offset: 3px; }
+.quilt-note { max-width: 70ch; margin-top: 1.25rem; font-size: 1.05rem; line-height: 1.5; color: var(--ink-muted); }
+.jf-journey a { color: var(--ink-dark); text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 901px) { .cs-hero.jf-hero.fl-hero { grid-template-columns: 1fr 1.1fr; } }
+
 /* jobfarming: short and still */
 .cs-still :is(.cs-hero-title, .cs-hero-row, .cs-hero-stage, .cs-hero-media-wrap img) { opacity: 1; filter: none; transform: none !important; transition: none; }
 .cs-hero.jf-hero { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; justify-content: normal; min-height: 0; padding-bottom: clamp(2.5rem, 6vh, 4rem); }
@@ -1725,6 +1738,7 @@ body.cs-ready .cs-hero-stage {
 .cx-hero { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; justify-content: normal; }
 .cx-hero .cx-line { margin: 1.75rem 0 1.25rem; max-width: 22ch; font: 600 clamp(1.7rem, 3vw, 2.7rem)/1.12 var(--display); letter-spacing: -0.03em; color: #fff; text-wrap: balance; }
 .cx-hero .cs-hero-lead + .cs-hero-lead { margin-top: 1rem; }
+.cx-hero .cs-hero-actions { margin-top: 1.75rem; }
 .cx-hero b { color: #fff; }
 .cx-mark { position: relative; z-index: 2; width: min(100%, 27rem); margin: 0 auto; }
 .cx-also { grid-template-columns: repeat(3, 1fr); }
@@ -2014,6 +2028,7 @@ body.cs-ready .cs-hero-stage {
 .work-info { padding: 0.2rem 0 1.6rem; }
 .work-info p { margin-bottom: 0.8rem; font-size: 1.12rem; line-height: 1.5; color: var(--soft); }
 .work-info b { color: var(--ink); }
+.work.is-dark .work-link, .work.is-dark .work-link:hover { background: #fff; color: var(--ink-dark); }
 .work-link { margin-top: 0.5rem; padding: 0.95rem 1.5rem; background: var(--ink-dark); color: var(--bg-light); }
 .work-link[hidden], .work-card[hidden] { display: none; }
 .work-drum { position: relative; height: clamp(27rem, 68vh, 40rem); perspective: 1250px; }

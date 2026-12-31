@@ -258,13 +258,14 @@
       items: [
         { title: 'Cortexa', desc: 'Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Owned two of its three products.', call: '<b>The call I like most:</b> letting the AI say “not sure, call them.”', href: 'work/cortexa.html' },
         { title: 'jobfarming', desc: 'Turns one career profile into a CV, a cover letter, and interview prep for each job, and every line has to be true.', call: '<b>I said no to:</b> numeric scores, auto-applying, and an unnecessary web app.', href: 'work/jobfarming.html' },
-        { title: 'Quilt', desc: 'Gives fund managers a short list of family offices to contact, with a source for every claim: 22 screened, 8 ready, $2.61 per run.', call: '<b>I said yes to:</b> one shortlist instead of four half-better modules.', href: 'work/quilt.html' },
+        { title: 'Fluorish', desc: 'An AI receptionist for dental clinics. It answers the phone, books the visit and reminds the patient, day or night.', call: '<b>What changed:</b> fewer no-shows, and less work at the front desk.', href: 'work/fluorish.html' },
         { title: 'UK Research Agent', desc: 'A UK client’s competitor research took about a week by hand. Now it takes 4 to 8 hours.', call: '<b>I said no to:</b> one agent that does everything.', href: 'work/uk-research-agent.html' }
       ]
     },
     project: {
       sub: 'For any tech guy looking: I got my hands dirty in these too.',
       items: [
+        { title: 'Quilt', desc: 'Gives fund managers a short list of family offices to contact, and shows where every fact came from.', call: '<b>What sets it apart:</b> every fact has a source, a link and a date.', href: 'work/quilt.html', link: 'See how it works →' },
         { title: 'RAVEN', desc: 'AI agents that investigate a Python repository. One plans, one gathers evidence, one runs the code in Docker and one checks every finding.', call: '<b>The rule:</b> if there’s no evidence, RAVEN says so.' },
         { title: 'Trail', desc: 'An AI career counsellor for students. It talks a student through their skills and goals, and looks up what each career asks for today.', call: '<b>What they get:</b> a realistic path to a career, based on what it asks for now.' }
       ]
@@ -287,6 +288,7 @@
       call.innerHTML = item.call;
       link.hidden = !item.href;
       if (item.href) link.href = item.href;
+      link.textContent = item.link || 'Read the case study →';
       const rows = Array.from($('workList').children);
       rows.forEach((row, i) => row.querySelector('button').setAttribute('aria-expanded', String(i === idx)));
       rows[idx].append(info);

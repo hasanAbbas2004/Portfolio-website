@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body class="case-page">
+<body class="cs-still case-page">
   <div class="cs-progress-bar" id="csProgressBar" aria-hidden="true"></div>
 
   <header class="site-nav" id="siteNav" data-theme="dark">
@@ -23,9 +23,8 @@
     <nav class="nav-pill" aria-label="Page sections">
       <a href="#overview" data-section="overview" class="is-active">Overview</a>
       <a href="#sources" data-section="sources">Sources</a>
-      <a href="#story" data-section="story">Evolution</a>
+      <a href="#story" data-section="story">What it does</a>
       <a href="#decisions" data-section="decisions">Decisions</a>
-      <a href="#artifact" data-section="artifact">Results</a>
     </nav>
 
     <div class="nav-actions">
@@ -39,9 +38,10 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
       <a href="#overview"><span>01</span>Overview</a>
-      <a href="#story"><span>02</span>What &amp; Evolution</a>
-      <a href="#decisions"><span>03</span>Product Decisions</a>
-      <a href="#artifact"><span>04</span>Buyer Results</a>
+      <a href="#sources"><span>02</span>Sources</a>
+      <a href="#story"><span>03</span>What it does</a>
+      <a href="#decisions"><span>04</span>What I decided</a>
+      <a href="#journey"><span>05</span>How it grew</a>
       <a href="cortexa.html"><span>→</span>Case study: Cortexa</a>
     </nav>
     <div class="mobile-drawer-foot">
@@ -52,11 +52,11 @@
 
   <main>
     <!-- ACT I: Dark Obsidian Cinema Hero -->
-    <section class="cs-hero" id="overview" data-nav-theme="dark">
+    <section class="cs-hero quilt-hero" id="overview" data-nav-theme="dark">
       <div class="cs-hero-head">
         <div class="cs-hero-meta">
           <span class="cs-pill-tag">PROJECT</span>
-          <span class="cs-pill-tag">FUNDRAISING INTELLIGENCE · PRODUCT FOCUS</span>
+          <span class="cs-pill-tag">FUNDRAISING</span>
         </div>
         <h1 class="cs-hero-title">QUILT</h1>
         <div class="cs-hero-row">
@@ -64,32 +64,27 @@
             Gives fund managers a short list of real, reachable family offices to contact, with a verified source for every claim.
           </p>
           <div class="cs-hero-actions">
-            <a class="pill-btn pill-light" href="#decisions">Key decisions ↓</a>
+            <a class="pill-btn pill-light" href="#sources">See the sources ↓</a>
             <a class="pill-btn pill-ghost" href="../quilt-25-family-offices-with-sources.xlsx" download>Download a list with sources ↓</a>
           </div>
         </div>
       </div>
 
       <figure class="cs-hero-stage" id="csHeroStage" data-lightbox>
-        <div class="cs-stage-chrome">
-          <span class="cs-chrome-dots"><i></i><i></i><i></i></span>
-          <span>QUILT · MANDATE INPUT &amp; RANKING SLIDER</span>
-          <span class="cs-zoom-cue">EXPAND ⤢</span>
-        </div>
         <div class="cs-hero-media-wrap">
-          <img src="../images/quilt-form.jpg" width="1350" height="1350" alt="Quilt’s form: where to look, what kind of fund, how many firms, and a slider for what matters most">
+          <img src="../images/quilt-sheet.jpg" width="1920" height="1201" alt="The Excel sheet: each family office, a fact about it, its source, a link and the date it was checked">
         </div>
-        <figcaption class="cs-stage-caption">You set what you’re raising for across five core controls. Quilt does the looking.</figcaption>
+        <figcaption class="cs-stage-caption">From our August 2026 list. Every row is one fact and where it came from.</figcaption>
       </figure>
     </section>
 
     <!-- ACT II: Architectural Metrics Band -->
     <section class="cs-metrics" data-nav-theme="light">
       <dl class="cs-metrics-grid">
-        <div class="cs-metric-item" data-reveal><dd>22</dd><dt>firms checked in a single live run</dt></div>
-        <div class="cs-metric-item" data-reveal><dd>8</dd><dt>ready to contact immediately, plus 11 more worth a look</dt></div>
-        <div class="cs-metric-item" data-reveal><dd>84 min</dd><dt>from pressing the button to verified shortlist</dt></div>
-        <div class="cs-metric-item" data-reveal><dd>$2.61</dd><dt>total research cost for the entire run</dt></div>
+        <div class="cs-metric-item"><dd>22</dd><dt>firms checked in a single live run</dt></div>
+        <div class="cs-metric-item"><dd>8</dd><dt>ready to contact immediately, plus 11 more worth a look</dt></div>
+        <div class="cs-metric-item"><dd>84 min</dd><dt>from pressing the button to verified shortlist</dt></div>
+        <div class="cs-metric-item"><dd>$2.61</dd><dt>total research cost for the entire run</dt></div>
       </dl>
     </section>
 
@@ -112,153 +107,37 @@
       <p class="quilt-note">The download has the 25 biggest firms on our August 2026 list, by assets managed. It’s a few months old, so check the links before you use it. Names, emails and phone numbers of people are left out.</p>
     </section>
 
-    <!-- ACT III: Sticky Editorial Storytelling Chapters -->
-    <section class="cs-story" id="story" data-nav-theme="light">
-      <article class="cs-chapter">
-        <div class="cs-chapter-rail">
-          <span class="cs-chapter-num">01 / WHAT IT IS</span>
-          <h2>Sourced, not guessed.</h2>
-        </div>
-        <div class="cs-chapter-body" data-reveal>
-          <p class="cs-lead-para">
-            A family office manages private family wealth. Many invest in funds, yet stay quiet about it, making them notoriously hard to uncover.
-          </p>
-          <p class="cs-body-para">
-            If you’re raising a fund, you tell Quilt what it is and where to look. It searches public records across the US and UK, verifies each firm, and delivers a clean shortlist with a contact route, a dated source for every claim, and a concrete next step.
-          </p>
-        </div>
-      </article>
-
-      <article class="cs-chapter">
-        <div class="cs-chapter-rail">
-          <span class="cs-chapter-num">02 / EVOLUTION</span>
-          <h2>How it grew</h2>
-        </div>
-        <div class="cs-chapter-body" data-reveal>
-          <div class="cs-evolution">
-            <div class="cs-evo-card">
-              <span class="cs-evo-tag">ITERATION 01</span>
-              <h3>Version one</h3>
-              <p>50 checked family offices you could query in plain English.</p>
-            </div>
-            <div class="cs-evo-card">
-              <span class="cs-evo-tag">ITERATION 02</span>
-              <h3>Version two</h3>
-              <p>Three agents found firms, kept them fresh, and answered questions across ~3,200 firms.</p>
-            </div>
-            <div class="cs-evo-card is-now">
-              <span class="cs-evo-tag">FINAL PRODUCT</span>
-              <h3>Quilt</h3>
-              <p>One button and one sharp shortlist, built specifically for the raise you’re running.</p>
-            </div>
-          </div>
-          <p class="cs-body-para">
-            A team operating inside the family office world tested version two. They respected the engineering, yet asked for a clearer product around it. So I stopped adding features and asked what one fund manager needs first: <strong>who do I contact?</strong>
-          </p>
-        </div>
-      </article>
-
-      <article class="cs-chapter">
-        <div class="cs-chapter-rail">
-          <span class="cs-chapter-num">03 / POSITIONING</span>
-          <h2>Who it’s for</h2>
-        </div>
-        <div class="cs-chapter-body" data-reveal>
-          <p class="cs-lead-para">
-            Someone raising a small fund, often their first, with almost no team.
-          </p>
-          <p class="cs-body-para">
-            Institutional investor databases cost $15,000 to $50,000 a year. Cheap scraped contact spreadsheets cost a few hundred dollars and go stale fast. Quilt sits decisively between the two.
-          </p>
-        </div>
-      </article>
+    <section class="cx-block jf-does" id="story" data-nav-theme="light">
+      <h2 class="cx-h2">What it does</h2>
+      <p>A family office manages one or more families’ money. Many invest in funds, but <b>they’re hard to find</b>. You tell Quilt what you’re raising for. It searches public records in the US and UK, <b>checks each firm</b>, and gives you <b>a short list</b> with who to contact and what to do next.</p>
     </section>
 
-    <!-- ACT V: Signature Call Cinema Monolith + Decision Matrix -->
-    <section class="cs-decisions-section" id="decisions" data-nav-theme="light">
-      <div class="cs-signature" data-reveal>
-        <div class="cs-signature-inner">
-          <div>
-            <span class="cs-signature-label">SIGNATURE PRODUCT CALL</span>
-            <h2>Pick one product instead of four half-better modules.</h2>
-          </div>
-          <div class="cs-signature-body">
-            <p>
-              I had four separate modules and could easily have spent months polishing each one slightly. Instead, I isolated the single workflow a raising manager actually pays for (finding real, reachable firms) and made that the entire product.
-            </p>
-            <p>
-              Free public records rule mismatches out first so paid deep research runs only on the strongest candidates, keeping every complete shortlist run under $3.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="cs-decisions-head">
-        <h2>What I decided</h2>
-        <p>9 MORE PRODUCT CALLS · HOVER TO FOCUS</p>
-      </div>
-
-      <div class="cs-decision-grid">
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 01</span><span class="cs-dec-tag">HONEST PROMISE</span></div>
-          <h3>Promise what the evidence supports</h3>
-          <p>Quilt promises firms that are real, active, and reachable, scoring mandate fit strictly where proof exists so buyers know what to trust.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 02</span><span class="cs-dec-tag">PRAGMATISM</span></div>
-          <h3>Good beats perfect</h3>
-          <p>Hard rules never break: real firm, clean sanctions check, reachable contact. Everything else feeds a score so a strong lead with one minor gap still surfaces.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 03</span><span class="cs-dec-tag">ZERO GUESSWORK</span></div>
-          <h3>Verified or blank</h3>
-          <p>A guessed email never touches the list. If an address fails verification, the cell stays empty and explicitly says so.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 04</span><span class="cs-dec-tag">STRICT FILTER</span></div>
-          <h3>Family offices only</h3>
-          <p>Wealth managers and private banks can look right on paper. They are actively held back because the buyer asked for family offices.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 05</span><span class="cs-dec-tag">BUYER CONTROL</span></div>
-          <h3>Give the buyer a say</h3>
-          <p>A single focus slider tunes easy contact vs. tight mandate fit, re-ranking the shortlist live.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 06</span><span class="cs-dec-tag">SIMPLICITY</span></div>
-          <h3>Keep five settings</h3>
-          <p>The form started with every internal knob we had. I stripped it down to the five inputs that genuinely alter the result.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 07</span><span class="cs-dec-tag">ZERO FRICTION</span></div>
-          <h3>Never the same firm twice</h3>
-          <p>Returning buyers automatically get fresh firms via a simple buyer ID, no account wall required.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 08</span><span class="cs-dec-tag">PROVENANCE</span></div>
-          <h3>Show where it came from</h3>
-          <p>Every data point carries its source link and verification date so a manager can verify any line before picking up the phone.</p>
-        </article>
-        <article class="cs-dec-card" data-reveal>
-          <div class="cs-dec-top"><span class="cs-dec-id">D · 09</span><span class="cs-dec-tag">UNIT ECONOMICS</span></div>
-          <h3>Spend where it pays</h3>
-          <p>Free public records eliminate weak matches upfront, focusing paid research strictly on high-probability candidates to keep runs under $3.</p>
-        </article>
-      </div>
+    <section class="cx-block jf-does" id="who" data-nav-theme="light">
+      <h2 class="cx-h2">Who it’s for</h2>
+      <p>Someone raising <b>a small fund, often their first</b>, with almost no team. Investor databases cost $15,000 to $50,000 a year. Cheap contact lists cost a few hundred dollars and go out of date fast. <b>Quilt sits between the two.</b></p>
     </section>
 
-    <!-- ACT VI: Visual Artifact Stage -->
-    <section class="cs-artifact" id="artifact" data-nav-theme="light">
-      <figure class="cs-artifact-frame" data-reveal data-lightbox>
-        <div class="cs-artifact-head">
-          <h2>What the buyer gets</h2>
-          <span class="cs-zoom-cue">CLICK TO INSPECT FULLSCREEN ⤢</span>
-        </div>
-        <div class="cs-artifact-img">
-          <img src="../images/quilt-results.jpg" width="1350" height="683" alt="Quilt’s results page: 8 on the shortlist, 11 leads and 22 firms screened">
-        </div>
-        <figcaption class="cs-stage-caption">The live delivery screen showing 8 ready-to-contact firms, 11 leads, and 22 screened, downloadable in one ZIP.</figcaption>
-      </figure>
+    <section class="cx-block jf-work" id="decisions" data-nav-theme="light">
+      <div class="jf-bar"><h2 class="cx-h2">What I decided</h2></div>
+      <table class="jf-ledger">
+        <thead><tr><th scope="col">I said no to</th><th scope="col">I went with</th><th scope="col">Because</th></tr></thead>
+        <tbody>
+          <tr><td><s>Four half-better modules</s></td><th scope="row">One shortlist</th><td>Someone raising a fund needs one answer first: who do I contact?</td></tr>
+          <tr><td><s>A guessed email</s></td><th scope="row">Checked, or left blank</th><td>One wrong contact and you stop trusting the rest of the list.</td></tr>
+          <tr><td><s>Anyone who manages wealth</s></td><th scope="row">Family offices only</th><td>Wealth managers and private banks can look right on paper, but they aren’t what the buyer asked for.</td></tr>
+          <tr><td><s>Deep research on every firm</s></td><th scope="row">Free records first</th><td>They rule out weak matches, so we only pay to research the strong ones. That keeps a run under $3.</td></tr>
+          <tr><td><s>Every setting we had</s></td><th scope="row">The five that matter</th><td>The rest didn’t change the result, so the buyer didn’t need to see them.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cx-block jf-journey quilt-journey" id="journey" data-nav-theme="light">
+      <h2 class="cx-h2">How it grew</h2>
+      <ol>
+        <li><h3>Version one</h3><p>50 checked family offices you could ask about in plain English.</p></li>
+        <li><h3>Version two</h3><p>Three agents found firms, kept them up to date and answered questions about 3,200 of them.</p></li>
+        <li><h3>Quilt</h3><p>People from the family office world tried version two and asked for a clearer product. So I stopped adding features and built one button and one shortlist.</p></li>
+      </ol>
     </section>
   </main>
 
@@ -277,7 +156,7 @@
     <div class="footer-inner">
       <p class="footer-eyebrow">WANT TO TALK ABOUT QUILT?</p>
       <h2 class="footer-display">LET’S TALK</h2>
-      <p class="footer-copy">Want to talk about pruning a sprawling multi-module build down to one sharp, verifiable product?</p>
+      <p class="footer-copy">Got a product that does four things and none of them well? Let’s find the one people need first.</p>
       <div class="footer-pills">
         <a class="pill-btn pill-ghost" href="../index.html#work">All my work</a>
         <a class="pill-btn pill-ghost" href="../Hasan-Abbas-CV.pdf" download>Download CV</a>

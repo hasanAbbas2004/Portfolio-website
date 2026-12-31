@@ -73,11 +73,10 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
       <a href="#why"><span>01</span>Why</a>
-      <a href="#build"><span>02</span>Would you build it?</a>
-      <a href="#work"><span>03</span>Work</a>
-      <a href="#month"><span>04</span>My first 30 days</a>
-      <a href="#about"><span>05</span>About</a>
-      <a href="#contact"><span>06</span>Let’s talk</a>
+      <a href="#work"><span>02</span>Work</a>
+      <a href="#month"><span>03</span>My first 30 days</a>
+      <a href="#about"><span>04</span>About</a>
+      <a href="#contact"><span>05</span>Let’s talk</a>
     </nav>
     <div class="mobile-drawer-foot">
       <a class="pill-btn pill-light" href="Hasan-Abbas-CV.pdf" download>Download my CV</a>
@@ -117,54 +116,26 @@
       </div>
     </section>
 
-    <!-- 2. What goes wrong, and what I do -->
+    <!-- 2. What goes wrong -->
     <section class="facts" id="why" data-nav-theme="light">
-      <h2>What goes wrong, and what I do about it</h2>
+      <h2>What goes wrong</h2>
       <dl>
         <div>
           <dt>80%</dt>
           <dd><b>of features are rarely or never used.</b> Public cloud companies spent up to $29.5 billion building them. <a class="src" href="https://www.pendo.io/resources/the-2019-feature-adoption-report/" target="_blank" rel="noopener noreferrer">Source: Pendo</a></dd>
-          <dd class="do"><b>I cut the list to what people would miss.</b> One project came in 2 weeks early and 15% under budget.</dd>
         </div>
         <div>
           <dt>43%</dt>
           <dd><b>of failed startups had a product not enough people wanted.</b> That’s from 385 startups that shut down. <a class="src" href="https://www.cbinsights.com/research/startup-failure-reasons-top/" target="_blank" rel="noopener noreferrer">Source: CB Insights</a></dd>
-          <dd class="do"><b>I talk to the people who’d use it first.</b> For jobfarming, I interviewed candidates. <a href="work/jobfarming.html">See jobfarming →</a></dd>
         </div>
         <div>
           <dt>2 in 3</dt>
           <dd><b>product ideas don’t improve what they were built to improve.</b> Microsoft tested its own ideas and found this. <a class="src" href="https://ai.stanford.edu/%7Eronnyk/2009-06-28KDDTutorialT4part1.pdf" target="_blank" rel="noopener noreferrer">Source: Microsoft</a></dd>
-          <dd class="do"><b>I agree on the number we want to move.</b> For a UK client it was time: about 40 hours of research, now 4 to 8. <a href="work/uk-research-agent.html">See the case study →</a></dd>
         </div>
       </dl>
     </section>
 
-    <!-- 3. One made-up request. One square for each working day. -->
-    <section class="build" id="build" data-nav-id="why" data-nav-theme="dark">
-      <div class="build-copy">
-        <h2>Would you build it?</h2>
-        <p class="build-ask">Your biggest customer wants a dashboard. They say they’ll leave without it. Your team says it takes six weeks.</p>
-        <div class="build-pick" id="buildPick" role="group" aria-label="Would you build it?">
-          <button type="button" data-pick="yes" aria-pressed="false">Build it</button>
-          <button type="button" data-pick="no" aria-pressed="false">Don’t build it</button>
-        </div>
-        <div class="build-answer" id="buildAnswer" aria-live="polite" hidden>
-          <div class="build-say">
-            <p id="buildImpact"></p>
-            <p id="buildReveal" class="is-off"><b>I’d ask: “What do you do today without it?”</b> They email five numbers to their boss every Monday. So automate the email.</p>
-          </div>
-          <p class="build-next" id="buildNext">Now try the other one.</p>
-          <button type="button" class="build-mine" id="buildMine" aria-expanded="false" aria-controls="buildReveal" hidden>What I’d do</button>
-        </div>
-        <p class="build-note">Something similar happened with MTV. <a href="#month">See what they really wanted</a></p>
-      </div>
-      <div class="build-days">
-        <p id="buildCount" aria-live="polite"><b>6 weeks</b> <span>is what they’re asking for</span></p>
-        <div class="build-grid" id="buildGrid" aria-hidden="true"><i style="--d:0"></i><i style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i><i style="--d:7"></i><i style="--d:8"></i><i style="--d:9"></i><i style="--d:10"></i><i style="--d:11"></i><i style="--d:12"></i><i style="--d:13"></i><i style="--d:14"></i><i style="--d:15"></i><i style="--d:16"></i><i style="--d:17"></i><i style="--d:18"></i><i style="--d:19"></i><i style="--d:20"></i><i style="--d:21"></i><i style="--d:22"></i><i style="--d:23"></i><i style="--d:24"></i><i style="--d:25"></i><i style="--d:26"></i><i style="--d:27"></i><i style="--d:28"></i><i style="--d:29"></i></div>
-      </div>
-    </section>
-
-    <!-- 4. Work: case studies and projects -->
+    <!-- 3. Work: case studies and projects -->
     <section class="work" id="work" data-nav-theme="light">
       <div class="work-tabs" role="tablist" aria-label="Work">
         <button type="button" role="tab" id="tabCase" data-set="case" aria-selected="true" aria-controls="workStage">Case studies <sup>4</sup></button>
@@ -192,59 +163,63 @@
       </div>
     </section>
 
-    <!-- 5. The first 30 days: a month from left to right -->
+    <!-- 4. The first 30 days: a month from left to right -->
     <section class="month" id="month" data-nav-id="work" data-nav-theme="dark">
+      <div class="month-pin" id="monthPin">
       <h2>My first 30 days with you</h2>
-      <ol>
-        <li><p class="wk">Week 1</p><h3>I listen.</h3><p>I ask your users about the last time they had the problem, and what they did about it. I don’t mention our idea, because people are too polite to say it’s bad.</p><p class="get"><span>You get</span>What people do today, in their own words</p>
+      <div class="month-stage">
+        <ol class="month-weeks" id="monthWeeks">
+          <li class="is-on"><p class="wk">Week 1</p><h3><button type="button" aria-pressed="true">I listen.</button></h3><p>I ask your users what they do today.</p>
           <div class="case">
             <button type="button" aria-expanded="false" aria-controls="case1">What Tails.com heard<i aria-hidden="true">i</i></button>
             <div class="case-pop" id="case1"><b>Tails.com</b><p>This dog food company wanted more customers to stay. The team talked to customers almost every week, and learned a common reason people left: the dog didn’t like the food.</p><p class="case-end">So they started asking about the dog early, while they could still help.</p><a href="https://www.producttalk.org/2020/08/actionable-outcomes/" target="_blank" rel="noopener">Read the interview<span class="sr-only"> about Tails.com, opens in a new tab</span> ↗</a></div>
           </div></li>
-        <li><p class="wk">Week 2</p><h3>I question.</h3><p>We agree on one result to aim for. Then I ask of everything on the roadmap: what is it really for, and does it get us there?</p><p class="get"><span>You get</span>One goal, and a shorter roadmap</p>
+          <li><p class="wk">Week 2</p><h3><button type="button" aria-pressed="false">I question.</button></h3><p>We pick one goal and cut what doesn’t help.</p>
           <div class="case">
             <button type="button" aria-expanded="false" aria-controls="case2">What MTV really wanted<i aria-hidden="true">i</i></button>
             <div class="case-pop" id="case2"><b>MTV</b><p>MTV asked a startup for analytics, so the startup built a dashboard. MTV still called every Friday for the report. When the founder finally asked why, it turned out nobody read it. MTV’s clients just liked getting an email each week.</p><p class="case-end">Asking first would have saved three months.</p><p class="case-book">From the book <cite>The Mom Test</cite></p></div>
           </div></li>
-        <li><p class="wk">Week 3</p><h3>I validate.</h3><p>I find the guess that would sink the idea if it’s wrong. Then I look for the cheapest way to test it. Sometimes a sketch is enough.</p><p class="get"><span>You get</span>Proof that it’s worth building</p>
+          <li><p class="wk">Week 3</p><h3><button type="button" aria-pressed="false">I validate.</button></h3><p>I test the riskiest guess the cheapest way.</p>
           <div class="case">
             <button type="button" aria-expanded="false" aria-controls="case3">How Dropbox did it<i aria-hidden="true">i</i></button>
             <div class="case-pop" id="case3"><b>Dropbox</b><p>The guess: people want this. Before Dropbox was open to everyone, its founder tested that with a three-minute video showing how it would work.</p><p class="case-end">The waiting list went from 5,000 to 75,000 people overnight.</p><a href="https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product/" target="_blank" rel="noopener">Read the article<span class="sr-only"> about Dropbox, opens in a new tab</span> ↗</a></div>
           </div></li>
-        <li><p class="wk">Week 4</p><h3>We start.</h3><p>We put it in front of real users. Before we do, we agree on the number that means keep it, change it, or drop it.</p><p class="get"><span>You get</span>A decision based on what people did, not what they said</p>
+          <li><p class="wk">Week 4</p><h3><button type="button" aria-pressed="false">We start.</button></h3><p>Real users get it. We keep it, change it or drop it.</p>
           <div class="case">
             <button type="button" aria-expanded="false" aria-controls="case4">How Votizen decided<i aria-hidden="true">i</i></button>
             <div class="case-pop" id="case4"><b>Votizen</b><p>Before launching a social network for voters, the founder put a number on what he expected people to do. Only 4% told a friend. So he dropped the network and helped people contact their representatives instead.</p><p class="case-end">Then 54% told a friend.</p><p class="case-book">From the book <cite>The Lean Startup</cite></p></div>
           </div></li>
-      </ol>
-      <p class="month-after"><b>Then we repeat.</b> Each round, it gets a little better.</p>
+        </ol>
+        <div class="month-board">
+          <p class="month-count" id="monthCount"><b>12 ideas</b> <span>and users brought up 6</span></p>
+          <ul class="month-notes" id="monthNotes" data-week="1" aria-label="Ideas on the roadmap"><li data-until="1">Dark mode</li><li data-until="3" data-asked>Dashboard</li><li data-until="1">AI chatbot</li><li data-until="1" data-asked>Faster search</li><li data-until="4" data-asked>Weekly email</li><li data-until="1">Mobile app</li><li data-until="1">Custom themes</li><li data-until="2" data-asked>Excel export</li><li data-until="1" data-asked>Single sign-on</li><li data-until="2" data-asked>Slack alerts</li><li data-until="1">Referral badges</li><li data-until="1">Saved filters</li></ul>
+          <p class="month-after"><b>12 ideas in. 1 worth building.</b> Then we repeat.</p>
+        </div>
+      </div>
+      </div>
     </section>
 
-    <!-- 6. About, with experience and skills -->
+    <!-- 5. About, with experience and skills -->
     <section class="me" id="about" data-nav-theme="light">
+      <h2>About me</h2>
       <div class="me-about">
-        <h2>About me</h2>
         <p class="me-say">I’m Hasan, a product manager, and I save people money.</p>
         <p>I ask who needs this, and what they do today without it, because people burn money building things nobody will ever use. (I’ve seen it.) I have a background in engineering, so I can sit with the tech nerds too.</p>
-        <dl>
-          <div><dt>Product</dt><dd>Product discovery, user interviews, MVP scoping, roadmaps, PRDs, user stories, success metrics, Agile delivery, UAT, team leadership</dd></div>
-          <div><dt>AI</dt><dd>Agentic AI, LLMs, RAG, conversational AI, prompt engineering, MCP servers, LangChain, LangGraph, workflow automation, Python</dd></div>
-          <div><dt>Tools</dt><dd>Jira, Confluence, ClickUp, Claude Code, Cursor, Zapier, HubSpot</dd></div>
-        </dl>
       </div>
-      <div class="me-path">
-        <h3>Where I’ve been</h3>
-        <ol>
-          <li><h4>Product Manager</h4><p class="when">Saynt AI, Karachi, Apr 2025 - Sep 2026</p><p>Led sprints with 6 to 8 engineers. 2 of 5 clients came back for a phase 2.</p></li>
-          <li><h4>System Automation Engineer</h4><p class="when">Appetiser Apps, Melbourne (remote), Dec 2025 - May 2026</p><p>Automated CRM, customer support and reporting.</p></li>
-          <li><h4>AI Engineer</h4><p class="when">Saynt AI, Karachi, Mar 2024 - Apr 2025</p><p>Took AI prototypes into production, some in 2-3 weeks.</p></li>
-          <li><h4>BSc Computer Science</h4><p class="when">GIKI, 2022 - 2026</p><p>Dean’s Honour List three times.</p></li>
-        </ol>
-      </div>
+      <dl>
+        <div><dt>Product</dt><dd>Product discovery, user interviews, MVP scoping, roadmaps, PRDs, user stories, success metrics, Agile delivery, UAT, team leadership</dd></div>
+        <div><dt>AI</dt><dd>Agentic AI, LLMs, RAG, conversational AI, prompt engineering, MCP servers, LangChain, LangGraph, workflow automation, Python</dd></div>
+        <div><dt>Tools</dt><dd>Jira, Confluence, ClickUp, Claude Code, Cursor, Zapier, HubSpot</dd></div>
+      </dl>
+      <ol class="me-path" aria-label="Where I’ve worked">
+        <li class="is-main"><h3>Product Manager</h3><p>Saynt AI, Karachi</p><p>Apr 2025 - Sep 2026</p></li>
+        <li><h3>System Automation Engineer</h3><p>Appetiser Apps, Melbourne (remote)</p><p>Dec 2025 - May 2026</p></li>
+        <li><h3>AI Engineer</h3><p>Saynt AI, Karachi</p><p>Mar 2024 - Apr 2025</p></li>
+      </ol>
     </section>
   </main>
 
-  <!-- 7. Dark Minimalist Closing Footer -->
+  <!-- 6. Dark Minimalist Closing Footer -->
   <footer class="site-footer" id="contact" data-nav-theme="dark">
     <div class="footer-inner">
       <p class="footer-eyebrow">GOT AN IDEA YOU’RE SURE ABOUT?</p>

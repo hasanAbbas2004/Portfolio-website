@@ -162,52 +162,75 @@
     requestAnimationFrame(tick);
   }
 
-  /* ------------------------------------------------------------------------
-     3. Would you build it? Either answer leads to the same question.
-     ------------------------------------------------------------------------ */
-  function initBuild() {
-    const pick = document.getElementById('buildPick');
-    if (!pick) return;
-    const picks = {
-      yes: { impact: 'Your team loses six weeks, and everything else on the roadmap waits.', count: '<b>6 weeks</b> <span>gone</span>' },
-      no: { impact: 'You save six weeks, and your biggest customer walks away.', count: '<b>0 days</b> <span>spent, one customer lost</span>' }
+  // The first 30 days: scrolling moves through the weeks while the section stays put, and the roadmap shrinks
+  const month = document.getElementById('month');
+  if (month) {
+    const pin = document.getElementById('monthPin');
+    const weeks = Array.from(document.getElementById('monthWeeks').children);
+    const notes = Array.from(document.getElementById('monthNotes').children);
+    const count = document.getElementById('monthCount');
+    const counts = [
+      '<b>12 ideas</b> <span>and users brought up 6</span>',
+      '<b>4 ideas</b> <span>help the goal</span>',
+      '<b>2 ideas</b> <span>tested, and 1 passes</span>',
+      '<b>1 idea</b> <span>live with real users</span>'
+    ];
+    let week = 0;
+    let pinned = false;
+    const show = (n) => {
+      if (n === week) return;
+      week = n;
+      weeks.forEach((li, i) => {
+        li.classList.toggle('is-on', i === n - 1);
+        li.querySelector('h3 button').setAttribute('aria-pressed', String(i === n - 1));
+      });
+      notes.forEach((note) => {
+        const until = Number(note.dataset.until);
+        const left = until >= n;
+        const tag = !left || n < 3 ? '' : n === 4 ? 'Live' : until === 4 ? 'Passed' : 'Failed';
+        note.classList.toggle('is-cut', !left);
+        note.classList.toggle('is-lit', left && 'asked' in note.dataset);
+        note.classList.toggle('is-live', tag === 'Live');
+        note.classList.toggle('is-fail', tag === 'Failed');
+        if (tag) note.dataset.tag = tag; else delete note.dataset.tag;
+        note.setAttribute('aria-hidden', String(!left));
+      });
+      month.classList.toggle('is-done', n === 4);
+      count.innerHTML = counts[n - 1];
     };
-    const $ = (id) => document.getElementById(id);
-    const tried = new Set();
-
-    let current = null;
-
-    // My answer shows only while it's hovered; after that, the last pick is back
-    const peek = (on) => {
-      $('buildReveal').classList.toggle('is-off', !on);
-      $('buildImpact').classList.toggle('is-off', on);
-      $('buildMine').setAttribute('aria-expanded', String(on));
-      pick.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(!on && b.dataset.pick === current)));
-      $('buildCount').innerHTML = on ? '<b>2 days</b> <span>spent, customer stays</span>' : picks[current].count;
-      $('buildGrid').className = on ? 'build-grid is-mine' : `build-grid is-${current} is-back`;
+    const fill = (at) => weeks.forEach((li, i) => li.style.setProperty('--fill', Math.max(0, Math.min(1, at - i))));
+    const room = () => month.offsetHeight - pin.offsetHeight;
+    const update = () => {
+      if (!pinned) return;
+      const at = Math.max(0, Math.min(1, -month.getBoundingClientRect().top / room())) * 4;
+      show(Math.min(4, Math.floor(at) + 1));
+      fill(at);
     };
-    $('buildMine').addEventListener('mouseenter', () => peek(true));
-    $('buildMine').addEventListener('mouseleave', () => peek(false));
-    $('buildMine').addEventListener('blur', () => peek(false));
-    // Without a mouse, a tap or Enter shows it and the next one hides it
-    let shownByTap = false;
-    $('buildMine').addEventListener('pointerdown', () => { shownByTap = $('buildMine').getAttribute('aria-expanded') === 'true'; });
-    $('buildMine').addEventListener('keydown', () => { shownByTap = $('buildMine').getAttribute('aria-expanded') === 'true'; });
-    $('buildMine').addEventListener('click', (e) => { if (e.pointerType !== 'mouse') peek(!shownByTap); });
-
-    pick.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => {
-      current = btn.dataset.pick;
-      tried.add(current);
-      $('buildAnswer').hidden = false;
-      $('buildImpact').textContent = picks[current].impact;
-      $('buildNext').hidden = tried.size > 1;
-      $('buildMine').hidden = tried.size < 2;
-      peek(false);
-      const grid = $('buildGrid');
-      grid.className = 'build-grid';
-      void grid.offsetWidth; // so the days fill again on a second pick
-      grid.classList.add(`is-${current}`);
-    }));
+    const go = (n) => {
+      if (pinned) window.scrollTo({ top: month.getBoundingClientRect().top + window.scrollY + room() * (n - 0.5) / 4 });
+      else { show(n); fill(n); }
+    };
+    // Stay put only when the whole section fits the screen; otherwise the weeks are buttons
+    const fit = () => {
+      month.classList.add('is-pinned');
+      pinned = !prefersReduced && pin.offsetHeight <= window.innerHeight + 1;
+      month.classList.toggle('is-pinned', pinned);
+      if (pinned) update();
+      else { show(week || 1); fill(week); }
+    };
+    weeks.forEach((li, i) => li.querySelector('h3 button').addEventListener('click', () => go(i + 1)));
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+    window.addEventListener('resize', () => {
+      // A phone's address bar sliding away is not a new screen
+      if (window.innerWidth === width && Math.abs(window.innerHeight - height) < 120) return;
+      width = window.innerWidth;
+      height = window.innerHeight;
+      fit();
+    });
+    window.addEventListener('scroll', update, { passive: true });
+    fit();
+    if (document.fonts) document.fonts.ready.then(fit);
   }
 
   // The real case under each week: hover shows it, and so does a tap or Enter
@@ -375,7 +398,6 @@
   initPmCount();
   initNav();
   initHeroParallax();
-  initBuild();
   initCases();
   initWork();
   initCopyEmail();

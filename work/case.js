@@ -197,7 +197,6 @@
     const afterEl = merge.querySelector('.say.after');
     const deskEl = merge.querySelector('.desk');
     const wiresEl = merge.querySelector('.wires');
-    const wirePaths = Array.from(merge.querySelectorAll('.wires path'));
     const things = Array.from(merge.querySelectorAll('.thing'));
     const winEl = merge.querySelector('.window');
     if (!beforeEl || !afterEl || !winEl || !deskEl || things.length === 0) return;
@@ -208,14 +207,6 @@
     cue.className = 'merge-cue';
     cue.textContent = '↓ SCROLL TO BRING IT ONTO ONE DESK';
     if (stageEl) stageEl.appendChild(cue);
-
-    // Measure SVG wire lengths for smooth stroke retract dissolve
-    const pathLens = wirePaths.map((p) => {
-      const len = p.getTotalLength ? p.getTotalLength() : 260;
-      p.style.strokeDasharray = `${len}`;
-      p.style.strokeDashoffset = '0';
-      return len;
-    });
 
     // Parse resting desktop/mobile percentages so we animate PURE GPU translate3d (zero layout thrash!)
     const cardData = things.map((el, i) => {
@@ -249,12 +240,9 @@
         cue.style.opacity = (1 - ss(seg(smoothP, 0.04, 0.16))).toFixed(3);
 
         // Beat 1 (0.00 - 0.15): Calm reading hold on the messy desk
-        // Beat 2 (0.12 - 0.34): Tangled SVG wires retract smoothly and fade away
+        // Beat 2 (0.12 - 0.34): Tangled SVG wires fade away
         const wireOut = ss(seg(smoothP, 0.12, 0.34));
         if (wiresEl) wiresEl.style.opacity = (1 - wireOut).toFixed(3);
-        wirePaths.forEach((p, idx) => {
-          p.style.strokeDashoffset = (pathLens[idx] * wireOut).toFixed(1);
-        });
 
         // Beat 3 (0.18 - 0.56): Magnetic inward pull + graceful dissolve BEFORE any text pileup!
         cardData.forEach((c) => {

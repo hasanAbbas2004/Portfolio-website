@@ -498,7 +498,7 @@
       {
         tag: '01 / 04 · PRODUCT OWNERSHIP',
         title: 'Cortexa',
-        desc: 'Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Owned two of its three products.',
+        desc: 'Sales, marketing, and business advice in one place, for owners who don’t have a team for each. Product manager who also built two of its three modules.',
         call: '<b>The call I like most:</b> letting the AI say “not sure, call them.”',
         href: 'work/cortexa.html',
         cta: 'Read the case study →'
